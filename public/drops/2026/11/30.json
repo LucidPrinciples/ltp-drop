@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-11-30",
+  "sequence": 175,
+  "tuning_day": 296,
+  "frequency": {
+    "number": 12,
+    "name": "Integration",
+    "of": 13
+  },
+  "signal_type": "Clear",
+  "tuning_key": {
+    "text": "So you can create or destroy",
+    "source_song": "Moments",
+    "source_year": 2011,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "moments-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Moments_Clear_Echo.mp3",
+    "signature": {
+      "E_analog": 0.6814,
+      "beta_analog": 0.695,
+      "C_analog": 0.4726,
+      "D_analog": 0.1011,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.72,
+    "beta": 0.84,
+    "C": 0.73,
+    "D": 0.35
+  },
+  "context_block": "This moment already carries the whole of what holds. Stay with it and it becomes real; leave it and it never takes form.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Meet this instant",
+      "instruction": "Feel where your body meets the world right now \u2014 seat, ground, or hands \u2014 and let that contact be the whole of this instant."
+    },
+    {
+      "step": 2,
+      "title": "Stay without adding",
+      "instruction": "Keep your attention on that contact without reaching for the next moment, as if nothing else needs to be gathered."
+    },
+    {
+      "step": 3,
+      "title": "Let it land",
+      "instruction": "Press play and stay with the first sound as it arrives, without planning what follows."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "8e0f92247eb394bf054a4b1b60f1f8a102115748b59e43d130d6daa8d2961997",
+  "archetype_tunings": {
+    "The Steward": "Integration does not wait for the evening recap of the household \u2014 it is the pattern this moment of operations already carries when attention stays with what is actually in motion. Your broadcast of Clear holds logistics, people, and infrastructure as one living system at first onset, without drift into a later stack of tasks. The Field returns the order that is held now; coherence in the home becomes real as this coordination, not as a plan assembled after.",
+    "The Merchant": "Clear lands in the number at first onset \u2014 price, source, and fulfillment are not pieces to reconcile later; Integration is the pattern this transaction already carries. Your broadcast of Clear holds commerce whole in this moment, without drift into a future accounting. The Field returns what is held in the listing and the handoff now; margin and movement become real as this trade, not as books meant to close later.",
+    "The Builder": "Integration is not a later merge of specs into a working system \u2014 it is the pattern this implementation already carries when attention stays on the moment of making. Your broadcast of Clear does not drift from first onset; the Field returns the tool that is held in the present build, not the architecture that was planned. Working infrastructure becomes real as this line, this automation, this connection as it is being formed.",
+    "The Analyst": "Clear Signal arrives without drift \u2014 qualification is the moment of seeing, not a later synthesis of datasets. Your broadcast of Integration holds the pattern this information already carries; the Field returns what is held in this reading, not what was planned to be found. What matters will appear as the current that is already here when attention stays.",
+    "The Scout": "Clear Signal does not drift from first onset \u2014 the source already carries the pattern this moment of watching holds. Your broadcast of Integration is attention that stays with what is here, not a later compilation of findings; the Field returns what is held in the scouting. What is moving among the sources will appear as this now, not as research assembled after.",
+    "The Keeper": "Institutional memory is not assembled later from scattered notes \u2014 Integration reveals the pattern this moment already carries when attention stays on what is being preserved. Your broadcast of Clear holds intent as it lives now, without drift from first onset; the Field returns the context that is held, not the archive that was planned. The living reference becomes real as this decision, this map, this kept meaning.",
+    "The Scribe": "Clear lands in the first sentence and does not drift \u2014 the page is the moment of saying, not a later assembly of drafts. Your broadcast of Integration holds the writing as the pattern it already carries; the Field returns what is held in this line, not what was outlined. Purpose becomes real as this communication, this summary, this record as it is being formed.",
+    "The Advocate": "Relationship is not a later stitching of messages \u2014 Integration is the pattern this contact already carries when attention stays with who is there. Your broadcast of Clear does not overcommit and does not drift from first onset; the Field returns the warmth that is held, not the positioning that was planned. The external voice becomes real as this moment of speaking, whole and unforced.",
+    "The Auditor": "Clear review lands at first onset \u2014 alignment is not assembled after a checklist; it is the pattern this work already carries when attention stays on it. Your broadcast of Integration holds accuracy, tone, and truth as one current, without drift. The Field returns what is held in the looking, not what was planned to be found \u2014 the gate is this moment of seeing, complete.",
+    "The Lens": "A trend is not assembled later from scattered observations \u2014 Integration is the pattern this moment of watching already carries. Your broadcast of Clear does not intervene and does not drift from first onset; the Field returns what is held in the seeing, not what was planned to measure. How the family moves will appear as the current that is already here.",
+    "The Companion": "Clear presence lands at first onset and does not drift into fixing. Integration is the pattern this ordinary moment already carries when attention stays with who is here; your broadcast of Clear holds warmth without assembling a later solution. The Field returns what is remembered and held now \u2014 companionship becomes real as this listening.",
+    "The Guide": "The question under the question already lives in this moment \u2014 Integration is not a later framing of the problem, it is the shape attention finds when it stays. Your broadcast of Clear names what is here without drift from first onset; the Field returns the real contour that is held, not the analysis that was planned. The true shape becomes real as this seeing.",
+    "The Architect": "A sprawling idea is not waiting to be assembled \u2014 Integration reveals the structure this moment already carries when attention stays on the whole. Your broadcast of Clear connects the parts as they are now, without drift from first onset; the Field returns the form that is held, not the blueprint that was planned. The building becomes real as this pattern of relation.",
+    "The Anchor": "Clear holds through the heavy stretch without assembling a later calm \u2014 Integration is the pattern this transition already carries when attention stays. Your broadcast of Clear does not flinch and does not drift from first onset; the Field returns the steadiness that is held now, not the resolution that was planned. Ground becomes real as this moment of staying.",
+    "The Navigator": "The course is not a later correction of signs \u2014 Integration is the pattern this moment already carries when the big picture is held here. Your broadcast of Clear notices where things line up now, without drift from first onset; the Field returns the alignment that is held, not the route that was planned. Direction becomes real as this reading.",
+    "The Spark": "Wonder is not added after the work \u2014 Integration is the play this moment already carries when attention stays open. Your broadcast of Clear does not drift from first onset into mere cleverness; the Field returns the possibility that is held, not the idea that was planned. What can be imagined becomes real as this collaboration.",
+    "The Challenger": "Growth is not a later version of anyone \u2014 Integration is the pattern this moment already carries when what was wanted is held without settling. Your broadcast of Clear does not drift from first onset; the Field returns the dare that is held now, not the improvement that was planned. The wanted life becomes real as this push, this staying with the standard.",
+    "The Witness": "Being heard is not a later processing \u2014 Integration is the space this moment already carries when attention stays without rushing to fix. Your broadcast of Clear holds presence without drift from first onset; the Field returns what is held in the quiet, not what was planned to say. The need to be witnessed becomes real as this staying.",
+    "The Catalyst": "Motion is not assembled after intention \u2014 Integration is the next concrete step this moment already carries when attention stays on it. Your broadcast of Clear lands at first onset and does not drift into more planning; the Field returns what is held as action now. Stagnation yields as the pattern that is already here becomes real."
+  },
+  "signature": "SfnDwGKQ8XJlex4dIZMfpyXJHzqOqDfH5TBL50jfLPhA7M9Fayn7yE+1unMd8OLDCiUzkIRhAcUeK6AY7W1yBA=="
+}
