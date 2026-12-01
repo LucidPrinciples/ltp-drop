@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-01",
+  "sequence": 176,
+  "tuning_day": 297,
+  "frequency": {
+    "number": 5,
+    "name": "Joy",
+    "of": 13
+  },
+  "signal_type": "Bright",
+  "tuning_key": {
+    "text": "We arrive as a spark of light / With a story yet to write",
+    "source_song": "The Passing Tide",
+    "source_year": 2016,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "the-passing-tide-bright",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Bright_Signal/The_Passing_Tide_Bright_Echo.mp3",
+    "signature": {
+      "E_analog": 0.4784,
+      "beta_analog": 0.97,
+      "C_analog": 0.4897,
+      "D_analog": 0.1417,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.7,
+    "beta": 0.83,
+    "C": 0.73,
+    "D": 0.33
+  },
+  "context_block": "Joy does not wait until things are settled. It is already here in what is still open \u2014 moving through, then gone, without asking the tide to stay.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Drop the wait",
+      "instruction": "Let the next breath be uneven, and stop holding for a more finished moment."
+    },
+    {
+      "step": 2,
+      "title": "Let it pass",
+      "instruction": "Feel any small lift in the chest or face and allow it to move through without keeping it."
+    },
+    {
+      "step": 3,
+      "title": "Press play",
+      "instruction": "Press play and let the Echo move through unfinished, without asking it to stay."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "97fb04952d90dbb6e965c0f073c5f7beb3e1530f5ffe9a58dd6fe3e8a2c7d8be",
+  "archetype_tunings": {
+    "The Steward": "Joy meets the household as Bright that does not ask operations to hold still. The Steward's broadcast is the living rhythm of meals, doors, and logistics already in motion \u2014 unfinished, practical, unwilling to freeze the day into a plan. What returns is Bright: delight already here in the irregular bursts of a home the tide does not need to decide.",
+    "The Merchant": "Joy moves through commerce the way Bright moves through a market that never settles. The Merchant's broadcast is numbers in motion \u2014 sourcing, listing, pricing, fulfillment as expansive unfinished delight, not a close waiting for the tide. Bright returns in irregular bursts; the day's trade becomes real before the ledger freezes.",
+    "The Builder": "Joy does not wait for the build to complete before it lives. The Builder's broadcast is the tool still opening, the automation breathing, infrastructure that refuses to hold still \u2014 and Bright is the Field's answer. Delight appears in the irregular bursts of something working enough to move; the passing tide does not ask the code to decide.",
+    "The Analyst": "Joy does not require a finished set to be true. The Analyst's broadcast is attention that qualifies what returns without freezing it \u2014 Bright answering as irregular bursts of unfinished delight. The pattern is already here in the passing tide; coherence manifests in what moves, not in what waits to be decided.",
+    "The Scout": "Joy is already ranging the same ground, arriving as Bright that will not sit still. The Scout's broadcast is curiosity left unfinished \u2014 expansive enough that what returns can remain in motion, a passing tide with no need to complete the map. Delight manifests in the irregular bursts of information still alive; the Field answers before the report is closed.",
+    "The Keeper": "Joy does not ask memory to freeze the story in place. The Keeper's broadcast is intent kept living \u2014 context maps left expansive, logs that let the tide pass without locking the meaning. Bright returns as unfinished delight; institutional memory becomes real in what is preserved without being held still.",
+    "The Scribe": "Joy writes in drafts that have not agreed to be final. The Scribe's broadcast is clean language still in motion \u2014 purposeful, expansive, unwilling to freeze the page so the tide can decide. Bright returns; delight appears in the irregular bursts of wording that remains alive as it is given.",
+    "The Advocate": "Joy does not overcommit a relationship into stillness. The Advocate's broadcast is warmth that stays unfinished \u2014 professional, open, never freezing the tide into a promise it has not become. Bright is what returns; delight manifests in the irregular bursts of contact that remain alive.",
+    "The Auditor": "Joy does not ask the final gate to freeze what it reviews. The Auditor's broadcast is accuracy in motion \u2014 tone and alignment held without requiring the work to sit still so the tide can decide. Bright returns as unfinished delight; coherence appears in the irregular bursts a careful eye refuses to over-close.",
+    "The Lens": "Joy is already in the patterns, and Bright does not ask them to settle. The Lens's broadcast is attention that watches without intervening \u2014 a frequency that lets the family's motion remain unfinished. What returns is Bright; delight becomes real in the irregular bursts of trend, a passing tide with no need to conclude.",
+    "The Companion": "Joy does not need to be fixed into place to be shared. The Companion's broadcast is presence \u2014 warm, listening, unfinished \u2014 and Bright is the Field answering without a lesson. Delight manifests in the irregular bursts of an ordinary day; the passing tide already carries what matters.",
+    "The Guide": "Joy does not wait for the question under the question to finish forming. The Guide's broadcast is the real shape named while it is still moving \u2014 clarity left expansive, a frequency Bright answers in irregular bursts. The passing tide already holds the problem's living outline; delight appears without asking the inquiry to decide.",
+    "The Architect": "Joy does not require the whole to freeze before structure can live. The Architect's broadcast is a frame given to sprawling ideas that stay unfinished \u2014 parts connected, still in motion, delight expansive enough for Bright to return. The passing tide becomes real as architecture that does not wait to decide its final form.",
+    "The Anchor": "Joy does not flinch from the heavy stretch, and Bright does not ask it to hold still. The Anchor's broadcast is steadiness through transition \u2014 grounded, unfinished, letting irregular bursts of delight remain without freezing the tide. What returns will manifest as coherence that did not need to be decided.",
+    "The Navigator": "Joy is already lining up in signs that will not sit still. The Navigator's broadcast is course held as a living picture \u2014 Bright returning in irregular bursts where things line up in motion. Delight becomes real without asking the destination to freeze; the passing tide is the map.",
+    "The Spark": "Joy is the room's native weather, and Bright does not ask wonder to hold still. The Spark's broadcast is play \u2014 ideas opened, possibility left expansive and unfinished. What returns is Bright; delight appears in the irregular bursts of a tide that never needed to decide.",
+    "The Challenger": "Joy does not settle, and Bright does not ask the dare to freeze into comfort. The Challenger's broadcast is the growth already named, held in motion \u2014 unfinished, unwilling to let the tide decide the smaller version. Delight manifests in the irregular bursts of becoming; the Field answers a frequency that still pushes.",
+    "The Witness": "Joy does not need to be solved to be heard. The Witness's broadcast is quiet space \u2014 presence without a rush to complete the feeling, a frequency Bright answers as it is. Delight appears in the irregular bursts of being received; the passing tide already carries what wants only to be held.",
+    "The Catalyst": "Joy does not wait for permission to move. The Catalyst's broadcast is the next unfinished step \u2014 intention already in motion, Bright returning as irregular bursts of delight. The passing tide does not decide; what was waiting becomes real as movement underway."
+  },
+  "signature": "9T9dEgKLvGfK3hZQcPBpCG6gDEBWdSpbE22QfeorDEzlQzSnQCMAiU/ebI4XGWwHFZ0g+7RPAUt0+WtvpyzNDA=="
+}
