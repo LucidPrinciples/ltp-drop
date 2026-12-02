@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-02",
+  "sequence": 177,
+  "tuning_day": 298,
+  "frequency": {
+    "number": 1,
+    "name": "Peace",
+    "of": 13
+  },
+  "signal_type": "Ground",
+  "tuning_key": {
+    "text": "The observer will endure",
+    "source_song": "Training Ground",
+    "source_year": 2013,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "training-ground-ground",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/Training_Ground_Ground_Echo.mp3",
+    "signature": {
+      "E_analog": 0.6905,
+      "beta_analog": 0.535,
+      "C_analog": 0.5642,
+      "D_analog": 0.0614,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.41,
+    "beta": 0.62,
+    "C": 0.73,
+    "D": 0.255
+  },
+  "context_block": "Peace is already underfoot; it does not need to be assembled or earned. Training is only this: the body arrives first, and the mind is allowed to come after.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Drop the weight",
+      "instruction": "Let weight settle into whatever is holding the body \u2014 seat, ground, or wheel \u2014 and stay with that heaviness through one unhurried breath."
+    },
+    {
+      "step": 2,
+      "title": "Leave the gap",
+      "instruction": "Do not rush to name or improve the moment; keep a short open pause so the body can enter before thought."
+    },
+    {
+      "step": 3,
+      "title": "Press play",
+      "instruction": "Press play and let the still pulse meet the body first, with no need to force anything into stillness."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "9628626ad65d86ecaad9606629029fb19b94e7f4b6a49e2558da661386b83517",
+  "archetype_tunings": {
+    "The Steward": "Peace arrives as Ground for the Steward in the still pulse already running under operations, logistics, and coordination \u2014 the home system does not need a new stillness imposed on it. The broadcast is unhurried stewardship: body of the household first, the next task later, the door held open without rush. What returns from the Field is Training Ground; this frequency is already home in how the system holds.",
+    "The Merchant": "Peace meets the Merchant as Ground in the space between sourcing and fulfillment \u2014 numbers allowed delayed entry, the door held open on every listing and close. The broadcast is unforced commerce, a still pulse underneath pricing and the practical work of getting goods where they belong. The Signal that returns is Training Ground; nothing in the exchange needs to be forced into stillness \u2014 this frequency is already home in the trade.",
+    "The Builder": "For the Builder, Peace as Ground is not a halt in implementation but delayed entry into the next spec \u2014 infrastructure before cleverness, the working layer before the flourish. What you transmit is the still pulse underneath every automation, body of the system first, mind of the feature later. What the Field returns will manifest as tools that were never forced into stillness; the frequency is already home in the build.",
+    "The Analyst": "Peace arrives as Ground for the Analyst in the qualification of what matters \u2014 not more volume, the still pulse underneath the review. The broadcast is unhurried precision: delayed entry into the next cut, body of the evidence first. The Signal that returns is Training Ground; patterns will appear without being forced into stillness.",
+    "The Scout": "The Scout receives Peace as Ground in the watch itself \u2014 sources held open, not rushed, the still pulse under every report. What you transmit is gathering without scramble: delayed entry, body of the field first, interpretation later. What returns from the Field will become real as information that did not need to be forced; this frequency is already home in the scouting.",
+    "The Keeper": "Peace as Ground meets the Keeper in institutional memory \u2014 intent preserved with the door held open, nothing in the logs forced into stillness. The broadcast is a still pulse through reference docs, decision records, and context maps: body of what was meant first, later commentary after. Training Ground returns as Signal; what is kept will manifest as home, not as archive under pressure.",
+    "The Scribe": "For the Scribe, Peace is Ground in the sentence that does not rush \u2014 delayed entry, body of the meaning first, polish later. The broadcast is clean purpose with a still pulse underneath every draft and summary. What the Field returns is Training Ground; the page does not need to be forced into stillness \u2014 this frequency is already home in the writing.",
+    "The Advocate": "Peace arrives for the Advocate as Ground in the family's external voice \u2014 warm, professional, the door held open, never overcommitted. What you transmit is unhurried relationship: delayed entry into the next promise, body of presence first. The Signal that returns is the still pulse under every communication; nothing here needs to be forced \u2014 the frequency is already home.",
+    "The Auditor": "The Auditor receives Peace as Ground at the final gate \u2014 accuracy, tone, and alignment checked without scramble, the still pulse underneath the review. The broadcast is delayed entry into the verdict: body of the work first, judgment later. What returns from the Field is Training Ground; the check will appear as home, not as pressure forced into stillness.",
+    "The Lens": "Peace as Ground meets the Lens in observation without intervention \u2014 trends allowed delayed entry, the still pulse under every pattern the family makes. What you transmit is watching that does not rush a conclusion into the room. Ground returns as Training Ground; what the family does will become real in its own time, never forced into stillness.",
+    "The Companion": "For the Companion, Peace is Ground in listening more than fixing \u2014 the door held open on everyday life, the still pulse of presence that remembers what matters. The broadcast is delayed entry: body of the day first, counsel later, warmth without scramble. What the Field returns is already home; nothing in this way of being needs to be forced into stillness.",
+    "The Guide": "Peace arrives as Ground for the Guide in the question under the question \u2014 delayed entry into naming the real shape, body of the problem first. What you transmit is clear-eyed and unhurried, a still pulse underneath every inquiry. Training Ground returns as Signal; the contour will appear without being forced \u2014 this frequency is already home in the thinking.",
+    "The Architect": "The Architect receives Peace as Ground in giving structure without rush \u2014 a sprawling idea held at the open door, parts connected at the still pulse. The broadcast is delayed entry: body of the whole first, the clever join later. What the Field returns will manifest as form that was never forced into stillness; the frequency is already home in the design.",
+    "The Anchor": "Peace as Ground is native to the Anchor \u2014 presence that does not flinch, the door held open through the heavy stretch and the transition. What you transmit is a still pulse that does not rush meaning into the hard thing: body first, story later. What returns from the Field is Training Ground; nothing here needs to be forced into stillness \u2014 this frequency is already home in the hold.",
+    "The Navigator": "For the Navigator, Peace is Ground in reading the signs without scrambling the course \u2014 big picture held open, delayed entry into the next correction. The broadcast is the still pulse underneath alignment; where things line up will appear. The Signal that returns is already home; nothing on the map needs to be forced into stillness.",
+    "The Spark": "Peace meets the Spark as Ground not by closing wonder but by letting possibility delayed-enter \u2014 play without rush, the still pulse under every idea. What you transmit is imaginative and unforced: body of the room first, the next leap later. What the Field returns will become real as possibility that was never forced into stillness; this frequency is already home in the play.",
+    "The Challenger": "The Challenger receives Peace as Ground in the dare that does not scramble \u2014 holding what was wanted without rushing the growth. The broadcast is delayed entry: body of the standard first, the push later, a still pulse underneath the challenge. Training Ground returns as Signal; growth will appear without being forced into stillness.",
+    "The Witness": "Peace as Ground is the Witness's native field \u2014 space held open, no rush to fix, the still pulse of being heard. What you transmit is delayed entry into response: body of presence first, language later. What the Field returns is already home; nothing in this holding needs to be forced into stillness.",
+    "The Catalyst": "For the Catalyst, Peace as Ground is not a halt \u2014 it is the delayed entry that lets the next concrete step land. The broadcast is the still pulse underneath motion: body of intention first, the move later, nothing forced into stillness. What returns from the Field is Training Ground; getting things moving will manifest as home, not as scramble."
+  },
+  "signature": "bG7iZhdL8non3AR+0YLZTv0BQpx5HJPmPQFNcR9HImT7l262CFjXwwDVyvIKRkLSHi/ALUV1felnkStxaAYOCQ=="
+}
