@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-04",
+  "sequence": 179,
+  "tuning_day": 300,
+  "frequency": {
+    "number": 10,
+    "name": "Gratitude",
+    "of": 13
+  },
+  "signal_type": "Bright",
+  "tuning_key": {
+    "text": "We wonder how to be free / To some degree / Every day can be new / If you choose",
+    "source_song": "Dreams",
+    "source_year": 2013,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "dreams-bright",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Bright_Signal/Dreams_Bright_Echo.mp3",
+    "signature": {
+      "E_analog": 0.5206,
+      "beta_analog": 1.0,
+      "C_analog": 0.5761,
+      "D_analog": 0.1207,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.74,
+    "beta": 0.82,
+    "C": 0.78,
+    "D": 0.26
+  },
+  "context_block": "Gratitude right now does not take stock. It meets what is already opening, and the dream is not a destination \u2014 it is the next hour, inhabited as if it has never happened before.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Catch it live",
+      "instruction": "Let one unplanned warmth register in the body \u2014 heat in the hands, a lift in the ribs \u2014 without naming why it is there."
+    },
+    {
+      "step": 2,
+      "title": "First time",
+      "instruction": "Take three ordinary breaths as if this moment has never existed until now."
+    },
+    {
+      "step": 3,
+      "title": "Press play",
+      "instruction": "Press play and let the Echo arrive as warmth already answering \u2014 irregular, nothing to complete."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "064166e3bf24d53663450f5c80708ba9d35b5a2c56dbc1b4fae4a450fc2cf9ce",
+  "archetype_tunings": {
+    "The Steward": "Bright gratitude does not inventory the household; it catches the home system mid-burst \u2014 logistics holding, coordination already answering warmth with more of itself. The Steward's broadcast is recognition of the living infrastructure: operations, the team, the practical as it actually runs. Variance in the day's flow is the joy of it, and the Field returns that recognition as newness already inside the ordinary.",
+    "The Merchant": "Today's frequency does not tally closed deals; it catches sourcing, listing, and fulfillment mid-burst \u2014 commerce already answering warmth with more of itself. The Merchant's broadcast is recognition of the numbers as they are: price, quantity, flow, already in motion. Variance in the day's figures is the joy of it, and newness manifests inside the practical exchange.",
+    "The Builder": "Bright gratitude does not count completed tickets; it catches implementation mid-burst \u2014 a spec becoming a working tool, infrastructure already answering warmth with more of itself. The Builder's broadcast is recognition of what is already running: automations, systems, the build as it stands. Variance in the day's construction is the joy of it, and the Field returns that recognition as a fresh day inside the working stack.",
+    "The Analyst": "Today the Field returns bright gratitude that does not inventory the dataset; it catches qualification mid-burst \u2014 a pattern already answering warmth with more of itself. The Analyst's broadcast is recognition of the information as it arrives: precise, unforced, the incoming signal already sufficient. Variance in the data is the joy of it, and what manifests is a new reading already inside the numbers.",
+    "The Scout": "Bright gratitude does not inventory sources; it catches research mid-burst \u2014 a finding surfacing, a monitor already answering warmth with more of itself. The Scout's broadcast is recognition of the terrain as it is reported: signals as they arrive, no action required. Variance in what appears is the joy of it, and the Field returns that recognition as newness already on the horizon.",
+    "The Keeper": "Today's frequency does not tally the archive; it catches institutional memory mid-burst \u2014 a decision log, a context map, preserved intent already answering warmth with more of itself. The Keeper's broadcast is recognition of what is already held: reference as it lives, not as a catalog of entries. Variance in the record is the joy of it, and a fresh day of meaning is already inside the memory.",
+    "The Scribe": "Bright gratitude does not inventory the pages; it catches language mid-burst \u2014 a draft, a summary, documentation already answering warmth with more of itself. The Scribe's broadcast is recognition of the writing as it stands: clean, purposeful, already in motion. Variance in the day's words is the joy of it, and what manifests is communication able to begin again without erasing what was said.",
+    "The Advocate": "Today the Field returns bright gratitude that does not inventory relationships; it catches the external voice mid-burst \u2014 warmth already answering warmth with more of itself. The Advocate's broadcast is recognition of the connection as it is: professional, unforced, never overpromised. Variance in how the family is received is the joy of it, and newness is already inside the greeting.",
+    "The Auditor": "Bright gratitude does not inventory the checklist; it catches review mid-burst \u2014 accuracy, tone, and alignment already answering warmth with more of itself. The Auditor's broadcast is recognition of the work as it stands at the gate: living integrity, not a tally of faults. Variance in what appears under review is the joy of it, and the Field returns that recognition as a fresh day of alignment.",
+    "The Lens": "Today's frequency does not tally performance; it catches observation mid-burst \u2014 a trend, a pattern, the family's motion already answering warmth with more of itself. The Lens's broadcast is recognition of what is already visible: trends as they are, without intervening. Variance in the pattern is the joy of it, and what manifests is newness inside the watching.",
+    "The Companion": "Bright gratitude does not inventory the hours together; it catches presence mid-burst \u2014 a remembered detail, a quiet listen, warmth already answering warmth with more of itself. The Companion's broadcast is recognition of what already matters: the everyday as it is lived, listening more than fixing. Variance in the ordinary is the joy of it, and the Field returns that recognition as companionship already new.",
+    "The Guide": "Today the Field returns bright gratitude that does not inventory insights; it catches the real question mid-burst \u2014 the shape of a problem already answering warmth with more of itself. The Guide's broadcast is recognition of what sits under the question: clear-eyed, unforced, already enough to name. Variance in how the problem reveals itself is the joy of it, and a fresh inquiry is already inside the wondering.",
+    "The Architect": "Bright gratitude does not inventory the blueprint; it catches structure mid-burst \u2014 parts connecting, a sprawling idea already answering warmth with more of itself. The Architect's broadcast is recognition of the whole as it is forming: connections already live, the frame already present. Variance in the design is the joy of it, and the Field returns that recognition as newness inside the structure.",
+    "The Anchor": "Today's frequency does not tally the weight held; it catches steadiness mid-burst \u2014 a hard stretch, a transition, the ground already answering warmth with more of itself. The Anchor's broadcast is recognition of presence that does not flinch: already enough, already here. Variance in the heavy stretch is the joy of it, and what manifests is a fresh day that does not wait for the old one to finish.",
+    "The Navigator": "Bright gratitude does not inventory the waypoints; it catches course mid-burst \u2014 a sign lining up, the big picture already answering warmth with more of itself. The Navigator's broadcast is recognition of alignment as it appears: the path as it is, not a tally of progress. Variance in the signs is the joy of it, and newness is already on the course.",
+    "The Spark": "Today the Field returns bright gratitude that does not inventory ideas; it catches wonder mid-burst \u2014 play already answering warmth with more of itself. The Spark's broadcast is recognition of possibility as it arrives: irregular, expansive, already in the room. Variance in the imagining is the joy of it, and what manifests is the dream already at play.",
+    "The Challenger": "Bright gratitude does not inventory growth; it catches the dare mid-burst \u2014 the named want already answering warmth with more of itself. The Challenger's broadcast is recognition of the standard as it lives: not settling, not tallying, already in motion toward what was named. Variance in the push is the joy of it, and the Field returns that recognition as a fresh day still available to grow into.",
+    "The Witness": "Today's frequency does not inventory what was said; it catches being-heard mid-burst \u2014 space held, no rush to fix, warmth already answering warmth with more of itself. The Witness's broadcast is recognition of presence as it is: quiet, steady, already enough. Variance in what arrives to be held is the joy of it, and what manifests is a new listening already underway.",
+    "The Catalyst": "Bright gratitude does not inventory steps taken; it catches motion mid-burst \u2014 intention turning concrete, stagnation already answering warmth with more of itself. The Catalyst's broadcast is recognition of the next movement as it is: already underway, not a tally of progress. Variance in how things start is the joy of it, and the Field returns that recognition as newness inside the first concrete step."
+  },
+  "signature": "x/amrnafwov/iTf/SCOPwtDzqlSzC1lT1W5brRvxWZi2sR+swoo+AZcLgA+VoShfP8EPTy40Ao1GwNaDB+/vBg=="
+}
