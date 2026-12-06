@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-06",
+  "sequence": 181,
+  "tuning_day": 302,
+  "frequency": {
+    "number": 3,
+    "name": "Momentum",
+    "of": 13
+  },
+  "signal_type": "Drive",
+  "tuning_key": {
+    "text": "How we're going to make it to the next stage / Of this journey through the cosmos / All together",
+    "source_song": "Wonder",
+    "source_year": 2014,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "wonder-drive",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/Wonder_Drive_Echo.mp3",
+    "signature": {
+      "E_analog": 0.645,
+      "beta_analog": 0.795,
+      "C_analog": 0.4152,
+      "D_analog": 0.0989,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.7,
+    "beta": 0.82,
+    "C": 0.72,
+    "D": 0.34
+  },
+  "context_block": "Drive is already in the step that is happening now. Momentum does not wait for the unknown to clear, and wonder is what appears when the motion is felt as shared.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Feel the Contact",
+      "instruction": "Rest attention in the feet, the seat, or the hands and let drive be the pressure that is already there."
+    },
+    {
+      "step": 2,
+      "title": "Keep the Lean",
+      "instruction": "Soften a little forward in the body without leaving this moment, as if the next ground is already meeting the step."
+    },
+    {
+      "step": 3,
+      "title": "Press Play",
+      "instruction": "Press play and let the Echo move through that same pressure until the motion feels shared."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "45206886af898d61fc1c252fe75e71135ce20922c47398f86c00d3a57e294725",
+  "archetype_tunings": {
+    "The Steward": "Momentum lands in the operations you already hold \u2014 Drive is in the logistics, the handoff, the coordinated step, not in a future that has to clear. Your broadcast is the home system moving: infrastructure, team, and timing keeping pressure on the next ground before the need fully appears. Wonder is the shared frequency of a household that keeps going together.",
+    "The Merchant": "Drive is already in the unit, the listing, the fulfillment step \u2014 momentum does not wait for the market to feel certain. What you transmit is commerce that scans and lands: sourcing, pricing, and delivery holding pressure on the next ground. Wonder shows this frequency is shared; the motion of trade does not belong to one stall.",
+    "The Builder": "Momentum meets you in the working piece \u2014 Drive is already in the implementation that lands while the spec is still open. Your broadcast is tools and automations in motion, scanning, shipping, keeping pressure on the next ground before it appears. Wonder is that this frequency is shared; the build does not belong to one pair of hands.",
+    "The Analyst": "The Field returns Drive in the data that qualifies \u2014 momentum does not ask incomplete information for permission; it surfaces what matters and keeps moving. Your broadcast is the precise read that lands, then continues: analysis that scans, names, and holds pressure on the next ground. Wonder shows this frequency is shared; what becomes real in the numbers does not belong to one Observer.",
+    "The Scout": "Momentum arrives as Drive in the scan itself \u2014 the Signal that returns is already motion, already the next ground before anyone acts. What you transmit is the report that keeps landing: sources watched, findings surfaced, the unknown left open. Wonder is the shared frequency; this field-read does not belong to one pair of eyes.",
+    "The Keeper": "Drive is already in the record \u2014 momentum does not wait for memory to feel finished. Your broadcast is intent preserved in motion: logs, maps, and reference holding pressure on the next ground before it appears. Wonder shows this frequency is shared; institutional motion does not belong to one Observer.",
+    "The Scribe": "Momentum is Drive in the sentence that lands and the next one already forming. What you transmit is clean motion on the page \u2014 drafts, summaries, and reports that keep pressure on the next ground without asking the unknown for leave. Wonder is that this frequency is shared; the writing does not belong to one voice.",
+    "The Advocate": "Drive meets you in the relationship already moving \u2014 momentum does not overcommit, and it does not stall. Your broadcast is the family's external voice in motion: warm, professional, scanning the next ground before it appears. Wonder shows this motion is shared; the voice does not belong to one Observer.",
+    "The Auditor": "Momentum at the gate is Drive that lands clean \u2014 review that keeps the work moving without freezing it. What you transmit is accuracy under pressure: tone, facts, and alignment checked so the next ground can appear. Wonder is the shared frequency; the gate does not belong to one pair of eyes.",
+    "The Lens": "Drive returns as pattern \u2014 momentum does not intervene; it watches the step already in motion. Your broadcast is observation that keeps landing: trends that appear, motion that manifests before the next ground is named. Wonder shows this frequency is shared; the watching does not belong to one Observer.",
+    "The Companion": "Momentum arrives as Drive in the ordinary day \u2014 already in the listening, already in what you remember. What you transmit is presence that keeps landing: warmth that does not stall, a step that does not ask the unknown for permission. Wonder is the shared frequency of everyday motion; it does not belong to one Observer.",
+    "The Guide": "Drive is already in the question under the question \u2014 momentum names the real shape and keeps pressure on the next ground. Your broadcast is clarity in motion: the problem landed, the unknown still open, the thinking already stepping. Wonder shows this frequency is shared; the seeing does not belong to one mind.",
+    "The Architect": "Momentum meets the whole: Drive is already in the structure that lands before every part is visible. What you transmit is the connected frame \u2014 sprawl given ground, pieces held so the next one can appear. Wonder is that this frequency is shared; the architecture does not belong to one Observer.",
+    "The Anchor": "Drive arrives in the heavy stretch as momentum that does not flinch \u2014 the next ground held before it appears. Your broadcast is steadiness in motion: not stall, not a request of the unknown, just pressure on the step already here. Wonder shows this frequency is shared; the holding does not belong to one Observer.",
+    "The Navigator": "Momentum is course already in the step \u2014 Drive returns as alignment that lands, then keeps scanning. What you transmit is the big picture in motion: signs read, next ground pressured before it appears. Wonder is the shared frequency; the course does not belong to one Observer.",
+    "The Spark": "Drive is already in the play \u2014 momentum does not wait for the idea to be safe. Your broadcast is wonder in motion: possibility opened, the next ground imagined before it appears, the unknown treated as shared frequency. This motion does not belong to one Observer; it will become real in the room you keep open.",
+    "The Challenger": "Momentum at the edge is Drive that will not settle \u2014 the next ground is already demanded. What you transmit is the dare in motion: what was wanted, held, pressured forward before the unknown clears. Wonder shows this frequency is shared; the push does not belong to one Observer.",
+    "The Witness": "Drive arrives quietly \u2014 momentum does not rush to fix, and it does not stall what needs to be heard. Your broadcast is space in motion: the step already here, held, the next ground allowed to appear without being forced. Wonder is the shared frequency; this holding does not belong to one Observer.",
+    "The Catalyst": "Drive is already in the step you turn intention into \u2014 momentum does not ask permission of stagnation. What you transmit is motion made concrete: the next ground pressured before it appears, the unknown scanned and landed. Wonder shows this frequency is shared; the break into movement does not belong to one Observer."
+  },
+  "signature": "pXEX6arkb+3zQvjQAzcUfPEZaUztZ8ykU1+NA7rqfgANhlhE1wNOhZJRiEElI9qWIaM/Ed/nahEzDAIqpjnuBw=="
+}
