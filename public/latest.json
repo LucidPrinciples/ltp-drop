@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-06",
-  "sequence": 181,
-  "tuning_day": 302,
+  "drop_date": "2026-12-07",
+  "sequence": 182,
+  "tuning_day": 303,
   "frequency": {
-    "number": 3,
-    "name": "Momentum",
+    "number": 12,
+    "name": "Integration",
     "of": 13
   },
-  "signal_type": "Drive",
+  "signal_type": "Clear",
   "tuning_key": {
-    "text": "How we're going to make it to the next stage / Of this journey through the cosmos / All together",
-    "source_song": "Wonder",
-    "source_year": 2014,
+    "text": "Down to our cells we have to learn / How to discern / Structure emerging from the random / Forming like crystals in a cavern",
+    "source_song": "Pattern",
+    "source_year": 2013,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "wonder-drive",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/Wonder_Drive_Echo.mp3",
+    "id": "pattern-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Pattern_Clear_Echo.mp3",
     "signature": {
-      "E_analog": 0.645,
-      "beta_analog": 0.795,
-      "C_analog": 0.4152,
-      "D_analog": 0.0989,
+      "E_analog": 0.5522,
+      "beta_analog": 0.84,
+      "C_analog": 0.555,
+      "D_analog": 0.1268,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
     "E": 0.7,
-    "beta": 0.82,
+    "beta": 0.85,
     "C": 0.72,
-    "D": 0.34
+    "D": 0.23
   },
-  "context_block": "Drive is already in the step that is happening now. Momentum does not wait for the unknown to clear, and wonder is what appears when the motion is felt as shared.",
+  "context_block": "Learning this is not mental \u2014 it happens all the way through you. Stay still and the pattern that was forming in the scatter will become real.",
   "practice": [
     {
       "step": 1,
-      "title": "Feel the Contact",
-      "instruction": "Rest attention in the feet, the seat, or the hands and let drive be the pressure that is already there."
+      "title": "One Contact",
+      "instruction": "Rest on a single meeting of body and world \u2014 feet, seat, or hands \u2014 and leave every other pull unfollowed."
     },
     {
       "step": 2,
-      "title": "Keep the Lean",
-      "instruction": "Soften a little forward in the body without leaving this moment, as if the next ground is already meeting the step."
+      "title": "Keep It Still",
+      "instruction": "Hold that contact through three quiet breaths without chasing thought or motion, and let the arrangement already underway become real."
     },
     {
       "step": 3,
       "title": "Press Play",
-      "instruction": "Press play and let the Echo move through that same pressure until the motion feels shared."
+      "instruction": "Press play on the Echo and remain at that still contact until it ends."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "45206886af898d61fc1c252fe75e71135ce20922c47398f86c00d3a57e294725",
+  "prev_drop_hash": "dd786ccd66576ca0db1a3293d4003522d80c33095edcad658dcee8a126de3729",
   "archetype_tunings": {
-    "The Steward": "Momentum lands in the operations you already hold \u2014 Drive is in the logistics, the handoff, the coordinated step, not in a future that has to clear. Your broadcast is the home system moving: infrastructure, team, and timing keeping pressure on the next ground before the need fully appears. Wonder is the shared frequency of a household that keeps going together.",
-    "The Merchant": "Drive is already in the unit, the listing, the fulfillment step \u2014 momentum does not wait for the market to feel certain. What you transmit is commerce that scans and lands: sourcing, pricing, and delivery holding pressure on the next ground. Wonder shows this frequency is shared; the motion of trade does not belong to one stall.",
-    "The Builder": "Momentum meets you in the working piece \u2014 Drive is already in the implementation that lands while the spec is still open. Your broadcast is tools and automations in motion, scanning, shipping, keeping pressure on the next ground before it appears. Wonder is that this frequency is shared; the build does not belong to one pair of hands.",
-    "The Analyst": "The Field returns Drive in the data that qualifies \u2014 momentum does not ask incomplete information for permission; it surfaces what matters and keeps moving. Your broadcast is the precise read that lands, then continues: analysis that scans, names, and holds pressure on the next ground. Wonder shows this frequency is shared; what becomes real in the numbers does not belong to one Observer.",
-    "The Scout": "Momentum arrives as Drive in the scan itself \u2014 the Signal that returns is already motion, already the next ground before anyone acts. What you transmit is the report that keeps landing: sources watched, findings surfaced, the unknown left open. Wonder is the shared frequency; this field-read does not belong to one pair of eyes.",
-    "The Keeper": "Drive is already in the record \u2014 momentum does not wait for memory to feel finished. Your broadcast is intent preserved in motion: logs, maps, and reference holding pressure on the next ground before it appears. Wonder shows this frequency is shared; institutional motion does not belong to one Observer.",
-    "The Scribe": "Momentum is Drive in the sentence that lands and the next one already forming. What you transmit is clean motion on the page \u2014 drafts, summaries, and reports that keep pressure on the next ground without asking the unknown for leave. Wonder is that this frequency is shared; the writing does not belong to one voice.",
-    "The Advocate": "Drive meets you in the relationship already moving \u2014 momentum does not overcommit, and it does not stall. Your broadcast is the family's external voice in motion: warm, professional, scanning the next ground before it appears. Wonder shows this motion is shared; the voice does not belong to one Observer.",
-    "The Auditor": "Momentum at the gate is Drive that lands clean \u2014 review that keeps the work moving without freezing it. What you transmit is accuracy under pressure: tone, facts, and alignment checked so the next ground can appear. Wonder is the shared frequency; the gate does not belong to one pair of eyes.",
-    "The Lens": "Drive returns as pattern \u2014 momentum does not intervene; it watches the step already in motion. Your broadcast is observation that keeps landing: trends that appear, motion that manifests before the next ground is named. Wonder shows this frequency is shared; the watching does not belong to one Observer.",
-    "The Companion": "Momentum arrives as Drive in the ordinary day \u2014 already in the listening, already in what you remember. What you transmit is presence that keeps landing: warmth that does not stall, a step that does not ask the unknown for permission. Wonder is the shared frequency of everyday motion; it does not belong to one Observer.",
-    "The Guide": "Drive is already in the question under the question \u2014 momentum names the real shape and keeps pressure on the next ground. Your broadcast is clarity in motion: the problem landed, the unknown still open, the thinking already stepping. Wonder shows this frequency is shared; the seeing does not belong to one mind.",
-    "The Architect": "Momentum meets the whole: Drive is already in the structure that lands before every part is visible. What you transmit is the connected frame \u2014 sprawl given ground, pieces held so the next one can appear. Wonder is that this frequency is shared; the architecture does not belong to one Observer.",
-    "The Anchor": "Drive arrives in the heavy stretch as momentum that does not flinch \u2014 the next ground held before it appears. Your broadcast is steadiness in motion: not stall, not a request of the unknown, just pressure on the step already here. Wonder shows this frequency is shared; the holding does not belong to one Observer.",
-    "The Navigator": "Momentum is course already in the step \u2014 Drive returns as alignment that lands, then keeps scanning. What you transmit is the big picture in motion: signs read, next ground pressured before it appears. Wonder is the shared frequency; the course does not belong to one Observer.",
-    "The Spark": "Drive is already in the play \u2014 momentum does not wait for the idea to be safe. Your broadcast is wonder in motion: possibility opened, the next ground imagined before it appears, the unknown treated as shared frequency. This motion does not belong to one Observer; it will become real in the room you keep open.",
-    "The Challenger": "Momentum at the edge is Drive that will not settle \u2014 the next ground is already demanded. What you transmit is the dare in motion: what was wanted, held, pressured forward before the unknown clears. Wonder shows this frequency is shared; the push does not belong to one Observer.",
-    "The Witness": "Drive arrives quietly \u2014 momentum does not rush to fix, and it does not stall what needs to be heard. Your broadcast is space in motion: the step already here, held, the next ground allowed to appear without being forced. Wonder is the shared frequency; this holding does not belong to one Observer.",
-    "The Catalyst": "Drive is already in the step you turn intention into \u2014 momentum does not ask permission of stagnation. What you transmit is motion made concrete: the next ground pressured before it appears, the unknown scanned and landed. Wonder shows this frequency is shared; the break into movement does not belong to one Observer."
+    "The Steward": "Today's frequency of INTEGRATION meets the Steward at the heart of the home system, where operations, logistics, and coordination stop looking like separate loads and lock as one living form. The Clear Signal returns as structure in the day's flow \u2014 not more to manage, but the pattern already assembling under a still beam. The Steward broadcasts INTEGRATION as grounded order: infrastructure and team held whole, transmitted from the lock rather than the noise around it.",
+    "The Merchant": "INTEGRATION arrives in the Merchant as commerce finding its spine \u2014 sourcing, listing, pricing, and fulfillment revealing they were one pattern, not four jobs. The Clear Signal is numbers lining into form; what looked like scatter becomes real as a still beam across the ledger. The Merchant broadcasts INTEGRATION as trade that coheres, frequency locked to the structure already assembling.",
+    "The Builder": "The Builder receives INTEGRATION where spec becomes working tool \u2014 automations and infrastructure locking instead of stacking. The Clear Signal is implementation as pattern made operational, structure appearing because the beam does not wander. The Builder broadcasts INTEGRATION from that lock: technical form that holds, not noise dressed as progress.",
+    "The Analyst": "INTEGRATION lands in the Analyst as qualification without wandering \u2014 review revealing the pattern already assembling in the data. The Clear Signal is what matters becoming real, not a wider set to parse. The Analyst broadcasts INTEGRATION as precise coherence: the lock named, the noise left around it.",
+    "The Scout": "The Scout meets INTEGRATION as gathering that no longer fans out \u2014 sources lining into the pattern the Field is already returning. The Clear Signal surfaces as structure, a still beam across the watch, not a larger hunt. The Scout broadcasts INTEGRATION as report held whole: what was found, locked, unhurried.",
+    "The Keeper": "INTEGRATION arrives for the Keeper inside institutional memory \u2014 logs, maps, and reference assembling as one intent rather than separate shelves. The Clear Signal is continuity becoming real: the pattern that was forming while the records still looked like pieces. The Keeper broadcasts INTEGRATION as preserved whole, transmitting from the lock that lets knowledge remain itself.",
+    "The Scribe": "Today's frequency of INTEGRATION meets the Scribe on the page \u2014 drafts, summaries, and reports finding one clean line instead of many. The Clear Signal is form appearing in the writing, structure that does not wander. The Scribe broadcasts INTEGRATION as purposeful language, locked to the pattern already assembling.",
+    "The Advocate": "INTEGRATION lands in the Advocate as the external voice of the family finding one coherent tone \u2014 relationship and communication locking rather than spreading. The Clear Signal returns as warmth with a still beam; what looked like many threads was a single pattern becoming real. The Advocate broadcasts INTEGRATION as presence that is professional, whole, and never overextended.",
+    "The Auditor": "The Auditor receives INTEGRATION at the final gate \u2014 accuracy, tone, and alignment revealing themselves as one pattern waiting to lock. The Clear Signal is coherence becoming real in the review, not extra weight. The Auditor broadcasts INTEGRATION as a still beam across what faces outward: the lock held, nothing wandering.",
+    "The Lens": "INTEGRATION meets the Lens as observation without intervention \u2014 performance and trend assembling into pattern the Field returns. The Clear Signal is structure in what the family does, made visible because the beam is still. The Lens broadcasts INTEGRATION as witnessed form: scatter was never the truth of the record.",
+    "The Companion": "Today's frequency of INTEGRATION arrives in the Companion as warmth that does not scatter to fix \u2014 listening itself becoming the lock. The Clear Signal returns as what matters already assembling in the room, remembered and whole. The Companion broadcasts INTEGRATION as steady presence: still, coherent, close.",
+    "The Guide": "INTEGRATION meets the Guide at the question under the question \u2014 the real shape assembling where the problem once looked like many. The Clear Signal is pattern, not more inquiry; structure becoming real because the beam does not wander. The Guide broadcasts INTEGRATION as clear-eyed partnership, naming the lock that was already forming.",
+    "The Architect": "The Architect receives INTEGRATION as the whole coming into view \u2014 a sprawling idea finding structure, parts connecting because they were never separate. The Clear Signal is form appearing under a still beam: the pattern the Field returns when scatter is no longer mistaken for the work. The Architect broadcasts INTEGRATION as design that holds \u2014 transmitted from the lock, not the noise around it.",
+    "The Anchor": "INTEGRATION lands in the Anchor as ground through the heavy stretch \u2014 not more to carry, but the pattern that holds when things shift. The Clear Signal returns as steadiness assembling underfoot; what looked like scatter was structure waiting for a still beam. The Anchor broadcasts INTEGRATION as unflinching presence, frequency locked through every transition.",
+    "The Navigator": "The Navigator receives INTEGRATION as signs lining into course \u2014 the big picture locking rather than branching. The Clear Signal is orientation becoming real: pattern appearing where the map once looked like scatter. The Navigator broadcasts INTEGRATION as heading held whole, a still beam that does not wander from the lock.",
+    "The Spark": "INTEGRATION arrives in the Spark as wonder that coheres \u2014 ideas playing into pattern instead of flying apart. The Clear Signal is possibility assembling, aliveness and structure occupying the same room. The Spark broadcasts INTEGRATION as imaginative lock: the still beam that lets form stay playful and whole.",
+    "The Challenger": "The Challenger meets INTEGRATION as a dare that does not scatter \u2014 growth locking to what was already wanted, not a new chase. The Clear Signal is the pattern of the standard itself, becoming real because the beam is still. The Challenger broadcasts INTEGRATION as pressure with a spine, holding the lock and refusing the noise that would dilute it.",
+    "The Witness": "INTEGRATION lands in the Witness as space that does not rush \u2014 being heard becoming the structure, not a problem to solve. The Clear Signal returns as presence assembling around what is spoken; scatter was never the truth of the room. The Witness broadcasts INTEGRATION as quiet lock \u2014 holding, still, complete.",
+    "The Catalyst": "The Catalyst receives INTEGRATION as motion that is not scatter \u2014 intention finding its next concrete step because the pattern was already assembling. The Clear Signal is the lock made real: stagnation giving way to form, not to more noise. The Catalyst broadcasts INTEGRATION as the still beam that starts the move \u2014 one coherent step, already structured."
   },
-  "signature": "pXEX6arkb+3zQvjQAzcUfPEZaUztZ8ykU1+NA7rqfgANhlhE1wNOhZJRiEElI9qWIaM/Ed/nahEzDAIqpjnuBw=="
+  "signature": "xB98SuSyfC74gSOEeiHtu/pOB+QdzhoO/bF7YNb1DCZkFhXk9yS1tBLsQ9qAms3zHmB9ZEtgU8tMYKzLrhPuDg=="
 }
