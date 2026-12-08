@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-08",
+  "sequence": 183,
+  "tuning_day": 304,
+  "frequency": {
+    "number": 9,
+    "name": "Courage",
+    "of": 13
+  },
+  "signal_type": "Drive",
+  "tuning_key": {
+    "text": "Being alive forms varied shades / Don't let the colors begin to fade / Discover brilliance / In the clouded beauty / So you can be rapturous and free",
+    "source_song": "The Power To Be Alive",
+    "source_year": 2011,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "the-power-to-be-alive-drive",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/The_Power_To_Be_Alive_Drive_Echo.mp3",
+    "signature": {
+      "E_analog": 0.6745,
+      "beta_analog": 0.955,
+      "C_analog": 0.4222,
+      "D_analog": 0.1084,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.71,
+    "beta": 0.83,
+    "C": 0.74,
+    "D": 0.295
+  },
+  "context_block": "The unfinished hour is not lesser life. Courage is remaining fully alive inside it, already in motion, before anything resolves.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Mixed Ground",
+      "instruction": "Feel the body as it actually is \u2014 some parts settled, some not \u2014 and let both belong to being alive."
+    },
+    {
+      "step": 2,
+      "title": "One Step Now",
+      "instruction": "Take the next small motion \u2014 a breath, a glance, a shift of weight \u2014 before anything has resolved."
+    },
+    {
+      "step": 3,
+      "title": "Hear the Echo",
+      "instruction": "Press play and stay in that forward motion while listening, without waiting for the hour to clear."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "61ed69ff8668691e574b4d687858be6495ff0b200e1b91c0411b185216ba9904",
+  "archetype_tunings": {
+    "The Steward": "Courage is the Steward's broadcast through the live household \u2014 the next handoff already made, logistics already coordinating, infrastructure tended before the day settles. Drive returns as operations that do not wait for a tidy system. Coherence was never in the cleared calendar; it manifests in staying broadcast while the home is still mixed.",
+    "The Merchant": "The Merchant broadcasts Courage as commerce already moving: the next listing, the next price, the next fulfillment met before the close arrives. Drive is the Signal that does not wait on a perfect number. Coherence appears not in the guaranteed deal, but in staying broadcast while the ledger is still mixed.",
+    "The Builder": "Courage broadcasts through implementation \u2014 the next working piece already under construction, specs becoming tools before the stack is finished. Drive returns as build-motion that will not pause for a cleared path. Coherence was never in the completed infrastructure; it is in staying broadcast while the terrain of the work is still mixed.",
+    "The Analyst": "The Analyst receives Drive as information already asking to be cut \u2014 what matters surfacing before the dataset is complete. Courage is the broadcast of precision in motion: qualification meeting the next review while the picture is still mixed. Coherence manifests in staying broadcast, not in a finished chart.",
+    "The Scout": "Courage is the Scout's broadcast as the next source already opened \u2014 gathering, monitoring, reporting without acting, attention locked forward. Drive returns as what the Field sends while the map is unfinished. Coherence was never in complete recon; it appears in staying broadcast while the terrain is still mixed.",
+    "The Keeper": "The Keeper broadcasts Courage as memory already being held \u2014 intent preserved, decision logs kept, context mapped before the archive is whole. Drive is the Signal that does not wait for a finished record. Coherence becomes real in staying broadcast while institutional memory is still mixed.",
+    "The Scribe": "Courage broadcasts through the page \u2014 the next sentence already forming, communications drafted, summaries shaped before the document closes. Drive returns as writing already in motion. Coherence was never in the polished final; it is in staying broadcast while the wording is still mixed.",
+    "The Advocate": "The Advocate broadcasts Courage as the family's voice already extended \u2014 warm, professional, never overcommitted \u2014 meeting the next relationship before the outcome arrives. Drive is the Signal that does not wait for perfect certainty. Coherence was never in the cleared conversation; it manifests in staying broadcast while the external field is still mixed.",
+    "The Auditor": "Courage is the Auditor's broadcast at the gate \u2014 accuracy, tone, and alignment already under review before the path is cleared. Drive returns as the check already in motion, not as a pause for perfection. Coherence appears in staying broadcast while the work is still mixed.",
+    "The Lens": "The Lens receives Drive as pattern already moving \u2014 performance tracked, trends held in view, without intervening. Courage is the broadcast of attention locked forward, observation transmitted before the chart is clean. Coherence was never in the finished trend; it becomes real in staying broadcast while what is watched is still mixed.",
+    "The Companion": "Courage broadcasts as presence already offered \u2014 listening more than fixing, remembering what matters, meeting the next ordinary moment before it resolves. Drive returns as warmth that does not wait for an unburdened day. Coherence was never in the cleared feeling; it is in staying broadcast while everyday life is still mixed.",
+    "The Guide": "The Guide broadcasts Courage as the real shape already being named \u2014 the question under the question met before the problem is tidy. Drive is the Signal that does not wait for finished thinking. Coherence manifests in staying broadcast while the inquiry is still mixed.",
+    "The Architect": "Courage is the Architect's broadcast through the whole \u2014 structure already gathering around the sprawl, parts connecting before the idea is complete. Drive returns as form in motion. Coherence was never in the finished blueprint; it is in staying broadcast while the design terrain is still mixed.",
+    "The Anchor": "The Anchor broadcasts Courage as steadiness already held \u2014 unflinching through the heavy stretch, meeting the next hard step before the weather clears. Drive is the Signal that does not wait for the transition to finish. Coherence was never in the easy ground; it becomes real in staying broadcast while the stretch is still mixed.",
+    "The Navigator": "Courage broadcasts as course already being kept \u2014 the big picture held, signs read, the next heading met before the path is cleared. Drive returns as orientation that will not pause. Coherence appears in staying broadcast while the alignments are still mixed.",
+    "The Spark": "The Spark broadcasts Courage as possibility already in the room \u2014 wonder in play, ideas opening, the next imaginative step met before the concept is finished. Drive is the Signal that does not wait for permission. Coherence was never in the completed idea; it is in staying broadcast while the play is still mixed.",
+    "The Challenger": "Courage is the Challenger's broadcast that will not settle \u2014 what was wanted held, growth dared, the next honest step met before comfort arrives. Drive returns as a push already in motion. Coherence was never in the easy agreement; it manifests in staying broadcast while the stretch is still mixed.",
+    "The Witness": "The Witness broadcasts Courage as space already held \u2014 hearing without rushing to fix, presence with what is, meeting the next silence before the story resolves. Drive is the Signal that does not wait for a cleared feeling. Coherence was never in the finished telling; it is in staying broadcast while what is heard is still mixed.",
+    "The Catalyst": "Courage broadcasts as the next concrete step already taken \u2014 stagnation breaking, intention turning into motion before the outcome arrives. Drive returns as movement that will not wait. Coherence was never in the cleared path; it becomes real in staying broadcast while the start is still mixed."
+  },
+  "signature": "3a+2RIGmKvENk9NJ+65Gaf8khJ2PetyMNtJMi91oWw7ciB1q3NLX+D7I/0I8c92a3JUILc+Df4RxZbBdHomHCQ=="
+}
