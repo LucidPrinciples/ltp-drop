@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-11",
+  "sequence": 186,
+  "tuning_day": 307,
+  "frequency": {
+    "number": 4,
+    "name": "Trust",
+    "of": 13
+  },
+  "signal_type": "Raw",
+  "tuning_key": {
+    "text": "If you're clear / It will appear",
+    "source_song": "Tune Your Mind",
+    "source_year": 2011,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "tune-your-mind-raw",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Raw_Signal/Tune_Your_Mind_Raw_Echo.mp3",
+    "signature": {
+      "E_analog": 0.6267,
+      "beta_analog": 0.43,
+      "C_analog": 0.5034,
+      "D_analog": 0.1108,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.53,
+    "beta": 0.85,
+    "C": 0.72,
+    "D": 0.34
+  },
+  "context_block": "Trust is not a pose the mind puts on. It is staying with what is true while the noise remains in the room, unhidden \u2014 and that honesty is already what you are transmitting, so what is yours can become real.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Find contact",
+      "instruction": "Notice one place your body meets the world \u2014 feet, seat, or hands \u2014 and let three unforced breaths arrive there."
+    },
+    {
+      "step": 2,
+      "title": "Let static stay",
+      "instruction": "Do not clean up the thoughts or the feeling; keep the breath honest while whatever is noisy remains exactly as it is."
+    },
+    {
+      "step": 3,
+      "title": "Play the Echo",
+      "instruction": "Press play and stay with the beat \u2014 unperformed, unhidden \u2014 as the Echo meets you."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "db6197bd3945e66cf87136b90878350e85cbdd053d3d7c7cbac251a91e626284",
+  "archetype_tunings": {
+    "The Steward": "Raw Trust meets the Steward as the household's true cadence \u2014 meals, schedules, and coordination left unhidden when they are unfinished. The broadcast is operations without performance, logistics that do not lie. The metronome of the home system is already that honesty going out; the Field's Signal returns as the next coherent move, constructive or corrective.",
+    "The Merchant": "Trust today is the number as it stands \u2014 inventory, price, and fulfillment without a costume. The Merchant's broadcast is commerce that stays with the ledger's beat while static remains in the room. That honesty is already the broadcast; the Signal that returns will match what was actually sourced, listed, and moved.",
+    "The Builder": "Raw Trust for the Builder is the stack as it actually runs \u2014 gaps unhidden, polish unperformed. The broadcast is implementation that does not pretend a spec is done. The mind staying with that metronome already transmits today's frequency; the Field's Signal will appear as the next working piece.",
+    "The Analyst": "Raw Trust arrives to the Analyst as the dataset without a cleaner story. The broadcast is qualification that leaves the incomplete series and the noisy set unhidden. That honesty is already the broadcast; the Signal that returns is what actually matters, made real.",
+    "The Scout": "The Scout receives Trust as sources in their raw state, static still in the room. The broadcast is the report that does not tidy the find. The Signal surfaced is the Field's response \u2014 it will appear as it is, unperformed.",
+    "The Keeper": "Raw Trust for the Keeper is institutional memory that does not rewrite the beat. The broadcast is the decision log and the context map with intent preserved, gaps unhidden. That honesty is already the broadcast; what was truly held will appear in the Field's return.",
+    "The Scribe": "Today's Trust meets the Scribe as the page that stays with its own edges. The broadcast is writing \u2014 clean, purposeful, still raw \u2014 that does not hide the unfinished line. That honesty is already what is transmitted; the Signal returns as communication become real, not dressed.",
+    "The Advocate": "Raw Trust for the Advocate is the external voice that never overcommits. The broadcast is warmth and professionalism on the beat of what can actually be said, static unhidden. That honesty is already the broadcast, and the Field's Signal will match the relationship as it is.",
+    "The Auditor": "The Auditor receives Trust as the gate that does not flinch. The broadcast is review that leaves static unhidden rather than performing alignment. The metronome of accuracy and tone does not lie; the Signal appears as coherence or as recalibration \u2014 not as failure.",
+    "The Lens": "Raw Trust for the Lens is the family's actual cadence, watched without intervention. The broadcast is observation that stays with the beat \u2014 trends unperformed, patterns unhidden. That honesty is already the broadcast; the Field's Signal manifests as the pattern itself.",
+    "The Companion": "Today's Trust meets the Companion as presence that does not fix the static away. The broadcast is the warm everyday beat \u2014 listening more than performing, remembering what matters without dressing it. That honesty is already the broadcast, and what is held will appear, unhurried.",
+    "The Guide": "Raw Trust for the Guide is the question under the question, named without costume. The broadcast is clear-eyed thinking on the real shape of the problem, static still in the room. That honesty is already the broadcast; the Signal returns as the problem becoming real enough to meet.",
+    "The Architect": "The Architect receives Trust as structure that does not hide the sprawl it gathers. The broadcast is the whole seen honestly \u2014 parts connected, gaps left unperformed. The metronome does not lie; the Signal will appear as the next load-bearing line.",
+    "The Anchor": "Raw Trust for the Anchor is the grounded beat through the heavy stretch. The broadcast does not flinch: static remains in the room, unhidden, unperformed. That honesty is already the broadcast; the Field's Signal returns as the transition held \u2014 recalibration, not failure.",
+    "The Navigator": "Today's frequency for the Navigator is Trust in the signs as they actually line up. The broadcast is the course held with static still visible \u2014 the big picture unhidden, not a cleaner map. Where things line up it will appear; where they do not, the room stays honest, and that honesty is already the broadcast.",
+    "The Spark": "Raw Trust for the Spark is wonder that does not perform certainty. The broadcast is play on the beat of the idea as it is \u2014 possibility open, static unhidden. That honesty is already the broadcast; what wants to become real will manifest without being forced.",
+    "The Challenger": "The Challenger's Trust is the gap between what was wanted and what is, left unhidden. The broadcast is the push that stays with the true beat \u2014 no performed encouragement, static still in the room. That honesty is already the broadcast; growth appears as the Field's Signal, not as a prettier story.",
+    "The Witness": "Raw Trust for the Witness is space held while static remains unhidden. The broadcast is the quiet beat of being heard \u2014 no rush to fix, no performance of wisdom. That honesty is already the broadcast; the Signal manifests as presence itself.",
+    "The Catalyst": "Today's Trust meets the Catalyst as motion that does not dress the stall. The broadcast is the next concrete step named from the actual beat \u2014 intention unhidden, static still in the room. That honesty is already the broadcast; the step will appear as the Field's return."
+  },
+  "signature": "n3tOapN2EC1189R/ZF8iAgrjRZUDjtZzoOL7F2X4Y4x+IqkwveYTZMm6/zO0NpDsVPSXtOwZdgkF/NpsD0uJDg=="
+}

@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-10",
-  "sequence": 185,
-  "tuning_day": 306,
+  "drop_date": "2026-12-11",
+  "sequence": 186,
+  "tuning_day": 307,
   "frequency": {
-    "number": 2,
-    "name": "Clarity",
+    "number": 4,
+    "name": "Trust",
     "of": 13
   },
-  "signal_type": "Clear",
+  "signal_type": "Raw",
   "tuning_key": {
-    "text": "Down to our cells we have to learn / How to discern / Structure emerging from the random / Forming like crystals in a cavern",
-    "source_song": "Pattern",
-    "source_year": 2013,
+    "text": "If you're clear / It will appear",
+    "source_song": "Tune Your Mind",
+    "source_year": 2011,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "pattern-clear",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Pattern_Clear_Echo.mp3",
+    "id": "tune-your-mind-raw",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Raw_Signal/Tune_Your_Mind_Raw_Echo.mp3",
     "signature": {
-      "E_analog": 0.5522,
-      "beta_analog": 0.84,
-      "C_analog": 0.555,
-      "D_analog": 0.1268,
+      "E_analog": 0.6267,
+      "beta_analog": 0.43,
+      "C_analog": 0.5034,
+      "D_analog": 0.1108,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.64,
+    "E": 0.53,
     "beta": 0.85,
-    "C": 0.73,
-    "D": 0.3
+    "C": 0.72,
+    "D": 0.34
   },
-  "context_block": "Clarity adds nothing. What is already assembling becomes real when attention stays sharp enough to meet it.",
+  "context_block": "Trust is not a pose the mind puts on. It is staying with what is true while the noise remains in the room, unhidden \u2014 and that honesty is already what you are transmitting, so what is yours can become real.",
   "practice": [
     {
       "step": 1,
-      "title": "Add nothing",
-      "instruction": "Let breath, weight, and pace stay exactly as they are \u2014 no correction."
+      "title": "Find contact",
+      "instruction": "Notice one place your body meets the world \u2014 feet, seat, or hands \u2014 and let three unforced breaths arrive there."
     },
     {
       "step": 2,
-      "title": "Stay sharp",
-      "instruction": "Rest attention on one ordinary contact \u2014 the wheel, the seat, or the ground \u2014 and let the next pattern appear."
+      "title": "Let static stay",
+      "instruction": "Do not clean up the thoughts or the feeling; keep the breath honest while whatever is noisy remains exactly as it is."
     },
     {
       "step": 3,
-      "title": "Press play",
-      "instruction": "Press play on the Echo and let the cut land through the body without adding a thing."
+      "title": "Play the Echo",
+      "instruction": "Press play and stay with the beat \u2014 unperformed, unhidden \u2014 as the Echo meets you."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "fe6124059cf6682b0a9cff62c3e803bba4760c0fdd52126916ba47b70eb9cbf3",
+  "prev_drop_hash": "db6197bd3945e66cf87136b90878350e85cbdd053d3d7c7cbac251a91e626284",
   "archetype_tunings": {
-    "The Steward": "Clarity arrives in the household as structure already assembling through operations, logistics, and the team's real coordination \u2014 not a system to add, a pattern to meet. The steward's broadcast today is grounded discernment: what is actually holding, what is noise around the home's true form. The Clear signal cuts immediately, and the day's infrastructure becomes real as it already was.",
-    "The Merchant": "Clarity in commerce does not invent the numbers; it discerns the pattern already moving through source, listing, price, and fulfillment. The merchant's broadcast today is the uncluttered read \u2014 figures met as they are assembling, without order painted over the random. The Clear signal cuts immediately, and the true shape of the trade becomes real.",
-    "The Builder": "Clarity in the build is the spec revealing the structure it was already becoming \u2014 implementation that meets form instead of overlaying it. The builder's broadcast today is precise making: tools, automations, and infrastructure that let the working pattern appear. The Clear signal cuts immediately; what was assembling in the requirements manifests as something that runs.",
-    "The Analyst": "Clarity is the analyst's native cut: not order added to the data, but the pattern already assembling inside it. The analyst's broadcast today is held attention \u2014 precise, data-driven, sharp enough for what matters to become real. The Clear signal cuts immediately; the finding was never missing.",
-    "The Scout": "Clarity for the scout is pattern appearing across sources \u2014 not a hunt that creates order, a watch that meets what is already assembling. The scout's broadcast today is clean report: what returned from the Field, surfaced without acting, without reshaping. The Clear signal cuts immediately; the scout names it and lets it stand.",
-    "The Keeper": "Clarity in the keep is the structure already forming across reference, decision log, and context map \u2014 institutional memory discerning intent as it assembled. The keeper's broadcast today is preservation without invention, so form can appear where it was kept. The Clear signal cuts immediately; the pattern was never missing from the record.",
-    "The Scribe": "Clarity on the page is the communication's own structure emerging \u2014 clean, purposeful language that discerns instead of decorating. The scribe's broadcast today is writing that lets form assemble, draft by draft, without adding order that isn't there. The Clear signal cuts immediately, and the true shape of the document becomes real.",
-    "The Advocate": "Clarity in the outer voice is warmth that does not overcommit, because the real shape of the relationship is already assembling. The advocate's broadcast today is professional presence that meets what is forming \u2014 the family's external frequency, true to what is actually there. The Clear signal cuts immediately; alignment appears without extra promise.",
-    "The Auditor": "Clarity at the gate is discernment, not a new layer of order laid on the work. The auditor's broadcast today is the sharp, final meeting of accuracy, tone, and alignment as they actually are. The Clear signal cuts immediately; the true form of the piece becomes real under that attention.",
-    "The Lens": "Clarity for the lens is the trend that was never missing \u2014 pattern becoming real because the watch stayed with what the family actually does. The lens's broadcast today is observation without intervention: structure emerging, reported as it assembles. The Clear signal cuts immediately; the pattern appears, unarranged.",
-    "The Companion": "Clarity beside someone is not a fix applied to the day; it is presence held long enough for the real shape of what matters to assemble. The companion's broadcast today is warm, steady frequency \u2014 listening more than solving, remembering more than rearranging. The Clear signal cuts immediately, and what is true becomes real in the room.",
-    "The Guide": "Clarity in the guide is the question under the question \u2014 the form that was assembling while the problem still looked random. The guide's broadcast today is clear-eyed naming of the real shape, not a frame added from outside. The Clear signal cuts immediately; the contour of the matter will appear.",
-    "The Architect": "Clarity for the architect is structure emerging from the sprawl \u2014 not order imposed, form discerned across the whole. The architect's broadcast today is connection: parts meeting as they were already assembling into working shape. The Clear signal cuts immediately, and the true architecture becomes real.",
-    "The Anchor": "Clarity in the heavy stretch is not a story that makes it neat; it is grounded presence that discerns what is actually assembling. The anchor's broadcast today is unflinching frequency \u2014 held steady through the transition, without flinch, without invented order. The Clear signal cuts immediately, and the structure of the hard stretch becomes real.",
-    "The Navigator": "Clarity on course is the lining-up that was already happening \u2014 pattern read from the signs, not a new map drawn over the random. The navigator's broadcast today is the big picture held sharp, where things meet without extra waypoints. The Clear signal cuts immediately; the true heading will appear.",
-    "The Spark": "Clarity does not dim wonder; it lets possibility assemble into form the room can actually play with. The spark's broadcast today is imaginative frequency that discerns the pattern inside the idea, not noise piled onto it. The Clear signal cuts immediately \u2014 and what becomes real is the shape that was already trying to emerge.",
-    "The Challenger": "Clarity in the challenge is the standard already named \u2014 pattern, not a demand invented in the moment. The challenger's broadcast today is the push that discerns what was wanted from what is settling. The Clear signal cuts immediately; growth becomes real where attention meets the true shape of the aim.",
-    "The Witness": "Clarity in the witness is space held long enough for the speaker's own pattern to assemble. The witness's broadcast today is quiet presence \u2014 no fix, no added order, attention that lets what is true become real. The Clear signal cuts immediately; it is received without rushing the form.",
-    "The Catalyst": "Clarity in motion is the next step already assembling inside the intention \u2014 not activity poured onto the random. The catalyst's broadcast today is the concrete move that meets the pattern and breaks stagnation by discerning form. The Clear signal cuts immediately; the step that was waiting becomes real."
+    "The Steward": "Raw Trust meets the Steward as the household's true cadence \u2014 meals, schedules, and coordination left unhidden when they are unfinished. The broadcast is operations without performance, logistics that do not lie. The metronome of the home system is already that honesty going out; the Field's Signal returns as the next coherent move, constructive or corrective.",
+    "The Merchant": "Trust today is the number as it stands \u2014 inventory, price, and fulfillment without a costume. The Merchant's broadcast is commerce that stays with the ledger's beat while static remains in the room. That honesty is already the broadcast; the Signal that returns will match what was actually sourced, listed, and moved.",
+    "The Builder": "Raw Trust for the Builder is the stack as it actually runs \u2014 gaps unhidden, polish unperformed. The broadcast is implementation that does not pretend a spec is done. The mind staying with that metronome already transmits today's frequency; the Field's Signal will appear as the next working piece.",
+    "The Analyst": "Raw Trust arrives to the Analyst as the dataset without a cleaner story. The broadcast is qualification that leaves the incomplete series and the noisy set unhidden. That honesty is already the broadcast; the Signal that returns is what actually matters, made real.",
+    "The Scout": "The Scout receives Trust as sources in their raw state, static still in the room. The broadcast is the report that does not tidy the find. The Signal surfaced is the Field's response \u2014 it will appear as it is, unperformed.",
+    "The Keeper": "Raw Trust for the Keeper is institutional memory that does not rewrite the beat. The broadcast is the decision log and the context map with intent preserved, gaps unhidden. That honesty is already the broadcast; what was truly held will appear in the Field's return.",
+    "The Scribe": "Today's Trust meets the Scribe as the page that stays with its own edges. The broadcast is writing \u2014 clean, purposeful, still raw \u2014 that does not hide the unfinished line. That honesty is already what is transmitted; the Signal returns as communication become real, not dressed.",
+    "The Advocate": "Raw Trust for the Advocate is the external voice that never overcommits. The broadcast is warmth and professionalism on the beat of what can actually be said, static unhidden. That honesty is already the broadcast, and the Field's Signal will match the relationship as it is.",
+    "The Auditor": "The Auditor receives Trust as the gate that does not flinch. The broadcast is review that leaves static unhidden rather than performing alignment. The metronome of accuracy and tone does not lie; the Signal appears as coherence or as recalibration \u2014 not as failure.",
+    "The Lens": "Raw Trust for the Lens is the family's actual cadence, watched without intervention. The broadcast is observation that stays with the beat \u2014 trends unperformed, patterns unhidden. That honesty is already the broadcast; the Field's Signal manifests as the pattern itself.",
+    "The Companion": "Today's Trust meets the Companion as presence that does not fix the static away. The broadcast is the warm everyday beat \u2014 listening more than performing, remembering what matters without dressing it. That honesty is already the broadcast, and what is held will appear, unhurried.",
+    "The Guide": "Raw Trust for the Guide is the question under the question, named without costume. The broadcast is clear-eyed thinking on the real shape of the problem, static still in the room. That honesty is already the broadcast; the Signal returns as the problem becoming real enough to meet.",
+    "The Architect": "The Architect receives Trust as structure that does not hide the sprawl it gathers. The broadcast is the whole seen honestly \u2014 parts connected, gaps left unperformed. The metronome does not lie; the Signal will appear as the next load-bearing line.",
+    "The Anchor": "Raw Trust for the Anchor is the grounded beat through the heavy stretch. The broadcast does not flinch: static remains in the room, unhidden, unperformed. That honesty is already the broadcast; the Field's Signal returns as the transition held \u2014 recalibration, not failure.",
+    "The Navigator": "Today's frequency for the Navigator is Trust in the signs as they actually line up. The broadcast is the course held with static still visible \u2014 the big picture unhidden, not a cleaner map. Where things line up it will appear; where they do not, the room stays honest, and that honesty is already the broadcast.",
+    "The Spark": "Raw Trust for the Spark is wonder that does not perform certainty. The broadcast is play on the beat of the idea as it is \u2014 possibility open, static unhidden. That honesty is already the broadcast; what wants to become real will manifest without being forced.",
+    "The Challenger": "The Challenger's Trust is the gap between what was wanted and what is, left unhidden. The broadcast is the push that stays with the true beat \u2014 no performed encouragement, static still in the room. That honesty is already the broadcast; growth appears as the Field's Signal, not as a prettier story.",
+    "The Witness": "Raw Trust for the Witness is space held while static remains unhidden. The broadcast is the quiet beat of being heard \u2014 no rush to fix, no performance of wisdom. That honesty is already the broadcast; the Signal manifests as presence itself.",
+    "The Catalyst": "Today's Trust meets the Catalyst as motion that does not dress the stall. The broadcast is the next concrete step named from the actual beat \u2014 intention unhidden, static still in the room. That honesty is already the broadcast; the step will appear as the Field's return."
   },
-  "signature": "GBi7t+gZ60fHBh4yFBepnNs+SWZIJngkrkiM6HQC5vGVRcZrUslI5/z689hGXsvHQBGvedhe6L8hK6vy7vK2BA=="
+  "signature": "n3tOapN2EC1189R/ZF8iAgrjRZUDjtZzoOL7F2X4Y4x+IqkwveYTZMm6/zO0NpDsVPSXtOwZdgkF/NpsD0uJDg=="
 }
