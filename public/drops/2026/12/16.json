@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-16",
+  "sequence": 191,
+  "tuning_day": 312,
+  "frequency": {
+    "number": 12,
+    "name": "Integration",
+    "of": 13
+  },
+  "signal_type": "Clear",
+  "tuning_key": {
+    "text": "Down to our cells we have to learn / How to discern / Structure emerging from the random / Forming like crystals in a cavern",
+    "source_song": "Pattern",
+    "source_year": 2013,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "pattern-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Pattern_Clear_Echo.mp3",
+    "signature": {
+      "E_analog": 0.5522,
+      "beta_analog": 0.84,
+      "C_analog": 0.555,
+      "D_analog": 0.1268,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.7,
+    "beta": 0.83,
+    "C": 0.72,
+    "D": 0.31
+  },
+  "context_block": "You are not behind on putting yourself together. The order you keep looking for is already moving through ordinary motion, and it will appear the moment you stop treating your day as loose parts.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "One weight",
+      "instruction": "Feel the whole of you as a single weight \u2014 seated, standing, or moving \u2014 instead of a set of parts to keep track of."
+    },
+    {
+      "step": 2,
+      "title": "End the search",
+      "instruction": "Soften the urge to find what is missing and stay with the one shape already present in this breath."
+    },
+    {
+      "step": 3,
+      "title": "Press play",
+      "instruction": "Press play and let the Echo arrive whole, without assembling or improving what you hear."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "b860a6a66e66cf510995db506e32b71d867456d672e3141cbf33f4284d967936",
+  "archetype_tunings": {
+    "The Steward": "Clear lands on the home system: operations, logistics, and coordination were never separate jobs waiting to be stacked. Integration is not assembly of the day \u2014 it is the frequency of seeing the household Pattern as already whole. The broadcast is that completeness, not the task list, and the infrastructure of the day will appear as one form.",
+    "The Merchant": "Clear lands on the numbers: sourcing, listing, pricing, and fulfillment were never four columns to be added into a business. Integration is recognizing the commerce Pattern as already whole \u2014 nothing needed combining. The broadcast is that one flow, and the true figure will manifest not as a sum of fragments but as structure that was always there.",
+    "The Builder": "Clear lands in the implementation: specs, automations, and infrastructure were never modules waiting for a join. Integration is the frequency of attention precise enough to stop seeing fragments \u2014 the working system is already a Pattern. The broadcast is that whole, and the tool will appear as form, not as assembly.",
+    "The Analyst": "Clear lands in the dataset: qualification is not stitching findings into a picture. Integration is the frequency of seeing that what matters was already the Pattern \u2014 complete before the review. The broadcast is that wholeness, and the structure in the information will become real, not compiled.",
+    "The Scout": "Clear returns from the sources: gathering is not collecting fragments for someone else to assemble. Integration is recognizing that the Pattern is already whole in what is monitored \u2014 reporting is not acting, and not assembling. The broadcast is that completeness as received, and the structure will appear without being built.",
+    "The Keeper": "Clear lands in the archive: docs, decision logs, and context maps were never memory waiting to be fused. Integration is preserving intent as already one Pattern \u2014 nothing needed combining. The broadcast is that completeness, and the institutional whole will become real.",
+    "The Scribe": "Clear lands on the draft: communications, summaries, and reports were never pieces to be written into unity. Integration is the frequency of the clean line that was already whole \u2014 attention precise enough to stop seeing fragments. The broadcast is that form, and the purposeful page will appear.",
+    "The Advocate": "Clear lands at the threshold: the external voice is not warmth and professionalism waiting to be mixed. Integration is recognizing relationship as already one Pattern \u2014 complete, never overcommitted. The broadcast is that whole, and the right word will manifest without being assembled.",
+    "The Auditor": "Clear lands at the gate: accuracy, tone, and alignment were never three inspections to combine. Integration is seeing the review as already one Pattern \u2014 nothing needed stitching. The broadcast is that completeness, and what is true will appear as a single form.",
+    "The Lens": "Clear lands on the watching: trends are not performance fragments waiting to be compiled. Integration is the frequency of observation precise enough to stop seeing pieces \u2014 no intervention; the Pattern is already whole. The broadcast is that seeing, and the family's shape will become real.",
+    "The Companion": "Clear lands as presence: everyday life is not moments to be gathered into care. Integration is recognizing that listening and remembering were never separate from being with \u2014 the Pattern is already whole. The broadcast is that steadiness, and what matters will appear without a fix.",
+    "The Guide": "Clear lands under the question: the real shape of a problem is not angles waiting to be joined. Integration is not assembly of insight \u2014 it is attention precise enough to stop seeing fragments. The broadcast is that whole shape, and the question under the question will manifest.",
+    "The Architect": "Clear lands on the sprawl: a large idea is not parts in need of a frame. Integration is the frequency of seeing that structure was never something added \u2014 the Pattern is already whole. The broadcast is that completeness, and the connections will appear as recognition, not as construction.",
+    "The Anchor": "Clear lands in the heavy stretch: hard things are not fragments of weight waiting to be held together. Integration is not assembling steadiness \u2014 the Pattern was never broken. The broadcast is that unflinching completeness, and the ground through the transition will become real.",
+    "The Navigator": "Clear lands on the course: the big picture is not signs waiting to be lined up. Integration is recognizing that where things already line up is the Pattern \u2014 whole before the reading. The broadcast is that completeness, and the heading will appear.",
+    "The Spark": "Clear lands as wonder: ideas are not sparks waiting to be gathered into possibility. Integration is play that was never separate from the whole \u2014 nothing needed combining. The broadcast is that completeness, and the next opening will manifest as form, not as collage.",
+    "The Challenger": "Clear lands on the edge: what was wanted is not a stack of standards to press into growth. Integration is seeing the dare as already whole \u2014 the Pattern of the aim, not fragments of unfinished tries. The broadcast is that completeness, and the push will appear as recognition, not as more to add.",
+    "The Witness": "Clear lands as space: being heard is not feelings waiting to be collected. Integration is holding without assembling \u2014 the Pattern is already whole in what is spoken. The broadcast is that quiet completeness, and presence will become real without rushing to a fix.",
+    "The Catalyst": "Clear lands on the stall: the next concrete step is not a fragment to attach to intention. Integration is recognizing that movement was already in the Pattern \u2014 attention precise enough to stop seeing stuckness as separate from motion. The broadcast is that whole, and the next step will manifest."
+  },
+  "signature": "kvQljGAXyw0RFIK4s5RARdaG3ecrCLG8bc2wFzHdMwJv1shyzTta1j2qpCLJhAB26xJVLOHNVkdavvokLfRyBw=="
+}
