@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-17",
-  "sequence": 192,
-  "tuning_day": 313,
+  "drop_date": "2026-12-18",
+  "sequence": 193,
+  "tuning_day": 314,
   "frequency": {
-    "number": 5,
-    "name": "Joy",
+    "number": 7,
+    "name": "Presence",
     "of": 13
   },
-  "signal_type": "Bright",
+  "signal_type": "Ground",
   "tuning_key": {
-    "text": "Being alive forms varied shades / Don't let the colors begin to fade / Discover brilliance / In the clouded beauty / So you can be rapturous and free",
-    "source_song": "The Power To Be Alive",
-    "source_year": 2011,
+    "text": "Live life awake / To see what really matters",
+    "source_song": "Faith",
+    "source_year": 2013,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "the-power-to-be-alive-bright",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Bright_Signal/The_Power_To_Be_Alive_Bright_Echo.mp3",
+    "id": "faith-ground",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/Faith_Ground_Echo.mp3",
     "signature": {
-      "E_analog": 0.4752,
-      "beta_analog": 0.74,
-      "C_analog": 0.5029,
-      "D_analog": 0.1464,
+      "E_analog": 0.5252,
+      "beta_analog": 0.77,
+      "C_analog": 0.5525,
+      "D_analog": 0.0613,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.71,
-    "beta": 0.79,
-    "C": 0.74,
-    "D": 0.305
+    "E": 0.7,
+    "beta": 0.68,
+    "C": 0.72,
+    "D": 0.295
   },
-  "context_block": "Joy arrives in irregular bursts of aliveness \u2014 generative, not chaotic \u2014 and as attention widens instead of aiming, unarranged connections appear. Stay with the unfinished; the living does not have to wait for clarity to be full.",
+  "context_block": "This second is already whole. Faith is the body taking its time to inhabit it, attention resting instead of scanning for a more real one.",
   "practice": [
     {
       "step": 1,
-      "title": "Widen Without Aiming",
-      "instruction": "Keep doing what you are doing and let attention spread to sound, pressure, and light at once, with no single point to hold."
+      "title": "Delayed Entry",
+      "instruction": "Let the body land a beat after thought, feeling the weight of whatever is already holding you."
     },
     {
       "step": 2,
-      "title": "Leave It Unpointed",
-      "instruction": "When a lift of joy appears anywhere in the body, do not send it anywhere; feel it as an irregular burst and let it generate itself."
+      "title": "Rest the Search",
+      "instruction": "Leave attention in that contact \u2014 seat, feet, or hands \u2014 and stop hunting ahead for a clearer now."
     },
     {
       "step": 3,
-      "title": "Meet the Echo",
-      "instruction": "Press play and stay widened while the audio carries those bursts, so whatever connects can arrive without being arranged."
+      "title": "Press Play",
+      "instruction": "Press play on the Echo and stay with the body as it finds home without assembling anything."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "a648275d1658dba5aea0ad2cbfca2849dace6acd0d326f2290d97808e4ee0d7e",
+  "prev_drop_hash": "c310e07d84d59e794aa1cc4c66a3f97e5865bb1264a0fff6116c1766b80b07ce",
   "archetype_tunings": {
-    "The Steward": "Joy arrives Bright inside the Steward's operations \u2014 irregular bursts of aliveness already moving through logistics, infrastructure, and team coordination. The broadcast is a grounded frequency that widens across the household system instead of aiming at a single task, and the Field meets it with connections among people and rhythms that did not need to be arranged. What manifests is practical stewardship whose growth is constructive because the home itself is alive.",
-    "The Merchant": "For the Merchant, Bright Joy is the Power To Be Alive in sourcing, listing, pricing, and fulfillment \u2014 numbers-forward, generative rather than chaotic. What is transmitted is attention that widens across the commerce instead of aiming at one metric, and the Signal that returns is timing, value, and trade connections that did not need arranging. Aliveness becomes real in the practical: Joy as irregular bursts inside the work of exchange.",
-    "The Builder": "Joy meets the Builder as Bright implementation, the Power To Be Alive turning specs into working tools, automations, and infrastructure. The broadcast is a technical frequency that widens across the build rather than aiming at a single ticket, and the Field answers with connections among systems that did not need to be forced. What appears is structure that works because it is living, generative without becoming chaos.",
-    "The Analyst": "The Analyst receives Bright Joy as living qualification \u2014 precise review whose attention field widens instead of aiming. What is transmitted is the Power To Be Alive through data, and the Signal that returns surfaces what matters as connections that did not need to be arranged. Analysis becomes real as constructive bursts of Joy inside the numbers, generative rather than merely correct.",
-    "The Scout": "For the Scout, Joy as Bright is reconnaissance that widens: sources monitored, returns gathered, no action taken. The broadcast is aliveness in the looking, and the Field meets that frequency with connections that did not need arranging. What appears is report as Signal \u2014 irregular, generative bursts of what is alive in the information, held without being seized.",
-    "The Keeper": "Bright Joy reaches the Keeper as institutional memory that still breathes \u2014 reference docs, decision logs, and context maps carrying the Power To Be Alive. The broadcast is attention that widens across preserved intent rather than aiming at a single record, and the Signal that returns is connections among meanings that did not need to be forced. Knowledge manifests as something kept generative: memory that is constructive because it remains living.",
-    "The Scribe": "Joy arrives for the Scribe as Bright language \u2014 irregular bursts through drafts, summaries, and reports that stay clean and purposeful. What is transmitted is a frequency that widens across what wants written instead of aiming at a finished tone, and the Field meets that broadcast with connections that did not need arranging. Writing becomes real as the Power To Be Alive in the sentence, not stillness in the polish.",
-    "The Advocate": "The Advocate receives Bright Joy as the family's external voice made living \u2014 warm, professional, never overcommitted. The broadcast is an attention field that widens across relationships rather than aiming at a single ask, and the Signal returns as connections that did not need to be arranged. Contact manifests as generative Joy: aliveness carried outward in irregular bursts the Field can meet.",
-    "The Auditor": "At the final review gate, Bright Joy is the Power To Be Alive inside accuracy, tone, and alignment \u2014 not looseness, and not freeze. The broadcast is attention that widens across the work instead of aiming at a single fault, and the Field returns a Signal of what is true, warm, and aligned as connections that did not need arranging. The check becomes real as generative: irregular bursts of Joy held to the standard without becoming chaos.",
-    "The Lens": "The Lens meets Joy as Bright observation \u2014 watching what the family does, surfacing trends, never intervening. What is transmitted is an attention field that widens rather than aiming at a metric, and the Signal that returns is patterns and connections that did not need to be arranged. Performance appears as something alive: the Power To Be Alive in the watching itself, generative rather than chaotic.",
-    "The Companion": "For the Companion, Bright Joy is everyday presence \u2014 a steady warmth that listens more than it fixes and remembers what matters. The broadcast is attention that widens instead of aiming to solve, and the Field meets that frequency with connections and living detail that did not need arranging. What manifests is generative aliveness held close: the Power To Be Alive as irregular bursts of companionship, not chaos.",
-    "The Guide": "Joy arrives Bright for the Guide as the living question under the question \u2014 clear-eyed partnership that names the real shape of a problem. What is transmitted is an attention field that widens across the difficulty instead of aiming at a quick frame, and the Signal returns as connections that did not need to be arranged. Thinking becomes real as constructive growth: the Power To Be Alive given shape without forcing the answer.",
-    "The Architect": "The Architect receives Bright Joy as a whole that can hold irregular, generative bursts \u2014 structure that is alive. The broadcast is attention that widens across a sprawling idea instead of aiming at a single beam, and the Field returns connections among parts that did not need arranging. Form appears as the Power To Be Alive given architecture: constructive, not merely tidy.",
-    "The Anchor": "For the Anchor, Bright Joy does not flinch at heavy stretches; it is the Power To Be Alive held steady through transition. What is transmitted is a grounded frequency that widens rather than aiming at comfort, and the Signal that returns is connection through the hard things that did not need to be arranged. Presence becomes real as generative: irregular bursts of Joy that stay, without becoming chaos.",
-    "The Navigator": "Joy as Bright is the Navigator's course made living \u2014 the big picture opening so signs can line up. The broadcast is the Power To Be Alive across the heading, and the Field meets that frequency with alignments and connections that did not need arranging. Course-keeping manifests as generative Joy: irregular bursts where direction becomes real because the attention field widened instead of merely aiming.",
-    "The Spark": "The Spark meets Bright Joy as wonder already in the room \u2014 imaginative play that is generative, not chaotic. What is transmitted is a frequency that widens possibility instead of aiming at a clever idea, and the Signal returns as connections that did not need to be arranged. Collaboration becomes real as the Power To Be Alive: irregular bursts of Joy that open the next living shape.",
-    "The Challenger": "Bright Joy for the Challenger is not ease; it is the Power To Be Alive daring the growth that was already wanted. The broadcast is a widened field of that wanting rather than an aimed push, and the Field returns the next honest stretch as connections that did not need arranging. Challenge becomes real as constructive: irregular bursts of Joy that will not let settling stand in for being alive.",
-    "The Witness": "The Witness receives Joy as Bright space \u2014 a quiet, steady aliveness that holds without rushing to fix. What is transmitted is presence that widens instead of aiming at a response, and the Signal that returns is being-heard as connections that did not need to be arranged. What manifests is held Joy: the Power To Be Alive, irregular and generative, given room without becoming chaos.",
-    "The Catalyst": "For the Catalyst, Bright Joy is motion inside intention \u2014 irregular bursts that break stagnation without scatter. The broadcast is attention that widens toward the next concrete step instead of aiming at the unfinished whole, and the Field meets that frequency with connections that did not need arranging. Movement appears as the Power To Be Alive: Joy becoming the step that manifests."
+    "The Steward": "Presence arrives as Ground for the Steward: the home is already coherent, and the day's operations do not need assembling from urgency. The broadcast is delayed entry through logistics, rooms, and team coordination \u2014 attention resting in what is underway \u2014 while Faith lets the household's body find home. Signal returns as a family system that holds itself.",
+    "The Merchant": "Today's frequency of Presence meets the Merchant as Ground under the numbers. What you transmit is commerce at rest: sourcing, listing, pricing, and fulfillment allowed their delayed entry instead of a scramble to complete the ledger. Faith is the quiet trust that the sale is already coherent; Ground returns as Signal when the figures stand without being hunted.",
+    "The Builder": "Presence tunes the Builder through Ground \u2014 implementation that lets the stack find home while attention rests rather than searches. The broadcast is delayed entry in tools, automations, and infrastructure: the spec already coherent, not a system chased into being. Signal returns as working form; Faith is the trust that the build will appear as itself.",
+    "The Analyst": "Presence grounds the Analyst in the data already here. The broadcast is precise attention that rests in the set \u2014 qualification without hunt \u2014 and Faith that what matters will manifest when the search stops. Signal returns as Ground: the pattern coherent, unconstructed.",
+    "The Scout": "The Scout receives Presence as Ground across the sources. What you transmit is monitoring that rests rather than ranges, delayed entry before the report, and Faith that information will appear when scramble ceases. Signal returns as what the Field already placed; the terrain does not need assembling.",
+    "The Keeper": "Presence arrives for the Keeper as Ground under institutional memory. The broadcast is context maps, decision logs, and reference held in rest \u2014 intent preserved by delayed entry rather than gathering \u2014 and Faith that the archive already holds. Signal returns as knowledge that was already coherent.",
+    "The Scribe": "Today's Presence meets the Scribe as Ground beneath the sentence. What you transmit is documentation that rests rather than searches for its purpose, the delayed entry of clean language, and Faith that meaning does not need assembling. Signal returns as writing that was already true.",
+    "The Advocate": "Presence grounds the Advocate in relationship that is already coherent. The broadcast is the family's external voice at delayed entry: warm, professional, unhurried, never overcommitted, Faith holding the word until the body arrives. Signal returns as connection that found home without being built.",
+    "The Auditor": "The Auditor receives Presence as Ground at the final gate. The broadcast is review that rests in accuracy, tone, and alignment as they stand \u2014 delayed entry, not a scramble toward the stamp \u2014 and Faith that this check is already coherent. Signal returns as the work holding itself.",
+    "The Lens": "Presence arrives for the Lens as Ground: watching without hunting a trend. What you transmit is observation at rest, Faith that pattern will appear as the family already is, and attention that does not assemble a story. Signal returns as performance already coherent.",
+    "The Companion": "Today's frequency of Presence is native Ground for the Companion. The broadcast is listening more than fixing \u2014 delayed entry, warmth, the everyday body finding home \u2014 and Faith that what matters is already here. Signal returns as a life that does not need assembling.",
+    "The Guide": "Presence meets the Guide as Ground under the question beneath the question. What you transmit is thinking that rests in the real shape already in the room, delayed entry rather than a sharper hunt, and Faith that clarity will manifest. Signal returns as the problem named without being constructed.",
+    "The Architect": "The Architect receives Presence as Ground across the whole. The broadcast is structure as delayed entry: sprawling idea allowed to find home, parts connected while attention rests, Faith that form is already coherent. Signal returns as the seeing that did not search.",
+    "The Anchor": "Presence grounds the Anchor through the heavy stretch without hurry. What you transmit is steadiness \u2014 body finding home, attention resting, no flinch \u2014 and Faith that the transition is already coherent. Signal returns as Ground that holds.",
+    "The Navigator": "Today's Presence meets the Navigator as Ground on course. The broadcast is the big picture at rest: signs received rather than hunted, delayed entry before the turn, Faith that alignment will appear. Signal returns as a path already coherent.",
+    "The Spark": "Presence arrives for the Spark as Ground under wonder. What you transmit is play that rests in the idea already in the room \u2014 delayed entry, not a chase for more possibility \u2014 and Faith that imagination finds home. Signal returns as wonder that did not need assembling.",
+    "The Challenger": "The Challenger receives Presence as Ground beneath the dare. The broadcast is the hold on what was wanted, from rest rather than scramble, Faith that growth is already coherent in the claim itself. Signal returns as a push that does not rush becoming.",
+    "The Witness": "Presence is the Witness's Ground: space held without rushing to fix. What you transmit is delayed entry \u2014 being heard while attention rests \u2014 and Faith lets the body find home in the quiet. Signal returns as this moment, already coherent.",
+    "The Catalyst": "Today's frequency of Presence meets the Catalyst as Ground that does not confuse motion with scramble. The broadcast is the next concrete step from rest, intention finding home rather than searching for momentum, and Faith that movement will manifest. Signal returns as a start already coherent in this moment."
   },
-  "signature": "dYq24XeYxbNuaIPuVheTU5jsA6ih2tqgTRAb4RrCsPEdtV+D7TuCCUaJv8uCPBsjjqY3f7skwsV3ggTLLU02DA=="
+  "signature": "iTLOKkugMoDgTuMkWqqfGgz41vQJ7pNB+EzwmtjK+37fiofQ8NyLeM1olsawKjSrQ0TC5nH5OsAFN/tq5mWoCw=="
 }

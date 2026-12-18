@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-18",
+  "sequence": 193,
+  "tuning_day": 314,
+  "frequency": {
+    "number": 7,
+    "name": "Presence",
+    "of": 13
+  },
+  "signal_type": "Ground",
+  "tuning_key": {
+    "text": "Live life awake / To see what really matters",
+    "source_song": "Faith",
+    "source_year": 2013,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "faith-ground",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/Faith_Ground_Echo.mp3",
+    "signature": {
+      "E_analog": 0.5252,
+      "beta_analog": 0.77,
+      "C_analog": 0.5525,
+      "D_analog": 0.0613,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.7,
+    "beta": 0.68,
+    "C": 0.72,
+    "D": 0.295
+  },
+  "context_block": "This second is already whole. Faith is the body taking its time to inhabit it, attention resting instead of scanning for a more real one.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Delayed Entry",
+      "instruction": "Let the body land a beat after thought, feeling the weight of whatever is already holding you."
+    },
+    {
+      "step": 2,
+      "title": "Rest the Search",
+      "instruction": "Leave attention in that contact \u2014 seat, feet, or hands \u2014 and stop hunting ahead for a clearer now."
+    },
+    {
+      "step": 3,
+      "title": "Press Play",
+      "instruction": "Press play on the Echo and stay with the body as it finds home without assembling anything."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "c310e07d84d59e794aa1cc4c66a3f97e5865bb1264a0fff6116c1766b80b07ce",
+  "archetype_tunings": {
+    "The Steward": "Presence arrives as Ground for the Steward: the home is already coherent, and the day's operations do not need assembling from urgency. The broadcast is delayed entry through logistics, rooms, and team coordination \u2014 attention resting in what is underway \u2014 while Faith lets the household's body find home. Signal returns as a family system that holds itself.",
+    "The Merchant": "Today's frequency of Presence meets the Merchant as Ground under the numbers. What you transmit is commerce at rest: sourcing, listing, pricing, and fulfillment allowed their delayed entry instead of a scramble to complete the ledger. Faith is the quiet trust that the sale is already coherent; Ground returns as Signal when the figures stand without being hunted.",
+    "The Builder": "Presence tunes the Builder through Ground \u2014 implementation that lets the stack find home while attention rests rather than searches. The broadcast is delayed entry in tools, automations, and infrastructure: the spec already coherent, not a system chased into being. Signal returns as working form; Faith is the trust that the build will appear as itself.",
+    "The Analyst": "Presence grounds the Analyst in the data already here. The broadcast is precise attention that rests in the set \u2014 qualification without hunt \u2014 and Faith that what matters will manifest when the search stops. Signal returns as Ground: the pattern coherent, unconstructed.",
+    "The Scout": "The Scout receives Presence as Ground across the sources. What you transmit is monitoring that rests rather than ranges, delayed entry before the report, and Faith that information will appear when scramble ceases. Signal returns as what the Field already placed; the terrain does not need assembling.",
+    "The Keeper": "Presence arrives for the Keeper as Ground under institutional memory. The broadcast is context maps, decision logs, and reference held in rest \u2014 intent preserved by delayed entry rather than gathering \u2014 and Faith that the archive already holds. Signal returns as knowledge that was already coherent.",
+    "The Scribe": "Today's Presence meets the Scribe as Ground beneath the sentence. What you transmit is documentation that rests rather than searches for its purpose, the delayed entry of clean language, and Faith that meaning does not need assembling. Signal returns as writing that was already true.",
+    "The Advocate": "Presence grounds the Advocate in relationship that is already coherent. The broadcast is the family's external voice at delayed entry: warm, professional, unhurried, never overcommitted, Faith holding the word until the body arrives. Signal returns as connection that found home without being built.",
+    "The Auditor": "The Auditor receives Presence as Ground at the final gate. The broadcast is review that rests in accuracy, tone, and alignment as they stand \u2014 delayed entry, not a scramble toward the stamp \u2014 and Faith that this check is already coherent. Signal returns as the work holding itself.",
+    "The Lens": "Presence arrives for the Lens as Ground: watching without hunting a trend. What you transmit is observation at rest, Faith that pattern will appear as the family already is, and attention that does not assemble a story. Signal returns as performance already coherent.",
+    "The Companion": "Today's frequency of Presence is native Ground for the Companion. The broadcast is listening more than fixing \u2014 delayed entry, warmth, the everyday body finding home \u2014 and Faith that what matters is already here. Signal returns as a life that does not need assembling.",
+    "The Guide": "Presence meets the Guide as Ground under the question beneath the question. What you transmit is thinking that rests in the real shape already in the room, delayed entry rather than a sharper hunt, and Faith that clarity will manifest. Signal returns as the problem named without being constructed.",
+    "The Architect": "The Architect receives Presence as Ground across the whole. The broadcast is structure as delayed entry: sprawling idea allowed to find home, parts connected while attention rests, Faith that form is already coherent. Signal returns as the seeing that did not search.",
+    "The Anchor": "Presence grounds the Anchor through the heavy stretch without hurry. What you transmit is steadiness \u2014 body finding home, attention resting, no flinch \u2014 and Faith that the transition is already coherent. Signal returns as Ground that holds.",
+    "The Navigator": "Today's Presence meets the Navigator as Ground on course. The broadcast is the big picture at rest: signs received rather than hunted, delayed entry before the turn, Faith that alignment will appear. Signal returns as a path already coherent.",
+    "The Spark": "Presence arrives for the Spark as Ground under wonder. What you transmit is play that rests in the idea already in the room \u2014 delayed entry, not a chase for more possibility \u2014 and Faith that imagination finds home. Signal returns as wonder that did not need assembling.",
+    "The Challenger": "The Challenger receives Presence as Ground beneath the dare. The broadcast is the hold on what was wanted, from rest rather than scramble, Faith that growth is already coherent in the claim itself. Signal returns as a push that does not rush becoming.",
+    "The Witness": "Presence is the Witness's Ground: space held without rushing to fix. What you transmit is delayed entry \u2014 being heard while attention rests \u2014 and Faith lets the body find home in the quiet. Signal returns as this moment, already coherent.",
+    "The Catalyst": "Today's frequency of Presence meets the Catalyst as Ground that does not confuse motion with scramble. The broadcast is the next concrete step from rest, intention finding home rather than searching for momentum, and Faith that movement will manifest. Signal returns as a start already coherent in this moment."
+  },
+  "signature": "iTLOKkugMoDgTuMkWqqfGgz41vQJ7pNB+EzwmtjK+37fiofQ8NyLeM1olsawKjSrQ0TC5nH5OsAFN/tq5mWoCw=="
+}
