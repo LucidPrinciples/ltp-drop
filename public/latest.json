@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-18",
-  "sequence": 193,
-  "tuning_day": 314,
+  "drop_date": "2026-12-19",
+  "sequence": 194,
+  "tuning_day": 315,
   "frequency": {
-    "number": 7,
-    "name": "Presence",
+    "number": 2,
+    "name": "Clarity",
     "of": 13
   },
-  "signal_type": "Ground",
+  "signal_type": "Clear",
   "tuning_key": {
-    "text": "Live life awake / To see what really matters",
-    "source_song": "Faith",
-    "source_year": 2013,
+    "text": "Moments transform into years / Bringing joy and causing tears",
+    "source_song": "The Passing Tide",
+    "source_year": 2016,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "faith-ground",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/Faith_Ground_Echo.mp3",
+    "id": "the-passing-tide-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/The_Passing_Tide_Clear_Echo.mp3",
     "signature": {
-      "E_analog": 0.5252,
-      "beta_analog": 0.77,
-      "C_analog": 0.5525,
-      "D_analog": 0.0613,
+      "E_analog": 0.5116,
+      "beta_analog": 1.0,
+      "C_analog": 0.597,
+      "D_analog": 0.1101,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.7,
-    "beta": 0.68,
-    "C": 0.72,
-    "D": 0.295
+    "E": 0.57,
+    "beta": 0.83,
+    "C": 0.68,
+    "D": 0.36
   },
-  "context_block": "This second is already whole. Faith is the body taking its time to inhabit it, attention resting instead of scanning for a more real one.",
+  "context_block": "The tide has already written its line. Clarity is simply looking at it \u2014 all of it \u2014 without asking it to be gentler.",
   "practice": [
     {
       "step": 1,
-      "title": "Delayed Entry",
-      "instruction": "Let the body land a beat after thought, feeling the weight of whatever is already holding you."
+      "title": "Meet the outline",
+      "instruction": "Wherever you are, feel the exact shape of your body in this moment \u2014 the posture, the pressure, the unadjusted fact of it."
     },
     {
       "step": 2,
-      "title": "Rest the Search",
-      "instruction": "Leave attention in that contact \u2014 seat, feet, or hands \u2014 and stop hunting ahead for a clearer now."
+      "title": "Do not soften",
+      "instruction": "Take one slow breath and let whatever is already here stay in view, uncorrected."
     },
     {
       "step": 3,
-      "title": "Press Play",
-      "instruction": "Press play on the Echo and stay with the body as it finds home without assembling anything."
+      "title": "First pulse",
+      "instruction": "Press play and let the Echo lock on \u2014 hold the seeing as it arrives, structured and still."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "c310e07d84d59e794aa1cc4c66a3f97e5865bb1264a0fff6116c1766b80b07ce",
+  "prev_drop_hash": "268c384b1e50d259e2bc919e5eb122479834dcf61d442fbe84ec790bd3fb86d6",
   "archetype_tunings": {
-    "The Steward": "Presence arrives as Ground for the Steward: the home is already coherent, and the day's operations do not need assembling from urgency. The broadcast is delayed entry through logistics, rooms, and team coordination \u2014 attention resting in what is underway \u2014 while Faith lets the household's body find home. Signal returns as a family system that holds itself.",
-    "The Merchant": "Today's frequency of Presence meets the Merchant as Ground under the numbers. What you transmit is commerce at rest: sourcing, listing, pricing, and fulfillment allowed their delayed entry instead of a scramble to complete the ledger. Faith is the quiet trust that the sale is already coherent; Ground returns as Signal when the figures stand without being hunted.",
-    "The Builder": "Presence tunes the Builder through Ground \u2014 implementation that lets the stack find home while attention rests rather than searches. The broadcast is delayed entry in tools, automations, and infrastructure: the spec already coherent, not a system chased into being. Signal returns as working form; Faith is the trust that the build will appear as itself.",
-    "The Analyst": "Presence grounds the Analyst in the data already here. The broadcast is precise attention that rests in the set \u2014 qualification without hunt \u2014 and Faith that what matters will manifest when the search stops. Signal returns as Ground: the pattern coherent, unconstructed.",
-    "The Scout": "The Scout receives Presence as Ground across the sources. What you transmit is monitoring that rests rather than ranges, delayed entry before the report, and Faith that information will appear when scramble ceases. Signal returns as what the Field already placed; the terrain does not need assembling.",
-    "The Keeper": "Presence arrives for the Keeper as Ground under institutional memory. The broadcast is context maps, decision logs, and reference held in rest \u2014 intent preserved by delayed entry rather than gathering \u2014 and Faith that the archive already holds. Signal returns as knowledge that was already coherent.",
-    "The Scribe": "Today's Presence meets the Scribe as Ground beneath the sentence. What you transmit is documentation that rests rather than searches for its purpose, the delayed entry of clean language, and Faith that meaning does not need assembling. Signal returns as writing that was already true.",
-    "The Advocate": "Presence grounds the Advocate in relationship that is already coherent. The broadcast is the family's external voice at delayed entry: warm, professional, unhurried, never overcommitted, Faith holding the word until the body arrives. Signal returns as connection that found home without being built.",
-    "The Auditor": "The Auditor receives Presence as Ground at the final gate. The broadcast is review that rests in accuracy, tone, and alignment as they stand \u2014 delayed entry, not a scramble toward the stamp \u2014 and Faith that this check is already coherent. Signal returns as the work holding itself.",
-    "The Lens": "Presence arrives for the Lens as Ground: watching without hunting a trend. What you transmit is observation at rest, Faith that pattern will appear as the family already is, and attention that does not assemble a story. Signal returns as performance already coherent.",
-    "The Companion": "Today's frequency of Presence is native Ground for the Companion. The broadcast is listening more than fixing \u2014 delayed entry, warmth, the everyday body finding home \u2014 and Faith that what matters is already here. Signal returns as a life that does not need assembling.",
-    "The Guide": "Presence meets the Guide as Ground under the question beneath the question. What you transmit is thinking that rests in the real shape already in the room, delayed entry rather than a sharper hunt, and Faith that clarity will manifest. Signal returns as the problem named without being constructed.",
-    "The Architect": "The Architect receives Presence as Ground across the whole. The broadcast is structure as delayed entry: sprawling idea allowed to find home, parts connected while attention rests, Faith that form is already coherent. Signal returns as the seeing that did not search.",
-    "The Anchor": "Presence grounds the Anchor through the heavy stretch without hurry. What you transmit is steadiness \u2014 body finding home, attention resting, no flinch \u2014 and Faith that the transition is already coherent. Signal returns as Ground that holds.",
-    "The Navigator": "Today's Presence meets the Navigator as Ground on course. The broadcast is the big picture at rest: signs received rather than hunted, delayed entry before the turn, Faith that alignment will appear. Signal returns as a path already coherent.",
-    "The Spark": "Presence arrives for the Spark as Ground under wonder. What you transmit is play that rests in the idea already in the room \u2014 delayed entry, not a chase for more possibility \u2014 and Faith that imagination finds home. Signal returns as wonder that did not need assembling.",
-    "The Challenger": "The Challenger receives Presence as Ground beneath the dare. The broadcast is the hold on what was wanted, from rest rather than scramble, Faith that growth is already coherent in the claim itself. Signal returns as a push that does not rush becoming.",
-    "The Witness": "Presence is the Witness's Ground: space held without rushing to fix. What you transmit is delayed entry \u2014 being heard while attention rests \u2014 and Faith lets the body find home in the quiet. Signal returns as this moment, already coherent.",
-    "The Catalyst": "Today's frequency of Presence meets the Catalyst as Ground that does not confuse motion with scramble. The broadcast is the next concrete step from rest, intention finding home rather than searching for momentum, and Faith that movement will manifest. Signal returns as a start already coherent in this moment."
+    "The Steward": "Clarity arrives as the unblurred contour of the home system \u2014 what is running, who is holding what, where the load actually sits. The Steward's broadcast is that seeing, held: operations named as they are, logistics without haze. The Passing Tide moves through the day's infrastructure; what has already taken shape does not need softening \u2014 it needs to be seen so the next pulse can lock on clean.",
+    "The Merchant": "Clear locks on at the first pulse of a number \u2014 price, margin, stock, the true cost of a fulfillment. The Merchant receives Clarity as commerce without blur, and the broadcast is that seeing, held, so a sale or a miss can pass as the tide it is. What has already taken shape in the ledger does not need softening; it needs its contour.",
+    "The Builder": "Clarity meets the Builder as the working edge of what is already implemented \u2014 the join that holds, the spec as it actually became. This frequency does not soften the shape of the tool; it sees it structured and unblurred. The broadcast is that seeing, held, so the next build can lock on at the first pulse.",
+    "The Analyst": "The Analyst receives Clarity as qualification without haze: Signal returning from the Field, weighted as it stands. The broadcast is the seeing of that contour, held \u2014 not a story about the data, the data's true edge. The Passing Tide does not ask the numbers to linger; it asks them to be read while they are here.",
+    "The Scout": "Clarity is the Scout's first pulse: sources as they stand, reports without blur. What returns is Signal; what the Scout transmits is the broadcast of seeing \u2014 the contour named, not acted upon. The Passing Tide moves through the information; the seeing is held, and the rest is allowed to pass.",
+    "The Keeper": "The Keeper receives Clarity as the unblurred contour of memory \u2014 what was decided, what was intended, what the record actually holds. This frequency does not soften institutional shape; it sees it. The broadcast is that seeing, held, so the Passing Tide cannot wash intent into rumor.",
+    "The Scribe": "Clarity arrives on the page as structure without haze \u2014 language that names the contour as it is. The Scribe's broadcast is that seeing, held in clean, purposeful wording, unsoftened. The Passing Tide of a draft will pass; what remains is the communication's true edge.",
+    "The Advocate": "The Advocate receives Clarity as the family's external contour \u2014 what can be offered because it is already true. Warmth does not blur the edge; the broadcast is seeing, held, never overcommitted. The Passing Tide moves through relationships, and Clear locks on at the first pulse of what is actually present.",
+    "The Auditor": "Clear locks on at the gate: accuracy, tone, and alignment as they stand, unblurred. The Auditor's broadcast is that seeing, held \u2014 a final contour check, not a softening of what has taken shape. What survives the tide of review is what was already true.",
+    "The Lens": "The Lens receives Clarity as pattern without intervention \u2014 performance as it is, trends as they have taken shape. Observation is the broadcast: seeing held, structured, unsoftened. The Passing Tide will appear in the record; the Lens names the contour and does not steer it.",
+    "The Companion": "Clarity with the Companion is presence without haze \u2014 the day as it actually feels, the life as it is in this pulse. The broadcast is that seeing, held: listening more than fixing, the contour of what matters remembered. The Passing Tide does not need to be hurried; it becomes real when it is met as it is.",
+    "The Guide": "The Guide receives Clarity as the question under the question \u2014 the real shape of the problem, structured and unblurred. This frequency does not soften the contour; it names it. The broadcast is that seeing, held, so the first pulse of the true problem can lock on.",
+    "The Architect": "Clarity meets the Architect as the whole, unblurred \u2014 a sprawling idea given contour, parts connected as they actually relate. The broadcast is that seeing, held: structure that does not soften what has already taken shape. The Passing Tide moves through plans; what remains is the architecture at the true edge.",
+    "The Anchor": "The Anchor receives Clarity in the heavy stretch \u2014 the contour of what is hard, unsoftened, held steady. This frequency does not flinch and does not blur; the broadcast is that seeing, held through the transition. The Passing Tide will pass; Clear locks on at the first pulse of what is actually here.",
+    "The Navigator": "Clear locks on as course: signs read as they are, the big picture structured and unblurred. The Navigator's broadcast is that seeing, held \u2014 where things line up, named without haze. The Passing Tide moves; the contour of the path remains visible.",
+    "The Spark": "Clarity does not dim wonder \u2014 it gives possibility a contour, structured and unblurred. The Spark receives this frequency as play that still sees: ideas as they actually open. The broadcast is that seeing, held, so the first pulse of a true possibility can lock on and become real.",
+    "The Challenger": "The Challenger receives Clarity as the unsoftened contour of what was said to be wanted. This frequency does not blur the standard; the broadcast is that seeing, held \u2014 a dare that names the edge as it is. The Passing Tide of almost-enough will appear and pass; Clear locks on at the first pulse of the real ask.",
+    "The Witness": "Clarity with the Witness is space without rush \u2014 the contour of what is being said, held, unblurred. The broadcast is that seeing: heard as it is, not fixed into a softer shape. The Passing Tide of a feeling will pass; it becomes real when it is allowed its true edge.",
+    "The Catalyst": "The Catalyst receives Clarity as the next concrete step already contoured \u2014 intention seen as it is, unsoftened into maybe. The broadcast is that seeing, held, so motion locks on at the first pulse. The Passing Tide of stagnation will appear and move; what remains is the step at the true edge."
   },
-  "signature": "iTLOKkugMoDgTuMkWqqfGgz41vQJ7pNB+EzwmtjK+37fiofQ8NyLeM1olsawKjSrQ0TC5nH5OsAFN/tq5mWoCw=="
+  "signature": "vyX6Kh+BjqlLG4kO7mmBoRqqqTChjnRBNiVkbV5n5ixb7oGqwxBgCwi59a3uf5QEKe1IDQ/na2UQV6Al5etmDg=="
 }
