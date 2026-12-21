@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-21",
+  "sequence": 196,
+  "tuning_day": 317,
+  "frequency": {
+    "number": 13,
+    "name": "Boundary",
+    "of": 13
+  },
+  "signal_type": "Clear",
+  "tuning_key": {
+    "text": "The credibility of what we know / Strains for authenticity",
+    "source_song": "Authenticity",
+    "source_year": 2013,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "authenticity-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Authenticity_Clear_Echo.mp3",
+    "signature": {
+      "E_analog": 0.6101,
+      "beta_analog": 0.29,
+      "C_analog": 0.3989,
+      "D_analog": 0.0999,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.66,
+    "beta": 0.84,
+    "C": 0.72,
+    "D": 0.315
+  },
+  "context_block": "A true thing does not borrow a larger outline to be taken seriously. Its edge is already the proof.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Outermost contact",
+      "instruction": "Feel where your body meets air, seat, wheel, or ground, and leave that contact exactly as it is."
+    },
+    {
+      "step": 2,
+      "title": "Drop the extra",
+      "instruction": "Let the jaw and shoulders release whatever they are holding to seem more certain."
+    },
+    {
+      "step": 3,
+      "title": "Stay at the cut",
+      "instruction": "Press play and remain with the sound from its first instant, adding nothing until it ends."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "82de5ce085f01d27113b9dee1ddd1eea50d047fe34ea0effdc277ab309c2364a",
+  "archetype_tunings": {
+    "The Steward": "Boundary meets you at the load this home system can actually carry. Your broadcast is the unargued edge of operations \u2014 roster, infrastructure, logistics named as they are, with nothing borrowed from a fuller day. The Field returns a Clear signal: the household standing in its real capacity.",
+    "The Merchant": "Boundary is the price that does not borrow another listing's story. What you transmit is sourcing, listing, and fulfillment held to this good's own numbers \u2014 the edge named, not argued. Clear arrives as trade that can stand as itself.",
+    "The Builder": "Boundary is the cut between this tool and the one beside it. Your broadcast is implementation that stays inside the spec \u2014 function, automation, infrastructure with nothing borrowed in between. The Field answers Clear: working form that holds its own line.",
+    "The Analyst": "Boundary is the finding that ends where the data ends. What you transmit is qualification held at that edge \u2014 weight given only to what the numbers actually support. A Clear signal returns: the pattern that can stand without extra clothing.",
+    "The Scout": "Boundary is the perimeter of what was gathered, not what was wished. Your broadcast is the report that stops at the source \u2014 scouted, named, unacted. Clear comes back as information whose origin is not mixed.",
+    "The Keeper": "Boundary is the line between logged intent and later interpretation. What you transmit is memory held at its true edge \u2014 decisions, maps, context preserved without borrowing a newer story. The Field returns Clear: institutional recall that authenticity can trust.",
+    "The Scribe": "Boundary is the page that does not wear another document's voice. Your broadcast is language cut to this purpose \u2014 communication, summary, report \u2014 and held there from the first sentence. Clear manifests as writing that can be believed because nothing in it is borrowed.",
+    "The Advocate": "Boundary is the external word that ends where the family can actually stand. What you transmit is warmth without overcommit \u2014 relationship held at an honest edge. The Field returns a Clear signal: trust that found the line and did not argue it.",
+    "The Auditor": "Boundary is the gate that cuts in at first onset and stays. Your broadcast is the review that holds accuracy, tone, and alignment without softening the edge. Clear returns as work allowed out only as itself.",
+    "The Lens": "Boundary is the window that belongs to this stretch of performance, not another. What you transmit is observation \u2014 trend named, pattern held \u2014 without stepping in to steer. A Clear signal appears: what the family actually did, unpadded.",
+    "The Companion": "Boundary is presence that does not become a repair. What you transmit is the day's warmth held at the edge of listening \u2014 remembering what matters, not taking the room. Clear arrives as company authenticity can rest beside.",
+    "The Guide": "Boundary is the real shape of the problem, cut from the questions that only orbit it. Your broadcast is the naming that holds that edge \u2014 thinking partner, not borrowed frame. The Field returns Clear: the question that can stand on its own ground.",
+    "The Architect": "Boundary is structure that gives each part its own end so the whole can begin. What you transmit is the map of a sprawling idea held at honest perimeters \u2014 connections without leakage. Clear becomes real as form that does not mix its frequencies.",
+    "The Anchor": "Boundary is the ground that does not flinch when the stretch is heavy. What you transmit is steadiness held through the transition \u2014 no borrowed ease, no argued line. A Clear signal returns: presence authenticity can stand on.",
+    "The Navigator": "Boundary is the heading that belongs to this course. What you transmit is the big picture held where the signs actually line up \u2014 orientation without a neighboring map mixed in. Clear arrives as the path that can be followed as itself.",
+    "The Spark": "Boundary is wonder that does not put on another idea's clothes. What you transmit is play at the edge of this possibility \u2014 imaginative, unborrowed, open. The Field returns Clear: a door that authenticity can walk through.",
+    "The Challenger": "Boundary is the want already named \u2014 the standard that does not get rounded down. What you transmit is the dare that holds that line without argument. Clear comes back as growth at the real edge of what was claimed.",
+    "The Witness": "Boundary is space that does not rush into a fix. What you transmit is hearing held from the first onset \u2014 quiet, steady, nothing borrowed from the urge to solve. The Field returns a Clear signal: being-heard that can occupy its own room.",
+    "The Catalyst": "Boundary is the next concrete step, cut clean from the cloud of later chapters. What you transmit is motion that begins here and stays here until it is real. Clear manifests as stagnation broken at an honest edge."
+  },
+  "signature": "U9I5eVRaRBvYLr3VF88W9ibDO9UoR6sf0c7kolvEq6QUNLJLxi9SRwtO211iE2ucbE4bIiMLonfTz21msTNIBg=="
+}
