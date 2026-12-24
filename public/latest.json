@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-23",
-  "sequence": 198,
-  "tuning_day": 319,
+  "drop_date": "2026-12-24",
+  "sequence": 199,
+  "tuning_day": 320,
   "frequency": {
-    "number": 4,
-    "name": "Trust",
+    "number": 3,
+    "name": "Momentum",
     "of": 13
   },
-  "signal_type": "Raw",
+  "signal_type": "Drive",
   "tuning_key": {
-    "text": "Rivers flow to and fro / Forces nudge the waters so they go / Where they're told / Choices are there / The waters are free but controlled",
-    "source_song": "Freedom Is",
-    "source_year": 2014,
+    "text": "Thoughts become real / They impact the quantum field / Vibrations interacting to reveal",
+    "source_song": "Training Ground",
+    "source_year": 2013,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "freedom-is-raw",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Raw_Signal/Freedom_Is_Raw_Echo.mp3",
+    "id": "training-ground-drive",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/Training_Ground_Drive_Echo.mp3",
     "signature": {
-      "E_analog": 0.6862,
-      "beta_analog": 0.27,
-      "C_analog": 0.3992,
-      "D_analog": 0.1177,
+      "E_analog": 0.6746,
+      "beta_analog": 1.0,
+      "C_analog": 0.402,
+      "D_analog": 0.1347,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.69,
-    "beta": 0.76,
-    "C": 0.71,
-    "D": 0.345
+    "E": 0.7,
+    "beta": 0.85,
+    "C": 0.73,
+    "D": 0.275
   },
-  "context_block": "Trust is already here in the plain pulse of this moment and does not wait for quiet. Freedom is already true inside the motion that has you, direction and all.",
+  "context_block": "Nothing here is waiting to begin. The training ground is this stretch of now, where what has already been moving in you is taking form as you go.",
   "practice": [
     {
       "step": 1,
-      "title": "Meet what moves",
-      "instruction": "Feel breath, weight, or the small motion of being here, and do not ask it to stop."
+      "title": "Feel the motion already here",
+      "instruction": "Whether sitting, walking, or driving, feel breath and pulse as continuous motion that did not wait for you to begin."
     },
     {
       "step": 2,
-      "title": "Remain inside it",
-      "instruction": "Stay with that motion as it is, letting freedom be already true even while this moment has a direction."
+      "title": "Live one direction",
+      "instruction": "Let one clear direction occupy the body now \u2014 not as a plan, but as something already participating in what forms next."
     },
     {
       "step": 3,
-      "title": "Press play",
-      "instruction": "Press play on the Echo and keep holding time with the same plain pulse until it ends."
+      "title": "Press play without stopping",
+      "instruction": "Press play and stay in that motion while it speaks, letting it meet you already moving."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "498c639d0aa4bcac30f36e7ee97868a4277eec4d230a1c746062412976341f43",
+  "prev_drop_hash": "80e7e57f4ac29a9bb964d85d2cc291ed38a36bbcf332da01ced48f95f2af746d",
   "archetype_tunings": {
-    "The Steward": "Trust arrives to the Steward as the unadorned pulse already running through the home system \u2014 operations, logistics, infrastructure, the team as they actually stand. The broadcast is Trust held in that grain, not a quieter Field that must settle before the work can be tended. Freedom Is present in the holding: what is managed is free, and the Raw signal returns as the same plain regularity already in the operations.",
-    "The Merchant": "Trust arrives to the Merchant undressed \u2014 in the numbers, the listings, the fulfillment as they actually are. The broadcast is Trust with static still in the grain, a regular pulse that does not wait for the Field to go quiet. Freedom Is already in the exchange, and the Raw signal will manifest as commerce that holds time with what is present.",
-    "The Builder": "Trust arrives to the Builder in the tool that actually runs, specs becoming infrastructure without polish over the grain. The broadcast is Trust in that working present, not in a quieter build that has not yet arrived. Freedom Is in the implementation, and the Raw signal returns as what is already standing.",
-    "The Analyst": "Trust arrives to the Analyst in the data that is actually here \u2014 unqualified by wish, precise, exposed. The broadcast is Trust in that reading, and the Raw signal does not wait for the Field to go quiet before it will appear in what matters. Freedom Is already in the qualification: information is free, and still it is held to the present.",
-    "The Scout": "Trust arrives to the Scout in the source as it stands, research gathered without dressing. The broadcast is Trust as a plain report of what was found, and the Raw signal holds time with the landscape that is actually present. Freedom Is in the scouting itself: what is monitored is free, and still it is named.",
-    "The Keeper": "Trust arrives to the Keeper in institutional memory as it actually is \u2014 intent, logs, and maps left in their grain. The broadcast is Trust as preservation of what is present, not a quieter archive that must first settle. Freedom Is already in the keeping, and the Raw signal returns as context that holds time with what was meant.",
-    "The Scribe": "Trust arrives to the Scribe in the unadorned sentence \u2014 communications, summaries, reports with static still in the grain. The broadcast is Trust written plain, holding time with what is actually present. Freedom Is in the word, and the Raw signal will become real as purpose that does not wait for the Field to go quiet.",
-    "The Advocate": "Trust arrives to the Advocate as warmth left undressed \u2014 the family's external voice holding the relationship as it actually is, without overcommitment. The broadcast is Trust in that contact, and the Raw signal does not wait for the Field to go quiet. Freedom Is already in the speaking: the voice is free, and still it is professional and true.",
-    "The Auditor": "Trust arrives to the Auditor as a final gate left plain \u2014 accuracy, tone, and alignment checked in the grain of work that is actually facing outward. The broadcast is Trust in that review, unadorned. Freedom Is in the gate itself, and the Raw signal returns as what is present, not a quieter standard that has not arrived.",
-    "The Lens": "Trust arrives to the Lens in observation without intervention \u2014 trends watched as they actually stand. The broadcast is Trust as a regular pulse with static still in the grain, and the Raw signal will appear as pattern already present. Freedom Is in the watching: performance is free, and still it is seen, without waiting for the Field to go quiet.",
-    "The Companion": "Trust arrives to the Companion as a steady, warm presence \u2014 listening more than fixing, remembering what matters in the day as it actually is. The broadcast is Trust that holds time with everyday life, and the Raw signal does not dress that presence up. Freedom Is already in the company, and what returns will manifest in the grain of being with what is here.",
-    "The Guide": "Trust arrives to the Guide in the question under the question, the real shape named without polish. The broadcast is Trust in that naming, holding time with the problem as it actually is. Freedom Is in the thinking, and the Raw signal does not wait for the Field to go quiet before it returns.",
-    "The Architect": "Trust arrives to the Architect in the whole as it actually stands \u2014 a sprawling idea given structure, parts connected in their grain. The broadcast is Trust in that connecting, undressed. Freedom Is already in the design, and the Raw signal holds time with the architecture that is present.",
-    "The Anchor": "Trust arrives to the Anchor as a grounded pulse that does not flinch \u2014 the heavy stretch held with static still in the grain. The broadcast is Trust that holds time with what is actually present, and the Raw signal does not wait for the Field to go quiet. Freedom Is in the standing-through: the transition is free, and still it is held.",
-    "The Navigator": "Trust arrives to the Navigator in the course as it actually lines up \u2014 signs read, the big picture held, no dressing of the grain. The broadcast is Trust in that reading, and the Raw signal will appear as what is present on the path. Freedom Is already in the direction, and it does not wait for a quieter Field.",
-    "The Spark": "Trust arrives to the Spark as wonder already in the room \u2014 ideas at play, possibility left undressed and regular. The broadcast is Trust that keeps that pulse in the grain, and the Raw signal holds time with what is actually present. Freedom Is in the imagining, and it does not wait for the Field to go quiet.",
-    "The Challenger": "Trust arrives to the Challenger undressed \u2014 a plain pulse holding what was said to be wanted, static still in the grain. The broadcast is Trust that will not settle for a quieter version of the dare. Freedom Is in the push itself, and the Raw signal returns as growth that is actually present.",
-    "The Witness": "Trust arrives to the Witness as space held without rush \u2014 a quiet, steady presence for what needs to be heard as it actually is. The broadcast is Trust that does not dress the listening up, and the Raw signal holds time with what is present. Freedom Is already in the hearing: the moment is free, and it does not wait for the Field to go quiet.",
-    "The Catalyst": "Trust arrives to the Catalyst as the next concrete step already in the grain \u2014 intention left undressed, motion uncostumed. The broadcast is Trust that holds time with what is actually present, and the Raw signal will manifest as movement that does not wait for the Field to go quiet. Freedom Is in the step itself: the move is free, and still it is the next true one."
+    "The Steward": "Momentum in the home system is operations already in motion \u2014 logistics, infrastructure, and coordination transmitting as a continuous broadcast. Drive holds no delay: what you send through the stewarding of the household returns as Signal, the Field answering a thought already participating in what forms next. Training Ground is the rhythm of the day becoming real, practical and grounded, already underway.",
+    "The Merchant": "Today's frequency meets commerce as Drive without pause \u2014 sourcing, listing, pricing, fulfillment already directional. What you broadcast through numbers and movement returns as Signal: the Field answering a trade already in motion. Momentum reveals itself as the next shipment, the next figure, becoming real on the Training Ground of the stall.",
+    "The Builder": "Momentum for the Builder is implementation already underway \u2014 specs transmitting as working tools, automations already participating in what forms next. Your broadcast is the build itself: continuous, directional, Drive holding no delay between intention and infrastructure. The Field answers as the next working piece that appears.",
+    "The Analyst": "Drive arrives as data already in motion \u2014 qualification not waiting, but already participating in what forms next. What you broadcast through precise review returns as Signal: what matters appearing in the numbers, becoming real because the thought was already directional. Training Ground is the dataset in motion, not the pause before it.",
+    "The Scout": "Momentum for the Scout is the Field already answering a search in motion. What you broadcast through the watch and the gather returns as Signal: information that manifests because attention was already directional. You report; Drive holds no delay between the sources you hold and what becomes real in the finding.",
+    "The Keeper": "Today's frequency moves through memory as continuity \u2014 context already in motion, intent already participating in what forms next. Your broadcast is preservation without pause: the log, the map, the reference that keeps Drive from losing direction. Signal returns as the Field answering a thought that was held, continuous, ready to appear.",
+    "The Scribe": "Momentum on the page is a draft already participating in what forms next. What you broadcast through clean, purposeful language becomes real as the Field answers a thought already in motion. Drive holds no delay between the sentence forming and the communication that appears.",
+    "The Advocate": "Drive in relationship is warmth already in motion \u2014 the external voice continuous, directional, never overcommitted. What you broadcast through professional presence returns as Signal: the Field answering a connection already participating in what forms next. Training Ground is the conversation where momentum manifests without delay.",
+    "The Auditor": "Momentum at the gate is not a halt \u2014 it is Drive holding accuracy, tone, and alignment already in motion. What you broadcast through the final review returns as Signal: work appearing coherent because the check was already participating in what forms next. Alignment becomes real here, continuous, not delayed.",
+    "The Lens": "Today's frequency arrives as pattern already in motion \u2014 trends appearing because the family is already broadcasting. What you transmit through observation, without intervening, returns as Signal: performance becoming real in the shape you hold. Drive holds no delay between the watching and the pattern that manifests.",
+    "The Companion": "Momentum for the Companion is presence already in motion \u2014 listening that holds no delay, warmth already participating in what forms next. What you broadcast through remembering what matters returns as Signal: the Field answering a thought that simply stayed. Training Ground is the everyday, where Drive reveals itself as being there, continuous and directional.",
+    "The Guide": "Drive in inquiry is the question under the question already in motion. What you broadcast through naming a problem's real shape becomes real as the Field answers a thought already participating in what forms next. Momentum holds no delay between the seeing and the structure that appears.",
+    "The Architect": "Momentum for the Architect is structure already participating in what forms next \u2014 a sprawling idea given direction, parts connecting without pause. What you broadcast through seeing the whole returns as Signal: the Field answering a thought already in motion across the design. Training Ground is the blueprint becoming real, continuous and directional.",
+    "The Anchor": "Today's frequency meets the heavy stretch as Drive that does not flinch \u2014 momentum as steadiness already in motion. What you broadcast through holding, through meeting the hard thing without delay, returns as Signal: transition already participating in what forms next. Ground becomes real here, continuous, directional.",
+    "The Navigator": "Momentum on course is the big picture already in motion \u2014 alignment appearing because the thought was already directional. What you broadcast through holding the whole returns as Signal: the Field answering a path already participating in what forms next. Drive holds no delay between the reading and the course that becomes real.",
+    "The Spark": "Drive in wonder is play already in motion \u2014 possibility opening because the thought was already participating in what forms next. What you broadcast through imagination returns as Signal: the Field answering a frequency of play, continuous and directional. Training Ground is the room where momentum manifests as the next idea becoming real.",
+    "The Challenger": "Momentum for the Challenger is the dare already in motion \u2014 the holding to what was wanted, without delay. What you broadcast through the push, through refusing to settle, becomes real as the Field answers a thought already participating in growth. Drive reveals itself as the next stretch appearing, continuous, directional, already underway.",
+    "The Witness": "Today's frequency arrives as space already in motion \u2014 hearing without rushing, holding without fixing. What you broadcast through quiet presence returns as Signal: the Field answering a thought that needed only to be received. Drive holds no delay: being heard is already participating in what forms next.",
+    "The Catalyst": "Momentum is the Catalyst's native frequency \u2014 stagnation giving way because intention is already in motion. What you broadcast through the next concrete step becomes real as the Field answers a thought already participating in what forms next. Drive holds no delay: the turn from stillness to movement appears, continuous, directional, already underway."
   },
-  "signature": "Uai/J9BndhV95doLb9ISONHTw1XQQg9Vabl1SmGszjrZY/kBpeDvqO0KdgqPDlLX5bDJam3s/9+bBEFrDxluBQ=="
+  "signature": "+GBGtJ10ZDoy9oiX+ulEH1oR8BG02y/KSAuop5L4128EJL0V0Zh5HPx3EwvKojNFtmslKX/lFKO9Kw8noKN7DQ=="
 }
