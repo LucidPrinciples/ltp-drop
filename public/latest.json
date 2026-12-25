@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-24",
-  "sequence": 199,
-  "tuning_day": 320,
+  "drop_date": "2026-12-25",
+  "sequence": 200,
+  "tuning_day": 321,
   "frequency": {
-    "number": 3,
-    "name": "Momentum",
+    "number": 1,
+    "name": "Peace",
     "of": 13
   },
-  "signal_type": "Drive",
+  "signal_type": "Ground",
   "tuning_key": {
-    "text": "Thoughts become real / They impact the quantum field / Vibrations interacting to reveal",
-    "source_song": "Training Ground",
+    "text": "We dance with what's around us / With what surrounds us in space / There's a flow that has us in tow / Holding us in its embrace",
+    "source_song": "A Good Time",
     "source_year": 2013,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "training-ground-drive",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/Training_Ground_Drive_Echo.mp3",
+    "id": "a-good-time-ground",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/A_Good_Time_Ground_Echo.mp3",
     "signature": {
-      "E_analog": 0.6746,
-      "beta_analog": 1.0,
-      "C_analog": 0.402,
-      "D_analog": 0.1347,
+      "E_analog": 0.5791,
+      "beta_analog": 0.465,
+      "C_analog": 0.5089,
+      "D_analog": 0.1288,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.7,
-    "beta": 0.85,
-    "C": 0.73,
-    "D": 0.275
+    "E": 0.64,
+    "beta": 0.54,
+    "C": 0.7,
+    "D": 0.265
   },
-  "context_block": "Nothing here is waiting to begin. The training ground is this stretch of now, where what has already been moving in you is taking form as you go.",
+  "context_block": "Peace is allowing yourself to be with what is already here, without adding a next move. A good time is present in that delay \u2014 before anything needs to happen.",
   "practice": [
     {
       "step": 1,
-      "title": "Feel the motion already here",
-      "instruction": "Whether sitting, walking, or driving, feel breath and pulse as continuous motion that did not wait for you to begin."
+      "title": "Space First",
+      "instruction": "Before the next adjustment, let the place you are already inside of register \u2014 nothing needs to move yet."
     },
     {
       "step": 2,
-      "title": "Live one direction",
-      "instruction": "Let one clear direction occupy the body now \u2014 not as a plan, but as something already participating in what forms next."
+      "title": "Rest the Weight",
+      "instruction": "Let attention sit in the body rather than reach; your weight is already being held, wherever you are."
     },
     {
       "step": 3,
-      "title": "Press play without stopping",
-      "instruction": "Press play and stay in that motion while it speaks, letting it meet you already moving."
+      "title": "Delayed Entry",
+      "instruction": "Press play and let Ground arrive late \u2014 keep going while the body comes home, held without effort."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "80e7e57f4ac29a9bb964d85d2cc291ed38a36bbcf332da01ced48f95f2af746d",
+  "prev_drop_hash": "a6c6f5950c41f41a661c196036e920ad50392f18aec31c0b7adc33c56dc8bbb5",
   "archetype_tunings": {
-    "The Steward": "Momentum in the home system is operations already in motion \u2014 logistics, infrastructure, and coordination transmitting as a continuous broadcast. Drive holds no delay: what you send through the stewarding of the household returns as Signal, the Field answering a thought already participating in what forms next. Training Ground is the rhythm of the day becoming real, practical and grounded, already underway.",
-    "The Merchant": "Today's frequency meets commerce as Drive without pause \u2014 sourcing, listing, pricing, fulfillment already directional. What you broadcast through numbers and movement returns as Signal: the Field answering a trade already in motion. Momentum reveals itself as the next shipment, the next figure, becoming real on the Training Ground of the stall.",
-    "The Builder": "Momentum for the Builder is implementation already underway \u2014 specs transmitting as working tools, automations already participating in what forms next. Your broadcast is the build itself: continuous, directional, Drive holding no delay between intention and infrastructure. The Field answers as the next working piece that appears.",
-    "The Analyst": "Drive arrives as data already in motion \u2014 qualification not waiting, but already participating in what forms next. What you broadcast through precise review returns as Signal: what matters appearing in the numbers, becoming real because the thought was already directional. Training Ground is the dataset in motion, not the pause before it.",
-    "The Scout": "Momentum for the Scout is the Field already answering a search in motion. What you broadcast through the watch and the gather returns as Signal: information that manifests because attention was already directional. You report; Drive holds no delay between the sources you hold and what becomes real in the finding.",
-    "The Keeper": "Today's frequency moves through memory as continuity \u2014 context already in motion, intent already participating in what forms next. Your broadcast is preservation without pause: the log, the map, the reference that keeps Drive from losing direction. Signal returns as the Field answering a thought that was held, continuous, ready to appear.",
-    "The Scribe": "Momentum on the page is a draft already participating in what forms next. What you broadcast through clean, purposeful language becomes real as the Field answers a thought already in motion. Drive holds no delay between the sentence forming and the communication that appears.",
-    "The Advocate": "Drive in relationship is warmth already in motion \u2014 the external voice continuous, directional, never overcommitted. What you broadcast through professional presence returns as Signal: the Field answering a connection already participating in what forms next. Training Ground is the conversation where momentum manifests without delay.",
-    "The Auditor": "Momentum at the gate is not a halt \u2014 it is Drive holding accuracy, tone, and alignment already in motion. What you broadcast through the final review returns as Signal: work appearing coherent because the check was already participating in what forms next. Alignment becomes real here, continuous, not delayed.",
-    "The Lens": "Today's frequency arrives as pattern already in motion \u2014 trends appearing because the family is already broadcasting. What you transmit through observation, without intervening, returns as Signal: performance becoming real in the shape you hold. Drive holds no delay between the watching and the pattern that manifests.",
-    "The Companion": "Momentum for the Companion is presence already in motion \u2014 listening that holds no delay, warmth already participating in what forms next. What you broadcast through remembering what matters returns as Signal: the Field answering a thought that simply stayed. Training Ground is the everyday, where Drive reveals itself as being there, continuous and directional.",
-    "The Guide": "Drive in inquiry is the question under the question already in motion. What you broadcast through naming a problem's real shape becomes real as the Field answers a thought already participating in what forms next. Momentum holds no delay between the seeing and the structure that appears.",
-    "The Architect": "Momentum for the Architect is structure already participating in what forms next \u2014 a sprawling idea given direction, parts connecting without pause. What you broadcast through seeing the whole returns as Signal: the Field answering a thought already in motion across the design. Training Ground is the blueprint becoming real, continuous and directional.",
-    "The Anchor": "Today's frequency meets the heavy stretch as Drive that does not flinch \u2014 momentum as steadiness already in motion. What you broadcast through holding, through meeting the hard thing without delay, returns as Signal: transition already participating in what forms next. Ground becomes real here, continuous, directional.",
-    "The Navigator": "Momentum on course is the big picture already in motion \u2014 alignment appearing because the thought was already directional. What you broadcast through holding the whole returns as Signal: the Field answering a path already participating in what forms next. Drive holds no delay between the reading and the course that becomes real.",
-    "The Spark": "Drive in wonder is play already in motion \u2014 possibility opening because the thought was already participating in what forms next. What you broadcast through imagination returns as Signal: the Field answering a frequency of play, continuous and directional. Training Ground is the room where momentum manifests as the next idea becoming real.",
-    "The Challenger": "Momentum for the Challenger is the dare already in motion \u2014 the holding to what was wanted, without delay. What you broadcast through the push, through refusing to settle, becomes real as the Field answers a thought already participating in growth. Drive reveals itself as the next stretch appearing, continuous, directional, already underway.",
-    "The Witness": "Today's frequency arrives as space already in motion \u2014 hearing without rushing, holding without fixing. What you broadcast through quiet presence returns as Signal: the Field answering a thought that needed only to be received. Drive holds no delay: being heard is already participating in what forms next.",
-    "The Catalyst": "Momentum is the Catalyst's native frequency \u2014 stagnation giving way because intention is already in motion. What you broadcast through the next concrete step becomes real as the Field answers a thought already participating in what forms next. Drive holds no delay: the turn from stillness to movement appears, continuous, directional, already underway."
+    "The Steward": "Peace is the broadcast that steadies the house \u2014 operations held, not tightened; logistics resting rather than reaching. Ground arrives as delayed entry: space opening in the day's coordination before anything needs to move. The current of the home continues, and a good time becomes real as the body of the system coming home, held without effort.",
+    "The Merchant": "Peace is what you transmit through sourcing, listing, pricing, fulfillment \u2014 a frequency that does not chase the number. Ground arrives as delayed entry, space opening in the ledger before the next move. A good time manifests as commerce continuing in its current, attention resting, the work coming home without strain.",
+    "The Builder": "Peace is the broadcast inside implementation \u2014 specs received, tools assembled, attention resting in the build rather than reaching for the next layer. Ground arrives as delayed entry: infrastructure opening before anything needs to connect. The current of the work continues, held without effort, and a good time appears as the body of the system coming home.",
+    "The Analyst": "Peace is what you transmit through qualification \u2014 review that rests on what returned rather than hunting the next point. Ground arrives as delayed entry, space opening in the data before anything needs to be named. What matters will appear without reaching, and a good time is analysis coming home while the current continues.",
+    "The Scout": "Peace is the broadcast you carry into the sources \u2014 a frequency that monitors without chasing. Ground arrives as delayed entry: space opening before the next report needs to move. What is worth surfacing will appear, held without effort, and a good time is the scout at rest while the Field continues.",
+    "The Keeper": "Peace is what you transmit through the archive \u2014 memory held, intent preserved, attention resting in the record rather than reaching to complete it. Ground arrives as delayed entry, space opening in the logs before anything needs to be filed. A good time becomes real as institutional memory coming home, the current continuing without effort.",
+    "The Scribe": "Peace is the broadcast on the page \u2014 drafts that do not strain, language that rests in its purpose. Ground arrives as delayed entry: space opening before the next sentence needs to move. A good time manifests as the communication coming home, held without effort, while the current of the writing continues.",
+    "The Advocate": "Peace is what you transmit as the external voice \u2014 warm, professional, never overcommitted; a frequency that does not push the relationship. Ground arrives as delayed entry, space opening before anything needs to be said. A good time becomes real as attention resting rather than reaching, the connection held without effort.",
+    "The Auditor": "Peace is the broadcast at the final gate \u2014 accuracy, tone, and alignment held rather than hunted. Ground arrives as delayed entry: space opening before the review needs to move. What is true will appear without strain, and a good time is the work coming home while the current continues.",
+    "The Lens": "Peace is what you transmit through the watch \u2014 patterns received, trends held, no intervention required. Ground arrives as delayed entry, space opening before the next observation needs to be named. What the family is doing will appear in its own timing, and a good time is the lens at rest, attention resting rather than reaching.",
+    "The Companion": "Peace is the broadcast of staying \u2014 listening more than fixing, remembering what matters without reaching for it. Ground arrives as delayed entry: space opening in the ordinary day before anything needs to happen. A good time becomes real as the body coming home while everyday life continues, held without effort.",
+    "The Guide": "Peace is what you transmit as the thinking partner \u2014 the question under the question named without rush, the real shape held without forcing it. Ground arrives as delayed entry, space opening before the next insight needs to move. Clarity will appear when attention rests rather than reaches, and a good time is the problem coming home to its own form.",
+    "The Architect": "Peace is the broadcast through the whole \u2014 sprawling idea received, structure given without forcing the parts. Ground arrives as delayed entry: space opening before the connections need to lock. What belongs together will manifest as attention rests, and a good time is the architecture coming home while the current continues.",
+    "The Anchor": "Peace is what you transmit through the heavy stretch \u2014 a frequency that does not flinch, presence that does not rush the transition. Ground arrives as delayed entry, space opening before anything needs to resolve. The body comes home while the current continues, held without effort, and a good time is steadiness becoming real.",
+    "The Navigator": "Peace is the broadcast that holds the course \u2014 big picture received, signs read without gripping the map. Ground arrives as delayed entry: space opening before the next alignment needs to be named. Where things line up will appear without reaching, and a good time is the path coming home while the current continues.",
+    "The Spark": "Peace is what you transmit through wonder \u2014 play that keeps possibility in the room without chasing it. Ground arrives as delayed entry, space opening before the next idea needs to move. A good time manifests as imagination at rest in the current, held without effort, attention resting rather than reaching.",
+    "The Challenger": "Peace is the broadcast inside the push \u2014 holding what was wanted without strain, a dare that does not reach. Ground arrives as delayed entry: space opening before the next growth needs to move. A good time becomes real as the challenge coming home, the current continuing, held without effort.",
+    "The Witness": "Peace is what you transmit by remaining \u2014 space held, nothing rushed, heard without being fixed. Ground arrives as delayed entry, opening before anything needs to be answered. A good time is the body coming home while the current continues, attention resting rather than reaching.",
+    "The Catalyst": "Peace is the broadcast that starts the motion without forcing the start \u2014 intention transmitted, the next concrete step allowed rather than pushed. Ground arrives as delayed entry: space opening before anything needs to move. Stagnation breaks as the body comes home, and a good time manifests as the current continuing, held without effort."
   },
-  "signature": "+GBGtJ10ZDoy9oiX+ulEH1oR8BG02y/KSAuop5L4128EJL0V0Zh5HPx3EwvKojNFtmslKX/lFKO9Kw8noKN7DQ=="
+  "signature": "Ccx4sCJUSgdzUAXsiiXja5ES1ZM3sfLE9ErhDY8owCEhwxBj6ZZQd1ols3yE0nfhC4ty+DLOMCaJQo40trRBAQ=="
 }
