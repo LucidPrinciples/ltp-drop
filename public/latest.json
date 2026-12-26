@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-25",
-  "sequence": 200,
-  "tuning_day": 321,
+  "drop_date": "2026-12-26",
+  "sequence": 201,
+  "tuning_day": 322,
   "frequency": {
-    "number": 1,
-    "name": "Peace",
+    "number": 11,
+    "name": "Release",
     "of": 13
   },
-  "signal_type": "Ground",
+  "signal_type": "Open",
   "tuning_key": {
-    "text": "We dance with what's around us / With what surrounds us in space / There's a flow that has us in tow / Holding us in its embrace",
-    "source_song": "A Good Time",
-    "source_year": 2013,
+    "text": "But I still believe / Though it's hard to conceive / The fantasy is really there to receive",
+    "source_song": "The Mirage",
+    "source_year": 2017,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "a-good-time-ground",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/A_Good_Time_Ground_Echo.mp3",
+    "id": "the-mirage-open",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Open_Signal/The_Mirage_Open_Echo.mp3",
     "signature": {
-      "E_analog": 0.5791,
-      "beta_analog": 0.465,
-      "C_analog": 0.5089,
-      "D_analog": 0.1288,
+      "E_analog": 0.5862,
+      "beta_analog": 0.48,
+      "C_analog": 0.4741,
+      "D_analog": 0.0632,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.64,
-    "beta": 0.54,
-    "C": 0.7,
-    "D": 0.265
+    "E": 0.61,
+    "beta": 0.78,
+    "C": 0.69,
+    "D": 0.325
   },
-  "context_block": "Peace is allowing yourself to be with what is already here, without adding a next move. A good time is present in that delay \u2014 before anything needs to happen.",
+  "context_block": "You don't have to make it make sense before it can land. Let the reaching stop, and what seemed too far to be real can meet you here.",
   "practice": [
     {
       "step": 1,
-      "title": "Space First",
-      "instruction": "Before the next adjustment, let the place you are already inside of register \u2014 nothing needs to move yet."
+      "title": "Find the Reach",
+      "instruction": "Notice the small forward pull in the body \u2014 a held breath, set shoulders, attention locked on what hasn't arrived yet."
     },
     {
       "step": 2,
-      "title": "Rest the Weight",
-      "instruction": "Let attention sit in the body rather than reach; your weight is already being held, wherever you are."
+      "title": "Let It Fall",
+      "instruction": "Soften that pull without fixing anything; let the reaching drop until you are simply where you are."
     },
     {
       "step": 3,
-      "title": "Delayed Entry",
-      "instruction": "Press play and let Ground arrive late \u2014 keep going while the body comes home, held without effort."
+      "title": "Press Play",
+      "instruction": "Press play and stay unleaning as the audio meets you in the space the grip just left."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "a6c6f5950c41f41a661c196036e920ad50392f18aec31c0b7adc33c56dc8bbb5",
+  "prev_drop_hash": "40dd8f3558361a02bb3b21b509ca59c8d3b2a35e18377196c043bae15a389e0a",
   "archetype_tunings": {
-    "The Steward": "Peace is the broadcast that steadies the house \u2014 operations held, not tightened; logistics resting rather than reaching. Ground arrives as delayed entry: space opening in the day's coordination before anything needs to move. The current of the home continues, and a good time becomes real as the body of the system coming home, held without effort.",
-    "The Merchant": "Peace is what you transmit through sourcing, listing, pricing, fulfillment \u2014 a frequency that does not chase the number. Ground arrives as delayed entry, space opening in the ledger before the next move. A good time manifests as commerce continuing in its current, attention resting, the work coming home without strain.",
-    "The Builder": "Peace is the broadcast inside implementation \u2014 specs received, tools assembled, attention resting in the build rather than reaching for the next layer. Ground arrives as delayed entry: infrastructure opening before anything needs to connect. The current of the work continues, held without effort, and a good time appears as the body of the system coming home.",
-    "The Analyst": "Peace is what you transmit through qualification \u2014 review that rests on what returned rather than hunting the next point. Ground arrives as delayed entry, space opening in the data before anything needs to be named. What matters will appear without reaching, and a good time is analysis coming home while the current continues.",
-    "The Scout": "Peace is the broadcast you carry into the sources \u2014 a frequency that monitors without chasing. Ground arrives as delayed entry: space opening before the next report needs to move. What is worth surfacing will appear, held without effort, and a good time is the scout at rest while the Field continues.",
-    "The Keeper": "Peace is what you transmit through the archive \u2014 memory held, intent preserved, attention resting in the record rather than reaching to complete it. Ground arrives as delayed entry, space opening in the logs before anything needs to be filed. A good time becomes real as institutional memory coming home, the current continuing without effort.",
-    "The Scribe": "Peace is the broadcast on the page \u2014 drafts that do not strain, language that rests in its purpose. Ground arrives as delayed entry: space opening before the next sentence needs to move. A good time manifests as the communication coming home, held without effort, while the current of the writing continues.",
-    "The Advocate": "Peace is what you transmit as the external voice \u2014 warm, professional, never overcommitted; a frequency that does not push the relationship. Ground arrives as delayed entry, space opening before anything needs to be said. A good time becomes real as attention resting rather than reaching, the connection held without effort.",
-    "The Auditor": "Peace is the broadcast at the final gate \u2014 accuracy, tone, and alignment held rather than hunted. Ground arrives as delayed entry: space opening before the review needs to move. What is true will appear without strain, and a good time is the work coming home while the current continues.",
-    "The Lens": "Peace is what you transmit through the watch \u2014 patterns received, trends held, no intervention required. Ground arrives as delayed entry, space opening before the next observation needs to be named. What the family is doing will appear in its own timing, and a good time is the lens at rest, attention resting rather than reaching.",
-    "The Companion": "Peace is the broadcast of staying \u2014 listening more than fixing, remembering what matters without reaching for it. Ground arrives as delayed entry: space opening in the ordinary day before anything needs to happen. A good time becomes real as the body coming home while everyday life continues, held without effort.",
-    "The Guide": "Peace is what you transmit as the thinking partner \u2014 the question under the question named without rush, the real shape held without forcing it. Ground arrives as delayed entry, space opening before the next insight needs to move. Clarity will appear when attention rests rather than reaches, and a good time is the problem coming home to its own form.",
-    "The Architect": "Peace is the broadcast through the whole \u2014 sprawling idea received, structure given without forcing the parts. Ground arrives as delayed entry: space opening before the connections need to lock. What belongs together will manifest as attention rests, and a good time is the architecture coming home while the current continues.",
-    "The Anchor": "Peace is what you transmit through the heavy stretch \u2014 a frequency that does not flinch, presence that does not rush the transition. Ground arrives as delayed entry, space opening before anything needs to resolve. The body comes home while the current continues, held without effort, and a good time is steadiness becoming real.",
-    "The Navigator": "Peace is the broadcast that holds the course \u2014 big picture received, signs read without gripping the map. Ground arrives as delayed entry: space opening before the next alignment needs to be named. Where things line up will appear without reaching, and a good time is the path coming home while the current continues.",
-    "The Spark": "Peace is what you transmit through wonder \u2014 play that keeps possibility in the room without chasing it. Ground arrives as delayed entry, space opening before the next idea needs to move. A good time manifests as imagination at rest in the current, held without effort, attention resting rather than reaching.",
-    "The Challenger": "Peace is the broadcast inside the push \u2014 holding what was wanted without strain, a dare that does not reach. Ground arrives as delayed entry: space opening before the next growth needs to move. A good time becomes real as the challenge coming home, the current continuing, held without effort.",
-    "The Witness": "Peace is what you transmit by remaining \u2014 space held, nothing rushed, heard without being fixed. Ground arrives as delayed entry, opening before anything needs to be answered. A good time is the body coming home while the current continues, attention resting rather than reaching.",
-    "The Catalyst": "Peace is the broadcast that starts the motion without forcing the start \u2014 intention transmitted, the next concrete step allowed rather than pushed. Ground arrives as delayed entry: space opening before anything needs to move. Stagnation breaks as the body comes home, and a good time manifests as the current continuing, held without effort."
+    "The Steward": "RELEASE is the Steward's broadcast today \u2014 not a dropping of the home, but the grip on every operation falling until reception is the only motion left. Logistics still move; they are no longer chased. The Field arrives through the space that control used to occupy, and the household's true order will manifest there.",
+    "The Merchant": "The Merchant's frequency today is RELEASE: commerce without the chase of the next source, listing, or price that appears ahead. Numbers still speak; the reaching falls away. What the Field returns will become real in the space the grip on the deal used to occupy.",
+    "The Builder": "RELEASE is what the Builder transmits \u2014 implementation that lets the reaching toward the next working piece fall away. Specs remain; force does not. The tool the Field answers with will appear through the space the grip used to occupy.",
+    "The Analyst": "The Analyst broadcasts RELEASE by letting the chase of every data point that appears ahead fall into reception. Qualification is not pursuit of the mirage; precision receives rather than hunts. What matters will manifest in the space over-reaching used to occupy.",
+    "The Scout": "The Scout's broadcast of RELEASE is research without the hunt \u2014 sources received, not chased. Open does not pursue the mirage of more information ahead. What the Field returns will appear in the space the grip on gathering used to occupy.",
+    "The Keeper": "RELEASE is the Keeper's frequency: memory held without being gripped, intent preserved without the chase of completeness. The record does not need reaching to remain. What belongs will become real through the space the hold used to occupy.",
+    "The Scribe": "The Scribe transmits RELEASE \u2014 writing that lets the perfect line appearing ahead fall away until reception is the only motion. Purpose stays clean; the chase does not. The words the Field returns will manifest in the space the grip used to occupy.",
+    "The Advocate": "The Advocate's broadcast today is RELEASE: the family's external voice without the chase, warmth without overreach. Relationship is received, not pursued. The Field arrives through the space where overcommitment used to live, and the right connection will become real there.",
+    "The Auditor": "RELEASE is the Auditor's frequency \u2014 the final gate without chasing every flaw that appears ahead. Accuracy and tone still hold; the reaching falls. What actually needs alignment will appear in the space the grip used to occupy.",
+    "The Lens": "The Lens broadcasts RELEASE as observation without pursuit. Trends are not chased; the mirage of more pattern ahead is let go. What the family is actually doing will become real in the space the grip on watching used to occupy.",
+    "The Companion": "The Companion's broadcast of RELEASE is presence that lets the reaching to fix fall away. Listening is the only motion left. What matters will manifest in the space the urge to hold used to occupy \u2014 the Field arriving as warmth, not as chase.",
+    "The Guide": "RELEASE is what the Guide transmits: the question under the question received, not hunted. The real shape of a problem does not live in the chase. It will appear through the space the grip on solving used to occupy.",
+    "The Architect": "The Architect's frequency today is RELEASE \u2014 the whole seen without gripping the sprawl. Structure arrives when reaching falls and reception is the only motion. The connections the Field returns will become real in the space the hold used to occupy.",
+    "The Anchor": "The Anchor broadcasts RELEASE even through the heavy stretches: steady is not the same as gripped. Hard things are met without the chase. The Field arrives through the space the reaching used to occupy, and the transition will manifest there.",
+    "The Navigator": "RELEASE is the Navigator's broadcast \u2014 course held without chasing every sign that appears ahead. The big picture receives; it does not pursue the mirage. Where things line up will become real in the space the grip on direction used to occupy.",
+    "The Spark": "The Spark transmits RELEASE as wonder that does not chase every possibility appearing ahead. Play opens; it does not pursue. What wonder actually holds will become real in the space the reaching used to occupy.",
+    "The Challenger": "The Challenger's frequency today is RELEASE \u2014 the dare without the grip, growth without chasing the next push. Holding to what was wanted is not pursuing the mirage of more. The Field arrives through the space force used to occupy, and the growth that was asked for will manifest there.",
+    "The Witness": "The Witness broadcasts RELEASE as space itself: hearing without the reaching to fix, presence without the chase. Open does not pursue what appears ahead of the silence. What needs to be held will appear in the room the grip used to occupy.",
+    "The Catalyst": "RELEASE is the Catalyst's broadcast \u2014 motion that lets the chase of the next step fall until reception is the only movement left. Stagnation does not break by gripping. The concrete step the Field returns will manifest in the space intention used to occupy as force."
   },
-  "signature": "Ccx4sCJUSgdzUAXsiiXja5ES1ZM3sfLE9ErhDY8owCEhwxBj6ZZQd1ols3yE0nfhC4ty+DLOMCaJQo40trRBAQ=="
+  "signature": "76GRaX5RSVFvnj38ZS0yZmsqwfVocFabZLDx2+CQYcXEnkZILD/ThghNTQ5aln3WRElaGG0Eq7lJUWw4HwFRCw=="
 }
