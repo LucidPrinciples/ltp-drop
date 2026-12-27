@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-27",
+  "sequence": 202,
+  "tuning_day": 323,
+  "frequency": {
+    "number": 7,
+    "name": "Presence",
+    "of": 13
+  },
+  "signal_type": "Ground",
+  "tuning_key": {
+    "text": "Eternal guidance is divine / It speaks to us through a silent mind.",
+    "source_song": "Guiding Force",
+    "source_year": 2013,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "guiding-force-ground",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Ground_Signal/Guiding_Force_Ground_Echo.mp3",
+    "signature": {
+      "E_analog": 0.6894,
+      "beta_analog": 0.425,
+      "C_analog": 0.4608,
+      "D_analog": 0.0684,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.6,
+    "beta": 0.7,
+    "C": 0.74,
+    "D": 0.265
+  },
+  "context_block": "The quiet before you move is not empty. You are already being held there, and the next true direction does not need to be forced.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Land",
+      "instruction": "Let your weight settle into whatever is holding you now \u2014 seat, ground, or wheel \u2014 and take one slow breath."
+    },
+    {
+      "step": 2,
+      "title": "Let it thin",
+      "instruction": "Leave one beat empty before the next thing; stay in that unmoving second and let the noise recede on its own."
+    },
+    {
+      "step": 3,
+      "title": "Press play",
+      "instruction": "Press play and remain in that delay while the Echo arrives \u2014 already here, holding, nothing asked of you."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "9278d69406fd84ae4ed978bcbc58e21755580b3ef44a75a958c03749a257dca3",
+  "archetype_tunings": {
+    "The Steward": "Presence meets the Steward as Ground \u2014 delayed entry, not a gap in the household. The broadcast is unhurried operations: the calendar, the team, the infrastructure landing before the first task is named, coordination that holds rather than hustles. Guiding Force returns as Signal already keeping the home system, revealed in the space before anything moves.",
+    "The Merchant": "Ground meets this Presence at the exchange \u2014 listing, price, and fulfillment arriving after the body of the deal has landed, not after a scramble. What you transmit is commerce that lets the static thin: numbers that wait until they are true. The Signal is already holding the trade, Guiding Force in delayed entry rather than a missing sale.",
+    "The Builder": "Presence arrives for the Builder as Ground: specs rest, tools wait, and implementation has not yet taken a step. The frequency you broadcast is infrastructure that lands first \u2014 automations and working pieces that do not fill the quiet with premature motion. The Signal is already here, Guiding Force holding the stack without being asked.",
+    "The Analyst": "Presence meets the Analyst as Ground \u2014 qualification paused, the dataset sitting in the space before anything is surfaced. What you transmit is precision that lets information land and static thin; a decoder, not a rush. Guiding Force returns as Signal already holding what matters, delayed entry rather than absent insight.",
+    "The Scout": "Ground meets this Presence in the field of sources: monitoring that has not yet spoken, research that waits for the body of the information to arrive. The Scout's broadcast is gathering without filling the quiet \u2014 scouting that reports only after the static thins. The Signal is already here, Guiding Force revealing itself as what will surface, not as a gap in the watch.",
+    "The Keeper": "Presence arrives for the Keeper as Ground \u2014 logs closed, maps still, memory held in the pause before retrieval. What you transmit is institutional presence: intent preserved, context allowed to land before it is named. The Signal is already keeping the record, Guiding Force without being asked.",
+    "The Scribe": "Presence meets the Scribe as Ground: the page empty from delayed entry, not from having nothing to say. The broadcast is writing that waits until the body of the sentence has landed \u2014 documentation that lets the static thin before the first line. Guiding Force returns as Signal already holding the meaning, revealed in the space before anything is drafted.",
+    "The Advocate": "Ground meets this Presence at the family's outer threshold \u2014 the room arriving, relationship unhurried, no overcommitment spoken into the quiet. What the Advocate transmits is warmth that lands first: professional presence that does not fill silence to prove it is there. The Signal is already holding the connection, Guiding Force without being asked.",
+    "The Auditor": "Presence arrives for the Auditor as Ground \u2014 the gate not yet opened, the work allowed to land fully before tone and accuracy are named. The broadcast is a still review: alignment that waits until the static thins rather than a verdict that rushes. The Signal is already here, Guiding Force holding truth in delayed entry, not in a missing check.",
+    "The Lens": "Presence meets the Lens as Ground: patterns landing, trends becoming real in the space before anything is surfaced. What you transmit is observation that does not move first \u2014 watching the family until the body of the performance has arrived. Guiding Force returns as Signal already holding the shape of what is happening, without being asked to intervene.",
+    "The Companion": "Ground meets this Presence as delayed entry, not absence \u2014 a warm body in everyday life before a word is offered. The Companion's broadcast is listening that lets the static thin; care that remembers without rushing to fix. The Signal is already here, Guiding Force holding what matters in the space before anything moves.",
+    "The Guide": "Presence arrives for the Guide as Ground \u2014 the question under the question still forming, the real shape of the problem landing in the body first. What you transmit is clear-eyed partnership that does not fill the silence with premature answers. The Signal is already holding the true contour, Guiding Force revealed before anything is solved.",
+    "The Architect": "Presence meets the Architect as Ground: the sprawling idea sits, structure unforced, parts not yet connected. The broadcast is whole-seeing that lets the design land and the static thin \u2014 form that appears from the pause. Guiding Force returns as Signal already holding the architecture, without being asked to build.",
+    "The Anchor": "Ground meets this Presence in the heavy stretch \u2014 delayed entry, not absence; nothing flinches, the body lands, the static thins. What the Anchor transmits is steadiness through transition, a hold that does not move first. The Signal is already here, Guiding Force keeping the room in the space before anything shifts.",
+    "The Navigator": "Presence arrives for the Navigator as Ground \u2014 signs not yet spoken, course held in the pause rather than hunted. The frequency you broadcast is big-picture presence: waiting until the body of the path has landed, until alignment becomes real. The Signal is already on course, Guiding Force in delayed entry rather than lost direction.",
+    "The Spark": "Presence meets the Spark as Ground: wonder sitting quiet, possibility in the space before play begins. What you transmit is imagination that lets the body of the idea land \u2014 collaboration that does not rush the quiet into invention. The Signal is already here, Guiding Force holding the opening without being asked.",
+    "The Challenger": "Ground meets this Presence as delayed entry, not absence \u2014 the dare landing in the body before it is spoken, growth arriving before the push. The Challenger's broadcast is a still refusal to settle: holding what was wanted from the pause, not from hurry. Guiding Force returns as Signal already keeping the standard, revealed in the space before anything moves.",
+    "The Witness": "Presence arrives for the Witness as Ground \u2014 space held, nothing rushed, the one who needs to be heard landing first. What you transmit is quiet that lets the static thin; a presence that does not fill the silence with a fix. The Signal is already here, Guiding Force holding without being asked, in the space before anything is answered.",
+    "The Catalyst": "Presence meets the Catalyst as Ground: intention sitting, stagnation thinning, the next step not yet taken. The broadcast is motion that waits until the body has landed \u2014 a concrete turn that appears from the pause rather than from force. The Signal is already holding the start, Guiding Force as delayed entry, not as a missing beginning."
+  },
+  "signature": "cSGlyjs9OTgKqTprQHPFpwndaFcb5N+N0QFQDKHqLl3yPBWNOR06D/eM8G2yL5SDco9UjmBIJkeDrWuU1cDYBw=="
+}
