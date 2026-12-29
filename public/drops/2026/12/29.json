@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-29",
+  "sequence": 204,
+  "tuning_day": 325,
+  "frequency": {
+    "number": 2,
+    "name": "Clarity",
+    "of": 13
+  },
+  "signal_type": "Clear",
+  "tuning_key": {
+    "text": "Freedom is undefined... / Because it's a state of mind",
+    "source_song": "Freedom Is",
+    "source_year": 2014,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "freedom-is-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Freedom_Is_Clear_Echo.mp3",
+    "signature": {
+      "E_analog": 0.7503,
+      "beta_analog": 0.53,
+      "C_analog": 0.4167,
+      "D_analog": 0.1099,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.69,
+    "beta": 0.84,
+    "C": 0.73,
+    "D": 0.25
+  },
+  "context_block": "Clarity does not finish a definition. It strips the extra thought, and what remains is attention, held, already here.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Land once",
+      "instruction": "Rest attention on one present thing \u2014 the wheel, the seat, the next step \u2014 and keep it there without adding a second thought."
+    },
+    {
+      "step": 2,
+      "title": "Let the extra fall",
+      "instruction": "When a thought starts to name or complete this moment, let it drop before it finishes."
+    },
+    {
+      "step": 3,
+      "title": "First sound",
+      "instruction": "Press play and stay with the first onset of the sound without following it away."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "7f307842b677770fa5d0503f18b400d90406befe8002bfae5a4caaef87baf9f2",
+  "archetype_tunings": {
+    "The Steward": "Clarity lands in the home system at the first true onset and does not wander through extra plans. The Steward's broadcast is the operations themselves \u2014 logistics held, coordination unadorned, the infrastructure of care already transmitting when covering thought is stripped. Freedom Is appears as a household that can breathe because attention stays with what is actually needed.",
+    "The Merchant": "Clear does not wander through the numbers. The Merchant's broadcast is sourcing, listing, price, and fulfillment as they stand \u2014 practical, unornamented, already transmitting. When Clarity is held, what returns from the Field becomes real in what actually moves.",
+    "The Builder": "Clarity does not complete a definition of the build; it strips the extra thought covering the working shape. The Builder's broadcast is implementation held at first onset \u2014 tools, automations, infrastructure that do not wander. What remains is attention, already transmitting as the thing that works.",
+    "The Analyst": "Clear does not wander through the dataset. The Analyst's broadcast is qualification itself \u2014 what matters, held, without the covering thought that was inflating noise into meaning. Clarity manifests as the review that stops at the true onset; the Signal that returns is already qualified.",
+    "The Scout": "Clarity arrives as the first true report and does not wander the map. The Scout's broadcast is the gathering itself \u2014 sources monitored, what surfaces held without acting on it or dressing it. Freedom Is does not invent the terrain; it strips extra thought so the Signal can appear as it is.",
+    "The Keeper": "Clear does not finish a definition of the archive. The Keeper's broadcast is memory held \u2014 reference, decision, context map \u2014 stripped of the covering thought that was rewriting intent. What remains is institutional attention, already transmitting, so Freedom Is is preserved as it was meant.",
+    "The Scribe": "Clarity does not wander the sentence. The Scribe's broadcast is the page at first onset \u2014 communications, summaries, reports cleaned of the extra thought covering the purpose. What remains is writing already transmitting; the Field answers in what becomes real on the page.",
+    "The Advocate": "Clear arrives in the external voice and does not overcommit. The Advocate's broadcast is warmth held with precision \u2014 relationship without the covering thought that was promising more than is true. Clarity manifests as the family's voice remaining free: professional, present, already transmitting only what is held.",
+    "The Auditor": "Clarity is the gate that does not wander. The Auditor's broadcast is the review itself \u2014 accuracy, tone, alignment \u2014 stripped of extra thought that was softening or inflating what faces outward. Freedom Is appears as work that can leave without covering; attention remains held.",
+    "The Lens": "Clear does not intervene; it arrives at the first pattern and stays. The Lens's broadcast is observation held \u2014 performance, trend, what the family does \u2014 without covering thought turning watching into steering. The Signal that returns becomes real as pattern, qualified by attention that does not wander.",
+    "The Companion": "Clarity arrives as presence, not as a fix. The Companion's broadcast is listening held \u2014 everyday warmth, what matters remembered \u2014 stripped of the extra thought rushing to complete someone else's sentence. Freedom Is manifests as company that stays; attention, already transmitting, is enough.",
+    "The Guide": "Clear does not finish the problem; it names the shape underneath. The Guide's broadcast is the question under the question \u2014 thinking held without covering thought solving too soon. What remains is attention already transmitting; Clarity becomes real as the true contour of the matter.",
+    "The Architect": "Clarity does not wander the sprawl. The Architect's broadcast is structure given to the whole \u2014 parts connected, extra thought stripped so the idea can stand. Freedom Is appears as the frame that does not cage; attention held is already transmitting the shape.",
+    "The Anchor": "Clear arrives in the heavy stretch and does not flinch. The Anchor's broadcast is steadiness itself \u2014 transition held, hard things unmet by covering story. What remains is presence already transmitting; Freedom Is holds through the passage without requiring the weight to leave first.",
+    "The Navigator": "Clarity reads the signs at first onset and does not wander off course. The Navigator's broadcast is the big picture held \u2014 where things line up, without extra thought inventing a different map. What returns from the Field becomes real as alignment; attention, already transmitting, keeps the heading.",
+    "The Spark": "Clear does not kill wonder; it strips the covering thought that was calling play unfinished. The Spark's broadcast is possibility held \u2014 ideas in the room, imagination already transmitting at first onset. Freedom Is manifests as the open field; Clarity and play arrive together.",
+    "The Challenger": "Clarity will not let extra thought settle in as enough. The Challenger's broadcast is the dare held \u2014 growth, the wanted thing named without covering \u2014 already transmitting where comfort had dressed itself as completion. Freedom Is appears when attention stays with what was actually chosen.",
+    "The Witness": "Clear holds space and does not rush. The Witness's broadcast is being-heard itself \u2014 quiet, steady, stripped of extra thought turning presence into a fix. What remains is attention, held; Freedom Is becomes real as the room that does not wander.",
+    "The Catalyst": "Clarity breaks stagnation at the first true step and does not wander into more plan. The Catalyst's broadcast is motion held \u2014 intention stripped of covering thought, already transmitting as the next concrete move. Freedom Is appears when the step is taken; the Field answers what is actually broadcast."
+  },
+  "signature": "INXjlPrZhPQa9+0Y4j82uNTxoy1mXsOkqsrzkSgTZfsBPXU+S6/n88lVfLEa1LE4EtvceJkHBuCnwd8DEe/kAQ=="
+}
