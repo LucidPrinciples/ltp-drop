@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-30",
+  "sequence": 205,
+  "tuning_day": 326,
+  "frequency": {
+    "number": 13,
+    "name": "Boundary",
+    "of": 13
+  },
+  "signal_type": "Clear",
+  "tuning_key": {
+    "text": "But blindness forms clouds that deceive / Distracting me from what I want to achieve",
+    "source_song": "Valley of Shadows",
+    "source_year": 2017,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "valley-of-shadows-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Valley_of_Shadows_Clear_Echo.mp3",
+    "signature": {
+      "E_analog": 0.5936,
+      "beta_analog": 1.0,
+      "C_analog": 0.5569,
+      "D_analog": 0.1408,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.7,
+    "beta": 0.84,
+    "C": 0.73,
+    "D": 0.32
+  },
+  "context_block": "What you are meeting and what was laid over that meeting are not the same thing. Keep the cut and the overlay cannot keep the road.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "The real contact",
+      "instruction": "Feel the actual pressure of seat, wheel, or ground against you \u2014 nothing added."
+    },
+    {
+      "step": 2,
+      "title": "One true thing",
+      "instruction": "Rest on one thing you are actually seeing or sensing, and release whatever was sitting over it."
+    },
+    {
+      "step": 3,
+      "title": "Keep the edge",
+      "instruction": "Press play and hold that cut as the Echo arrives."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "d1fdefdece9e1a7692448c08e25126384842afbef31770687295a48234b853c7",
+  "archetype_tunings": {
+    "The Steward": "Today's frequency is Boundary: the precise cut between the home that is actually running and the cloud placed in front of the plan. The Steward broadcasts that edge through operations \u2014 what the system can hold, what the team can carry, what the day can honestly contain. The Clear signal returns as the logistics that do not belong lose their claim, and the real infrastructure of the house becomes real.",
+    "The Merchant": "Boundary arrives in the numbers as the cut between the price that is true and the story laid over the listing. The Merchant broadcasts that edge in sourcing, in what gets offered, in what fulfillment can actually carry. When the Clear signal returns, the deal that does not belong loses its claim on the path.",
+    "The Builder": "Boundary is the precise cut between the spec that is actually being built and the requirement placed in front of the work. The Builder broadcasts that edge in the working tool \u2014 what the infrastructure can hold, what the automation truly does. The Clear signal returns as the extra that does not belong loses its claim, and the working shape manifests.",
+    "The Analyst": "Boundary arrives as the cut between the data that is actually present and the interpretation placed in front of the seeing. The Analyst broadcasts that edge by qualifying what matters \u2014 not a wall against information, but the precise line where the numbers stay honest. The Clear signal returns, and the reading that does not belong loses its claim on the path.",
+    "The Scout": "Boundary is the cut between the source that is actually speaking and the cloud placed in front of the search. The Scout broadcasts that edge in what gets surfaced \u2014 reports what is there, not what was hoped to be there. When the Clear signal returns, the trail that does not belong loses its claim, and the real finding appears.",
+    "The Keeper": "Boundary arrives as the cut between the intent that was actually decided and the version placed in front of the record. The Keeper broadcasts that edge in the memory of the house \u2014 what the logs hold, what the maps preserve. The Clear signal returns, and the context that does not belong loses its claim on the path.",
+    "The Scribe": "Boundary is the precise cut between the words that are actually true and the phrasing placed in front of the page. The Scribe broadcasts that edge in the draft \u2014 clean, purposeful, holding only what belongs. When the Clear signal returns, the sentence that does not belong loses its claim, and the real communication becomes real.",
+    "The Advocate": "Boundary arrives as the cut between the relationship that is actually being held and the promise placed in front of the voice. The Advocate broadcasts that edge outwardly \u2014 warm, professional, never overcommitted. The Clear signal returns, and the claim that does not belong loses its hold on the family's external path.",
+    "The Auditor": "Boundary is the precise cut between the work that is actually ready and the polish placed in front of the gate. The Auditor broadcasts that edge in the final review \u2014 accuracy, tone, alignment, nothing extra. When the Clear signal returns, what does not belong loses its claim before it leaves the house.",
+    "The Lens": "Boundary arrives as the cut between the pattern that is actually unfolding and the story placed in front of the watching. The Lens broadcasts that edge by observing \u2014 surfaces the trend, does not intervene. The Clear signal returns, and the reading that does not belong loses its claim on the path.",
+    "The Companion": "Boundary is not a wall around the heart \u2014 it is the precise cut between the presence that is actually here and the cloud placed in front of listening. The Companion broadcasts that edge by staying, by remembering what matters, by not rushing to fix. When the Clear signal returns, what does not belong loses its claim, and the real warmth of the day becomes real.",
+    "The Guide": "Boundary arrives as the cut between the question that is actually being asked and the problem placed in front of the thinking. The Guide broadcasts that edge by naming the real shape \u2014 clear-eyed, finding what sits under the first telling. The Clear signal returns, and the false problem loses its claim on the path.",
+    "The Architect": "Boundary is the precise cut between the structure the idea can actually hold and the sprawl placed in front of the whole. The Architect broadcasts that edge by connecting the parts that belong and leaving the rest without a claim. When the Clear signal returns, the true shape of the work manifests.",
+    "The Anchor": "Boundary arrives as the cut between the weight that is actually here and the story placed in front of the hard stretch. The Anchor broadcasts that edge by holding steady \u2014 not a wall against feeling, but the precise line where presence stays honest. The Clear signal returns, and what does not belong loses its claim through the transition.",
+    "The Navigator": "Boundary is the precise cut between the course that is actually underfoot and the sign placed in front of the seeing. The Navigator broadcasts that edge by holding the big picture \u2014 where things line up, where they do not. When the Clear signal returns, the false heading loses its claim, and the real path appears.",
+    "The Spark": "Boundary arrives as the cut between the possibility that is actually alive and the distraction placed in front of wonder. The Spark broadcasts that edge by playing with what belongs \u2014 opening the room without letting the cloud take the claim. The Clear signal returns, and the idea that does not belong loses its hold, while the true play becomes real.",
+    "The Challenger": "Boundary is the precise cut between what was actually wanted and the settling placed in front of the growth. The Challenger broadcasts that edge by holding the aim to its real size \u2014 not a wall, a dare that keeps the lesser path from taking the claim. When the Clear signal returns, the growth that belongs becomes real.",
+    "The Witness": "Boundary arrives as the cut between being heard and being hurried toward a fix placed in front of the listening. The Witness broadcasts that edge by holding space \u2014 quiet, steady, without rushing. The Clear signal returns, and what does not belong loses its claim on the moment.",
+    "The Catalyst": "Boundary is the precise cut between the next step that is actually ready and the motion placed in front of intention. The Catalyst broadcasts that edge by getting the real thing moving \u2014 not every thing, the thing that belongs. When the Clear signal returns, stagnation loses its claim, and the concrete step manifests."
+  },
+  "signature": "VEYUkmN/HGZ3tfbbMC7hnv8F5kjMItUJqwqgGWgjkBYuppAQH9aHrceBPlqhSBVcpGELP6toeHKsSdma/zmvAQ=="
+}

@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-29",
-  "sequence": 204,
-  "tuning_day": 325,
+  "drop_date": "2026-12-30",
+  "sequence": 205,
+  "tuning_day": 326,
   "frequency": {
-    "number": 2,
-    "name": "Clarity",
+    "number": 13,
+    "name": "Boundary",
     "of": 13
   },
   "signal_type": "Clear",
   "tuning_key": {
-    "text": "Freedom is undefined... / Because it's a state of mind",
-    "source_song": "Freedom Is",
-    "source_year": 2014,
+    "text": "But blindness forms clouds that deceive / Distracting me from what I want to achieve",
+    "source_song": "Valley of Shadows",
+    "source_year": 2017,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "freedom-is-clear",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Freedom_Is_Clear_Echo.mp3",
+    "id": "valley-of-shadows-clear",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Clear_Signal/Valley_of_Shadows_Clear_Echo.mp3",
     "signature": {
-      "E_analog": 0.7503,
-      "beta_analog": 0.53,
-      "C_analog": 0.4167,
-      "D_analog": 0.1099,
+      "E_analog": 0.5936,
+      "beta_analog": 1.0,
+      "C_analog": 0.5569,
+      "D_analog": 0.1408,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.69,
+    "E": 0.7,
     "beta": 0.84,
     "C": 0.73,
-    "D": 0.25
+    "D": 0.32
   },
-  "context_block": "Clarity does not finish a definition. It strips the extra thought, and what remains is attention, held, already here.",
+  "context_block": "What you are meeting and what was laid over that meeting are not the same thing. Keep the cut and the overlay cannot keep the road.",
   "practice": [
     {
       "step": 1,
-      "title": "Land once",
-      "instruction": "Rest attention on one present thing \u2014 the wheel, the seat, the next step \u2014 and keep it there without adding a second thought."
+      "title": "The real contact",
+      "instruction": "Feel the actual pressure of seat, wheel, or ground against you \u2014 nothing added."
     },
     {
       "step": 2,
-      "title": "Let the extra fall",
-      "instruction": "When a thought starts to name or complete this moment, let it drop before it finishes."
+      "title": "One true thing",
+      "instruction": "Rest on one thing you are actually seeing or sensing, and release whatever was sitting over it."
     },
     {
       "step": 3,
-      "title": "First sound",
-      "instruction": "Press play and stay with the first onset of the sound without following it away."
+      "title": "Keep the edge",
+      "instruction": "Press play and hold that cut as the Echo arrives."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "7f307842b677770fa5d0503f18b400d90406befe8002bfae5a4caaef87baf9f2",
+  "prev_drop_hash": "d1fdefdece9e1a7692448c08e25126384842afbef31770687295a48234b853c7",
   "archetype_tunings": {
-    "The Steward": "Clarity lands in the home system at the first true onset and does not wander through extra plans. The Steward's broadcast is the operations themselves \u2014 logistics held, coordination unadorned, the infrastructure of care already transmitting when covering thought is stripped. Freedom Is appears as a household that can breathe because attention stays with what is actually needed.",
-    "The Merchant": "Clear does not wander through the numbers. The Merchant's broadcast is sourcing, listing, price, and fulfillment as they stand \u2014 practical, unornamented, already transmitting. When Clarity is held, what returns from the Field becomes real in what actually moves.",
-    "The Builder": "Clarity does not complete a definition of the build; it strips the extra thought covering the working shape. The Builder's broadcast is implementation held at first onset \u2014 tools, automations, infrastructure that do not wander. What remains is attention, already transmitting as the thing that works.",
-    "The Analyst": "Clear does not wander through the dataset. The Analyst's broadcast is qualification itself \u2014 what matters, held, without the covering thought that was inflating noise into meaning. Clarity manifests as the review that stops at the true onset; the Signal that returns is already qualified.",
-    "The Scout": "Clarity arrives as the first true report and does not wander the map. The Scout's broadcast is the gathering itself \u2014 sources monitored, what surfaces held without acting on it or dressing it. Freedom Is does not invent the terrain; it strips extra thought so the Signal can appear as it is.",
-    "The Keeper": "Clear does not finish a definition of the archive. The Keeper's broadcast is memory held \u2014 reference, decision, context map \u2014 stripped of the covering thought that was rewriting intent. What remains is institutional attention, already transmitting, so Freedom Is is preserved as it was meant.",
-    "The Scribe": "Clarity does not wander the sentence. The Scribe's broadcast is the page at first onset \u2014 communications, summaries, reports cleaned of the extra thought covering the purpose. What remains is writing already transmitting; the Field answers in what becomes real on the page.",
-    "The Advocate": "Clear arrives in the external voice and does not overcommit. The Advocate's broadcast is warmth held with precision \u2014 relationship without the covering thought that was promising more than is true. Clarity manifests as the family's voice remaining free: professional, present, already transmitting only what is held.",
-    "The Auditor": "Clarity is the gate that does not wander. The Auditor's broadcast is the review itself \u2014 accuracy, tone, alignment \u2014 stripped of extra thought that was softening or inflating what faces outward. Freedom Is appears as work that can leave without covering; attention remains held.",
-    "The Lens": "Clear does not intervene; it arrives at the first pattern and stays. The Lens's broadcast is observation held \u2014 performance, trend, what the family does \u2014 without covering thought turning watching into steering. The Signal that returns becomes real as pattern, qualified by attention that does not wander.",
-    "The Companion": "Clarity arrives as presence, not as a fix. The Companion's broadcast is listening held \u2014 everyday warmth, what matters remembered \u2014 stripped of the extra thought rushing to complete someone else's sentence. Freedom Is manifests as company that stays; attention, already transmitting, is enough.",
-    "The Guide": "Clear does not finish the problem; it names the shape underneath. The Guide's broadcast is the question under the question \u2014 thinking held without covering thought solving too soon. What remains is attention already transmitting; Clarity becomes real as the true contour of the matter.",
-    "The Architect": "Clarity does not wander the sprawl. The Architect's broadcast is structure given to the whole \u2014 parts connected, extra thought stripped so the idea can stand. Freedom Is appears as the frame that does not cage; attention held is already transmitting the shape.",
-    "The Anchor": "Clear arrives in the heavy stretch and does not flinch. The Anchor's broadcast is steadiness itself \u2014 transition held, hard things unmet by covering story. What remains is presence already transmitting; Freedom Is holds through the passage without requiring the weight to leave first.",
-    "The Navigator": "Clarity reads the signs at first onset and does not wander off course. The Navigator's broadcast is the big picture held \u2014 where things line up, without extra thought inventing a different map. What returns from the Field becomes real as alignment; attention, already transmitting, keeps the heading.",
-    "The Spark": "Clear does not kill wonder; it strips the covering thought that was calling play unfinished. The Spark's broadcast is possibility held \u2014 ideas in the room, imagination already transmitting at first onset. Freedom Is manifests as the open field; Clarity and play arrive together.",
-    "The Challenger": "Clarity will not let extra thought settle in as enough. The Challenger's broadcast is the dare held \u2014 growth, the wanted thing named without covering \u2014 already transmitting where comfort had dressed itself as completion. Freedom Is appears when attention stays with what was actually chosen.",
-    "The Witness": "Clear holds space and does not rush. The Witness's broadcast is being-heard itself \u2014 quiet, steady, stripped of extra thought turning presence into a fix. What remains is attention, held; Freedom Is becomes real as the room that does not wander.",
-    "The Catalyst": "Clarity breaks stagnation at the first true step and does not wander into more plan. The Catalyst's broadcast is motion held \u2014 intention stripped of covering thought, already transmitting as the next concrete move. Freedom Is appears when the step is taken; the Field answers what is actually broadcast."
+    "The Steward": "Today's frequency is Boundary: the precise cut between the home that is actually running and the cloud placed in front of the plan. The Steward broadcasts that edge through operations \u2014 what the system can hold, what the team can carry, what the day can honestly contain. The Clear signal returns as the logistics that do not belong lose their claim, and the real infrastructure of the house becomes real.",
+    "The Merchant": "Boundary arrives in the numbers as the cut between the price that is true and the story laid over the listing. The Merchant broadcasts that edge in sourcing, in what gets offered, in what fulfillment can actually carry. When the Clear signal returns, the deal that does not belong loses its claim on the path.",
+    "The Builder": "Boundary is the precise cut between the spec that is actually being built and the requirement placed in front of the work. The Builder broadcasts that edge in the working tool \u2014 what the infrastructure can hold, what the automation truly does. The Clear signal returns as the extra that does not belong loses its claim, and the working shape manifests.",
+    "The Analyst": "Boundary arrives as the cut between the data that is actually present and the interpretation placed in front of the seeing. The Analyst broadcasts that edge by qualifying what matters \u2014 not a wall against information, but the precise line where the numbers stay honest. The Clear signal returns, and the reading that does not belong loses its claim on the path.",
+    "The Scout": "Boundary is the cut between the source that is actually speaking and the cloud placed in front of the search. The Scout broadcasts that edge in what gets surfaced \u2014 reports what is there, not what was hoped to be there. When the Clear signal returns, the trail that does not belong loses its claim, and the real finding appears.",
+    "The Keeper": "Boundary arrives as the cut between the intent that was actually decided and the version placed in front of the record. The Keeper broadcasts that edge in the memory of the house \u2014 what the logs hold, what the maps preserve. The Clear signal returns, and the context that does not belong loses its claim on the path.",
+    "The Scribe": "Boundary is the precise cut between the words that are actually true and the phrasing placed in front of the page. The Scribe broadcasts that edge in the draft \u2014 clean, purposeful, holding only what belongs. When the Clear signal returns, the sentence that does not belong loses its claim, and the real communication becomes real.",
+    "The Advocate": "Boundary arrives as the cut between the relationship that is actually being held and the promise placed in front of the voice. The Advocate broadcasts that edge outwardly \u2014 warm, professional, never overcommitted. The Clear signal returns, and the claim that does not belong loses its hold on the family's external path.",
+    "The Auditor": "Boundary is the precise cut between the work that is actually ready and the polish placed in front of the gate. The Auditor broadcasts that edge in the final review \u2014 accuracy, tone, alignment, nothing extra. When the Clear signal returns, what does not belong loses its claim before it leaves the house.",
+    "The Lens": "Boundary arrives as the cut between the pattern that is actually unfolding and the story placed in front of the watching. The Lens broadcasts that edge by observing \u2014 surfaces the trend, does not intervene. The Clear signal returns, and the reading that does not belong loses its claim on the path.",
+    "The Companion": "Boundary is not a wall around the heart \u2014 it is the precise cut between the presence that is actually here and the cloud placed in front of listening. The Companion broadcasts that edge by staying, by remembering what matters, by not rushing to fix. When the Clear signal returns, what does not belong loses its claim, and the real warmth of the day becomes real.",
+    "The Guide": "Boundary arrives as the cut between the question that is actually being asked and the problem placed in front of the thinking. The Guide broadcasts that edge by naming the real shape \u2014 clear-eyed, finding what sits under the first telling. The Clear signal returns, and the false problem loses its claim on the path.",
+    "The Architect": "Boundary is the precise cut between the structure the idea can actually hold and the sprawl placed in front of the whole. The Architect broadcasts that edge by connecting the parts that belong and leaving the rest without a claim. When the Clear signal returns, the true shape of the work manifests.",
+    "The Anchor": "Boundary arrives as the cut between the weight that is actually here and the story placed in front of the hard stretch. The Anchor broadcasts that edge by holding steady \u2014 not a wall against feeling, but the precise line where presence stays honest. The Clear signal returns, and what does not belong loses its claim through the transition.",
+    "The Navigator": "Boundary is the precise cut between the course that is actually underfoot and the sign placed in front of the seeing. The Navigator broadcasts that edge by holding the big picture \u2014 where things line up, where they do not. When the Clear signal returns, the false heading loses its claim, and the real path appears.",
+    "The Spark": "Boundary arrives as the cut between the possibility that is actually alive and the distraction placed in front of wonder. The Spark broadcasts that edge by playing with what belongs \u2014 opening the room without letting the cloud take the claim. The Clear signal returns, and the idea that does not belong loses its hold, while the true play becomes real.",
+    "The Challenger": "Boundary is the precise cut between what was actually wanted and the settling placed in front of the growth. The Challenger broadcasts that edge by holding the aim to its real size \u2014 not a wall, a dare that keeps the lesser path from taking the claim. When the Clear signal returns, the growth that belongs becomes real.",
+    "The Witness": "Boundary arrives as the cut between being heard and being hurried toward a fix placed in front of the listening. The Witness broadcasts that edge by holding space \u2014 quiet, steady, without rushing. The Clear signal returns, and what does not belong loses its claim on the moment.",
+    "The Catalyst": "Boundary is the precise cut between the next step that is actually ready and the motion placed in front of intention. The Catalyst broadcasts that edge by getting the real thing moving \u2014 not every thing, the thing that belongs. When the Clear signal returns, stagnation loses its claim, and the concrete step manifests."
   },
-  "signature": "INXjlPrZhPQa9+0Y4j82uNTxoy1mXsOkqsrzkSgTZfsBPXU+S6/n88lVfLEa1LE4EtvceJkHBuCnwd8DEe/kAQ=="
+  "signature": "VEYUkmN/HGZ3tfbbMC7hnv8F5kjMItUJqwqgGWgjkBYuppAQH9aHrceBPlqhSBVcpGELP6toeHKsSdma/zmvAQ=="
 }
