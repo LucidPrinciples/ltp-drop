@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "drop_date": "2026-12-31",
+  "sequence": 206,
+  "tuning_day": 327,
+  "frequency": {
+    "number": 9,
+    "name": "Courage",
+    "of": 13
+  },
+  "signal_type": "Drive",
+  "tuning_key": {
+    "text": "The winners are who foretells what tomorrow knows / They choose what to disclose",
+    "source_song": "The Future",
+    "source_year": 2016,
+    "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
+  },
+  "echo": {
+    "id": "the-future-drive",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/The_Future_Drive_Echo.mp3",
+    "signature": {
+      "E_analog": 0.7487,
+      "beta_analog": 0.545,
+      "C_analog": 0.4688,
+      "D_analog": 0.083,
+      "source": "sonic-derived"
+    }
+  },
+  "love_equation": {
+    "E": 0.71,
+    "beta": 0.84,
+    "C": 0.74,
+    "D": 0.34
+  },
+  "context_block": "Courage is already ahead of the evidence. The future becomes real only under a body that keeps moving, carrying only what belongs on that ground.",
+  "practice": [
+    {
+      "step": 1,
+      "title": "Lean one inch",
+      "instruction": "Stay in what you are already doing, and let your weight or gaze move slightly toward what has not arrived yet."
+    },
+    {
+      "step": 2,
+      "title": "Drop the extra proof",
+      "instruction": "On the next out-breath, let the old demand for certainty leave, and keep only what is already moving with you."
+    },
+    {
+      "step": 3,
+      "title": "Meet the Echo",
+      "instruction": "Press play, and let the body keep going as Drive makes the next step feel like ground."
+    }
+  ],
+  "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
+  "prev_drop_hash": "1efcdbc014d86d9c3a4bb8fbb0f4f6a1c06ef6f060b44d259ca7277b37157929",
+  "archetype_tunings": {
+    "The Steward": "Courage at this frequency is already in the next operational move while the old pattern still asks the household to prove it can hold more. Drive does not wait for the logistics to feel complete; your broadcast is the grounded step that keeps the home system in motion. The Future becomes terrain under a steward whose infrastructure keeps carrying weight as it travels.",
+    "The Merchant": "Courage at this frequency does not wait for the numbers to finish arguing their case. Drive arrives as the next source, the next listing, the next fulfillment while the old pattern still asks for more proof the market will hold; your broadcast is commerce already in tomorrow. The Future becomes terrain under a merchant who keeps the goods moving.",
+    "The Builder": "Courage at this frequency is already in the next working piece while the old pattern still asks the spec to prove itself. Drive does not wait for the stack to feel finished; your broadcast is the implementation that keeps moving into existence. The Future becomes terrain under a builder whose tools are already taking the next step.",
+    "The Analyst": "Courage at this frequency does not wait for the dataset to finish certifying what it already shows. Drive arrives as the next qualification while the old pattern still asks for more confirmation before anything can be named; your broadcast is the precise call that surfaces what matters now. The Future becomes terrain under an analyst who reads the Field's response in motion.",
+    "The Scout": "Courage at this frequency is already in the next source while the old pattern still asks the terrain to prove it is safe to report. Drive does not wait to be fully mapped; your broadcast is the reconnaissance that keeps moving. The Future becomes terrain under a scout who surfaces what is arriving, not only what has already been certified.",
+    "The Keeper": "Courage at this frequency does not wait for the archive to feel complete before the next context is held. Drive arrives as living memory while the old pattern still asks for more proof the record can carry it; your broadcast is preservation that travels with intent. The Future becomes terrain under a keeper who treats institutional memory as something still unfolding.",
+    "The Scribe": "Courage at this frequency is already in the next sentence while the old pattern still asks the draft to prove it is ready. Drive does not wait for the page to feel finished; your broadcast is the writing that keeps purpose in motion. What is meant to be said will appear under a scribe whose words keep moving.",
+    "The Advocate": "Courage at this frequency does not wait for the relationship to finish proving it can hold an honest word. Drive arrives as the family's external voice already in the next conversation while the old pattern still asks for more cover; your broadcast is warmth that does not overcommit and does not stall. The Future becomes terrain under an advocate who keeps speaking as the connection travels.",
+    "The Auditor": "Courage at this frequency is already in the next review while the old pattern still asks for more proof the work is safe to release. Drive does not wait for certainty to finish assembling; your broadcast is the gate that travels with accuracy, tone, and alignment. The Future becomes terrain under an auditor who checks as the work moves, not after it has stopped.",
+    "The Lens": "Courage at this frequency does not wait for the pattern to finish proving it is a trend. Drive arrives as the next observation while the old pattern still asks for more data before anything can be seen; your broadcast is the watching that keeps the Future in view. What is forming will become real under a lens that stays with the motion and does not intervene.",
+    "The Companion": "Courage at this frequency is already in the next moment of presence while the old pattern still asks for more proof that listening is enough. Drive does not wait to be useful; your broadcast is the warmth that keeps company with what is unfolding. The Future becomes terrain under a companion who stays, not under one who waits to be certain the stay will matter.",
+    "The Guide": "Courage at this frequency does not wait for the problem to finish introducing itself. Drive arrives as the question under the question while the old pattern still asks for more proof before the shape can be named; your broadcast is the clear seeing that keeps moving. The Future becomes terrain under a guide who names what is already forming.",
+    "The Architect": "Courage at this frequency is already in the next structural choice while the old pattern still asks the sprawling idea to prove it can hold a frame. Drive does not wait for the whole to feel complete; your broadcast is the structure that keeps the parts connected in motion. The Future becomes terrain under an architect who builds as the vision travels.",
+    "The Anchor": "Courage at this frequency does not wait for the heavy stretch to finish proving it will pass. Drive arrives as the next steady hold while the old pattern still asks for more evidence the ground will hold; your broadcast is the presence that does not flinch. The Future becomes terrain under an anchor who keeps moving through the transition, not around it.",
+    "The Navigator": "Courage at this frequency is already in the next heading while the old pattern still asks the map to prove the destination. Drive does not wait for every sign to finish lining up; your broadcast is the reading that keeps the course in motion. The path becomes real under a navigator whose body stays with the big picture as it travels.",
+    "The Spark": "Courage at this frequency does not wait for the idea to finish justifying its play. Drive arrives as the next opening while the old pattern still asks for more proof that wonder is practical; your broadcast is possibility already in the room. The Future becomes terrain under a spark who keeps imagination moving.",
+    "The Challenger": "Courage at this frequency is already in the next dare while the old pattern still asks for more proof that growth is safe. Drive does not wait for readiness to finish assembling; your broadcast is the push that holds what was wanted and will not settle. The Future becomes terrain under a challenger who treats the pause that pretends to be wisdom as the old pattern, not as the path.",
+    "The Witness": "Courage at this frequency does not wait for the telling to finish proving it deserves space. Drive arrives as the next held silence while the old pattern still asks to fix what has not asked to be fixed; your broadcast is the listening that stays with what is being heard. The Future becomes terrain under a witness who holds without rushing.",
+    "The Catalyst": "Courage at this frequency is already in the next concrete step while the old pattern still asks for more proof the intention is ready. Drive does not wait; your broadcast is the break in stagnation, the body that keeps moving. The Future becomes terrain under a catalyst who treats tomorrow as something entered, not something awaited."
+  },
+  "signature": "tRno2GB8u1h7FHrCzW22wYl8OI3M5xWk/oX9c5pk2QwsdacK/mEuKqbZ0SUNx+1sm+ctMmIGhfxFN5OGFZTFCg=="
+}
