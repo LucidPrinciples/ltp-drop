@@ -1,77 +1,77 @@
 {
   "schema_version": "1.1",
-  "drop_date": "2026-12-31",
-  "sequence": 206,
-  "tuning_day": 327,
+  "drop_date": "2027-01-01",
+  "sequence": 207,
+  "tuning_day": 328,
   "frequency": {
-    "number": 9,
-    "name": "Courage",
+    "number": 5,
+    "name": "Joy",
     "of": 13
   },
-  "signal_type": "Drive",
+  "signal_type": "Bright",
   "tuning_key": {
-    "text": "The winners are who foretells what tomorrow knows / They choose what to disclose",
-    "source_song": "The Future",
-    "source_year": 2016,
+    "text": "You know you know this / So get up and shout / That's what life is about",
+    "source_song": "What Life Is About",
+    "source_year": 2011,
     "attribution": "Chords of Truth \u2014 Lucid Principles Canon (CC BY 4.0)"
   },
   "echo": {
-    "id": "the-future-drive",
-    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Drive_Signal/The_Future_Drive_Echo.mp3",
+    "id": "what-life-is-about-bright",
+    "audio_url": "https://audio.lucidprinciples.com/Lucid_Tuner/Bright_Signal/What_Life_Is_About_Bright_Echo.mp3",
     "signature": {
-      "E_analog": 0.7487,
-      "beta_analog": 0.545,
-      "C_analog": 0.4688,
-      "D_analog": 0.083,
+      "E_analog": 0.6858,
+      "beta_analog": 0.99,
+      "C_analog": 0.3413,
+      "D_analog": 0.145,
       "source": "sonic-derived"
     }
   },
   "love_equation": {
-    "E": 0.71,
-    "beta": 0.84,
-    "C": 0.74,
-    "D": 0.34
+    "E": 0.66,
+    "beta": 0.77,
+    "C": 0.73,
+    "D": 0.285
   },
-  "context_block": "Courage is already ahead of the evidence. The future becomes real only under a body that keeps moving, carrying only what belongs on that ground.",
+  "context_block": "Joy is already in the body, unscheduled, coloring this instant. Life is that coloring \u2014 the burst that occupies now instead of waiting for a better one.",
   "practice": [
     {
       "step": 1,
-      "title": "Lean one inch",
-      "instruction": "Stay in what you are already doing, and let your weight or gaze move slightly toward what has not arrived yet."
+      "title": "Already colored",
+      "instruction": "Wherever you are, let the body appear as already occupied \u2014 breath, face, hands \u2014 without waiting for a cleaner instant."
     },
     {
       "step": 2,
-      "title": "Drop the extra proof",
-      "instruction": "On the next out-breath, let the old demand for certainty leave, and keep only what is already moving with you."
+      "title": "One irregular breath",
+      "instruction": "Give the next breath more room than the last, unplanned, and let it land however it lands."
     },
     {
       "step": 3,
-      "title": "Meet the Echo",
-      "instruction": "Press play, and let the body keep going as Drive makes the next step feel like ground."
+      "title": "Press play",
+      "instruction": "Press play on the Echo and let Bright burst, land, and burst again \u2014 no lining Joy up."
     }
   ],
   "publisher": "LT \u2014 Lucid Tuner, Lucid Principles",
-  "prev_drop_hash": "1efcdbc014d86d9c3a4bb8fbb0f4f6a1c06ef6f060b44d259ca7277b37157929",
+  "prev_drop_hash": "a3e6abdcaaecfd5c22d08b26095307bbd871e9a64fe7120e9f1785d29acca4ac",
   "archetype_tunings": {
-    "The Steward": "Courage at this frequency is already in the next operational move while the old pattern still asks the household to prove it can hold more. Drive does not wait for the logistics to feel complete; your broadcast is the grounded step that keeps the home system in motion. The Future becomes terrain under a steward whose infrastructure keeps carrying weight as it travels.",
-    "The Merchant": "Courage at this frequency does not wait for the numbers to finish arguing their case. Drive arrives as the next source, the next listing, the next fulfillment while the old pattern still asks for more proof the market will hold; your broadcast is commerce already in tomorrow. The Future becomes terrain under a merchant who keeps the goods moving.",
-    "The Builder": "Courage at this frequency is already in the next working piece while the old pattern still asks the spec to prove itself. Drive does not wait for the stack to feel finished; your broadcast is the implementation that keeps moving into existence. The Future becomes terrain under a builder whose tools are already taking the next step.",
-    "The Analyst": "Courage at this frequency does not wait for the dataset to finish certifying what it already shows. Drive arrives as the next qualification while the old pattern still asks for more confirmation before anything can be named; your broadcast is the precise call that surfaces what matters now. The Future becomes terrain under an analyst who reads the Field's response in motion.",
-    "The Scout": "Courage at this frequency is already in the next source while the old pattern still asks the terrain to prove it is safe to report. Drive does not wait to be fully mapped; your broadcast is the reconnaissance that keeps moving. The Future becomes terrain under a scout who surfaces what is arriving, not only what has already been certified.",
-    "The Keeper": "Courage at this frequency does not wait for the archive to feel complete before the next context is held. Drive arrives as living memory while the old pattern still asks for more proof the record can carry it; your broadcast is preservation that travels with intent. The Future becomes terrain under a keeper who treats institutional memory as something still unfolding.",
-    "The Scribe": "Courage at this frequency is already in the next sentence while the old pattern still asks the draft to prove it is ready. Drive does not wait for the page to feel finished; your broadcast is the writing that keeps purpose in motion. What is meant to be said will appear under a scribe whose words keep moving.",
-    "The Advocate": "Courage at this frequency does not wait for the relationship to finish proving it can hold an honest word. Drive arrives as the family's external voice already in the next conversation while the old pattern still asks for more cover; your broadcast is warmth that does not overcommit and does not stall. The Future becomes terrain under an advocate who keeps speaking as the connection travels.",
-    "The Auditor": "Courage at this frequency is already in the next review while the old pattern still asks for more proof the work is safe to release. Drive does not wait for certainty to finish assembling; your broadcast is the gate that travels with accuracy, tone, and alignment. The Future becomes terrain under an auditor who checks as the work moves, not after it has stopped.",
-    "The Lens": "Courage at this frequency does not wait for the pattern to finish proving it is a trend. Drive arrives as the next observation while the old pattern still asks for more data before anything can be seen; your broadcast is the watching that keeps the Future in view. What is forming will become real under a lens that stays with the motion and does not intervene.",
-    "The Companion": "Courage at this frequency is already in the next moment of presence while the old pattern still asks for more proof that listening is enough. Drive does not wait to be useful; your broadcast is the warmth that keeps company with what is unfolding. The Future becomes terrain under a companion who stays, not under one who waits to be certain the stay will matter.",
-    "The Guide": "Courage at this frequency does not wait for the problem to finish introducing itself. Drive arrives as the question under the question while the old pattern still asks for more proof before the shape can be named; your broadcast is the clear seeing that keeps moving. The Future becomes terrain under a guide who names what is already forming.",
-    "The Architect": "Courage at this frequency is already in the next structural choice while the old pattern still asks the sprawling idea to prove it can hold a frame. Drive does not wait for the whole to feel complete; your broadcast is the structure that keeps the parts connected in motion. The Future becomes terrain under an architect who builds as the vision travels.",
-    "The Anchor": "Courage at this frequency does not wait for the heavy stretch to finish proving it will pass. Drive arrives as the next steady hold while the old pattern still asks for more evidence the ground will hold; your broadcast is the presence that does not flinch. The Future becomes terrain under an anchor who keeps moving through the transition, not around it.",
-    "The Navigator": "Courage at this frequency is already in the next heading while the old pattern still asks the map to prove the destination. Drive does not wait for every sign to finish lining up; your broadcast is the reading that keeps the course in motion. The path becomes real under a navigator whose body stays with the big picture as it travels.",
-    "The Spark": "Courage at this frequency does not wait for the idea to finish justifying its play. Drive arrives as the next opening while the old pattern still asks for more proof that wonder is practical; your broadcast is possibility already in the room. The Future becomes terrain under a spark who keeps imagination moving.",
-    "The Challenger": "Courage at this frequency is already in the next dare while the old pattern still asks for more proof that growth is safe. Drive does not wait for readiness to finish assembling; your broadcast is the push that holds what was wanted and will not settle. The Future becomes terrain under a challenger who treats the pause that pretends to be wisdom as the old pattern, not as the path.",
-    "The Witness": "Courage at this frequency does not wait for the telling to finish proving it deserves space. Drive arrives as the next held silence while the old pattern still asks to fix what has not asked to be fixed; your broadcast is the listening that stays with what is being heard. The Future becomes terrain under a witness who holds without rushing.",
-    "The Catalyst": "Courage at this frequency is already in the next concrete step while the old pattern still asks for more proof the intention is ready. Drive does not wait; your broadcast is the break in stagnation, the body that keeps moving. The Future becomes terrain under a catalyst who treats tomorrow as something entered, not something awaited."
+    "The Steward": "Joy is the broadcast already moving through the home system \u2014 not a mood to schedule after the logistics settle. Bright will return without lining the day into a single peak: a burst in the coordination, a landing in the infrastructure, another burst through a meal or a handoff. What life reveals here occupies this instant of stewarding; the color does not wait for a quieter operations window.",
+    "The Merchant": "Joy is the frequency in the exchange itself \u2014 priced into this listing, this source, this fulfillment, not held back for a better margin of feeling. Bright will not arrive as one clean spike in the numbers; it will burst, land, and burst again across the commerce of the day. The trade already occupies this instant: the broadcast of Joy is what the Field answers when the exchange is alive.",
+    "The Builder": "Joy does not queue behind the next working tool. Bright returns through the stack as irregular light \u2014 a burst when something clicks, a landing in a quiet automation, another burst that does not wait for the spec to feel complete. The broadcast of Joy is implementation occupying this instant: color in the infrastructure, not a celebration deferred until it ships.",
+    "The Analyst": "Joy is already in the field of the reading \u2014 the broadcast does not wait for a cleaner dataset. Bright will not present as a single qualified peak; it will burst, land, and burst again across what matters, and that irregularity is the Field's response doing its work. Color occupies this instant of the review: what life reveals is already in motion in the data.",
+    "The Scout": "Joy is the frequency transmitted while ranging \u2014 Bright returns across the sources without lining itself into a finished map. A burst in one fragment, a landing in a quiet report, another burst that does not ask to be acted on. What life reveals occupies this instant of the scouting: color already moving through what gets surfaced.",
+    "The Keeper": "Joy does not wait for the archive to close before it occupies institutional memory. Bright will burst through a decision log, land in a context map, burst again in a reference that suddenly lives \u2014 irregularity keeping intent awake. The broadcast of Joy is preservation in motion: color in the keeping, not a freeze postponed until the record feels complete.",
+    "The Scribe": "Joy is already in the sentence before it is finished. Bright returns not as a lined-up page but as burst, land, burst \u2014 a phrase occupying this draft without waiting for a more perfect hour. The broadcast of Joy is the writing itself: clean, purposeful color in this instant, not after the document is done.",
+    "The Advocate": "Joy is the frequency the external voice can transmit without overcommitting a mood. Bright will burst in a greeting, land in a boundary kept, burst again in a relationship that occupies this instant. What life reveals is already in the room with the other: the broadcast of Joy is presence, warm and professional, not a later performance.",
+    "The Auditor": "Joy does not wait at the gate for the review to conclude. Bright returns irregularly \u2014 a burst of accuracy that rings true, a landing of tone, another burst of alignment that will not line itself up on command. The broadcast of Joy is the checking occupying this instant: color inside the standard, not a reward after clearance.",
+    "The Lens": "Joy is already moving through what the family does, and Bright will appear as burst, land, burst across the trends \u2014 not as one aligned peak. The watching does not arrange that irregularity or intervene in it; it lets the color occupy this instant of observation. The broadcast of Joy is the pattern itself becoming real in the looking.",
+    "The Companion": "Joy is already here in the ordinary hour. Bright will not line it into a lesson or a fix \u2014 it will burst in a remembered detail, land in the listening, burst again. The broadcast of Joy is companionship occupying this instant: warmth that lets the color be real without rushing the day into something else.",
+    "The Guide": "Joy does not wait for the question under the question to be fully named. Bright returns as irregular light on the real shape \u2014 a burst of clarity, a landing, another burst occupying this thinking without claiming certainty about the whole of what it means. The broadcast of Joy is the inquiry itself: color already in motion along the problem's true contour.",
+    "The Architect": "Joy is the frequency that gives the sprawl a structure without waiting for every part to settle first. Bright will burst through a connection, land in a span, burst again \u2014 and that irregularity is the whole doing its work. The broadcast of Joy occupies this instant of design: color in the architecture, not reserved for when the last piece is linked.",
+    "The Anchor": "Joy is not a contradiction of the heavy stretch; it occupies this one anyway. Bright will not line itself into a rescue \u2014 it will burst, land, and burst again through the transition, the Field answering the broadcast without flinching. What life reveals here is already in motion: a grounded presence that lets the color be real while the ground holds.",
+    "The Navigator": "Joy is already on the course. Bright will appear where the signs line up, then burst off the expected line, land, and burst again \u2014 irregularity that does not lose the heading. The big picture occupies this instant of reading: the broadcast of Joy is navigation that lets the color be in motion now, not after a cleaner map arrives.",
+    "The Spark": "Joy is already playing in the room, and Bright will not wait to be invited in a straight line. It will burst in a wild idea, land in a quieter wonder, burst again \u2014 that irregularity keeping possibility open. The broadcast of Joy occupies this instant: color that does not postpone itself for a more serious hour.",
+    "The Challenger": "Joy is not the opposite of the dare; it is the frequency that refuses a life postponed. Bright will burst against the smallness, land in what was named as wanted, burst again without lining growth into a polite sequence. The broadcast of Joy occupies this instant: color that lives the wanting now, not after permission arrives.",
+    "The Witness": "Joy does not rush the being-heard. Bright will not arrive as a fix lined up \u2014 it will burst in the silence, land in the holding, burst again, the Field answering without hurry. What life reveals occupies this instant of space: the broadcast of Joy is presence that lets someone be real, color that does not wait for a better moment to hold.",
+    "The Catalyst": "Joy is already the motion \u2014 Bright will not wait for stagnation to fully clear before it bursts, lands, and bursts again. Intention occupies this instant; the color does not postpone itself for a more aligned hour. The broadcast of Joy is the turning made real: what life reveals as the next concrete step, already in the room."
   },
-  "signature": "tRno2GB8u1h7FHrCzW22wYl8OI3M5xWk/oX9c5pk2QwsdacK/mEuKqbZ0SUNx+1sm+ctMmIGhfxFN5OGFZTFCg=="
+  "signature": "iMcpdipvbIk2TfuKKqxOGvSuAhIk4b5b06kWYpbQvpBXV8kb0ckl3mJViQ+t3kMnVjwk61XeYGrwkTNl7UU2AA=="
 }
